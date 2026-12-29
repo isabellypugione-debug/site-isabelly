@@ -395,6 +395,32 @@ h2 em.s{font-size:.7em}
   .hero-txt{margin-top:-72px;position:relative}
   .contato .wrap{gap:20px}
 }
+.btn,.topo .btn,.b-preto{border-color:transparent;box-shadow:none}
+.btn:hover,.b-preto:hover{transform:translateY(-2px);box-shadow:0 10px 24px -12px rgba(20,20,20,.55)}
+.btn:active{transform:none;box-shadow:none}
+.num,.comece,.trk.principal{border:0;box-shadow:none;rotate:none!important}
+.num{border-radius:18px}
+.comece{border-radius:20px}
+.trk.principal{border-radius:22px}
+.escolha button{border:0;border-radius:12px}
+.faixa-tag{rotate:none}
+.selo{border:0;box-shadow:0 14px 30px -14px rgba(20,20,20,.6);rotate:none}
+.capa{border:0;border-radius:4px;box-shadow:0 26px 50px -24px rgba(20,20,20,.65)}
+.capa .preco-selo{border:0;rotate:none}
+.met-cab img{border:0;box-shadow:none;border-radius:999px 999px 20px 20px;aspect-ratio:4/5;max-width:300px}
+.pauta{counter-reset:p}
+.pauta::before{display:none}
+.pauta li,.pauta li:nth-child(n){padding:22px 0 0;margin:0;border-left:0;border-top:2px solid var(--marrom)}
+.pauta li::before{counter-increment:p;content:counter(p);display:block;font-family:var(--display);font-size:64px;line-height:1;color:var(--terra);margin-bottom:12px}
+@media (max-width:900px){.pauta{gap:30px}.pauta li,.pauta li:nth-child(n){display:grid;grid-template-columns:52px minmax(0,1fr);padding-top:20px}.pauta li::before{grid-row:1/3;margin:0}}
+.sobre{padding-bottom:clamp(80px,11vw,140px)}
+.sobre .wrap,.contato .wrap{align-items:center}
+.sobre-txt,.contato-txt{padding-bottom:0}
+.sobre-foto::before{display:none}
+.sobre-foto img,.contato-foto{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:999px 999px 24px 24px}
+.contato{padding-bottom:clamp(80px,11vw,140px)}
+.contato-foto{max-width:400px}
+@media (max-width:860px){.sobre-foto,.contato-foto{max-width:340px;justify-self:start}}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
@@ -456,7 +482,6 @@ h2 em.s{font-size:.7em}
   </div>
 </section>
 
-<div class="xadrez" aria-hidden="true"></div>
 <div class="faixa" aria-hidden="true">
   <div class="faixa-trilho">
     <span>aula experimental</span><span>matrículas abertas</span><span>rematrícula</span><span>recital</span><span>lista de espera</span><span>turma cheia</span>
@@ -508,10 +533,10 @@ h2 em.s{font-size:.7em}
       <img class="revela" src="img/notebook-larga-480.webp" srcset="img/notebook-larga-480.webp 480w, img/notebook-larga.webp 1135w" sizes="(max-width:900px) 220px, 340px" alt="Isabelly sorrindo, deitada no chão do estúdio com o notebook" width="1135" height="703" loading="lazy" decoding="async">
     </div>
     <ol class="pauta">
-      <li class="revela"><i class="nota" aria-hidden="true"></i><h3>Entender</h3><p>Olho o seu Instagram, o seu Google e o seu atendimento no WhatsApp, com olhar de quem faz marketing e de quem já foi aluna.</p></li>
-      <li class="revela"><i class="nota" aria-hidden="true"></i><h3>Posicionar</h3><p>Defino para quem você ensina e o que te diferencia, de um jeito que a pessoa entenda em cinco segundos.</p></li>
-      <li class="revela"><i class="nota" aria-hidden="true"></i><h3>Criar</h3><p>Roteiros, vídeos e posts com um objetivo claro: fazer a pessoa marcar uma aula experimental ou se matricular.</p></li>
-      <li class="revela"><i class="nota" aria-hidden="true"></i><h3>Divulgar e medir</h3><p>Instagram, Google e anúncios, acompanhando quantas pessoas chamaram, quantas fizeram aula e quantas se matricularam.</p></li>
+      <li class="revela"><h3>Entender</h3><p>Olho o seu Instagram, o seu Google e o seu atendimento no WhatsApp, com olhar de quem faz marketing e de quem já foi aluna.</p></li>
+      <li class="revela"><h3>Posicionar</h3><p>Defino para quem você ensina e o que te diferencia, de um jeito que a pessoa entenda em cinco segundos.</p></li>
+      <li class="revela"><h3>Criar</h3><p>Roteiros, vídeos e posts com um objetivo claro: fazer a pessoa marcar uma aula experimental ou se matricular.</p></li>
+      <li class="revela"><h3>Divulgar e medir</h3><p>Instagram, Google e anúncios, acompanhando quantas pessoas chamaram, quantas fizeram aula e quantas se matricularam.</p></li>
     </ol>
   </div>
 <svg class="onda" style="--c:var(--marrom)" aria-hidden="true"><use href="#i-onda"/></svg>
@@ -717,7 +742,7 @@ h2 em.s{font-size:.7em}
 
 <section class="sobre secao" id="sobre" aria-labelledby="t-sobre">
   <div class="wrap">
-    <div class="sobre-foto revela"><img src="img/cadeira-corte-460.webp" srcset="img/cadeira-corte-460.webp 460w, img/cadeira-corte.webp 900w" sizes="(max-width:860px) 320px, 440px" alt="Isabelly Pugione sentada ao contrário numa cadeira de madeira" width="900" height="958" loading="lazy" decoding="async"></div>
+    <div class="sobre-foto revela"><img src="img/cadeira-perto-560.webp" srcset="img/cadeira-perto-560.webp 560w, img/cadeira-perto-1000.webp 1000w" sizes="(max-width:860px) 340px, 440px" alt="Isabelly Pugione apoiada no encosto de uma cadeira de madeira" width="560" height="840" loading="lazy" decoding="async"></div>
     <div class="sobre-txt revela">
       <span class="lado">Quem assina</span>
       <h2 id="t-sobre">Prazer, <em class="s">Isabelly Pugione.</em></h2>
@@ -762,7 +787,7 @@ h2 em.s{font-size:.7em}
       </div>
       <p class="alt">Prefere outro canal? WhatsApp (31) 97248-0675 ou direct no Instagram <a href="https://www.instagram.com/isabelly_pugione/" target="_blank" rel="noopener">@isabelly_pugione</a></p>
     </div>
-    <img class="contato-foto revela" src="img/sorriso-recorte-420.webp" srcset="img/sorriso-recorte-420.webp 420w, img/sorriso-recorte.webp 900w" sizes="(max-width:860px) 260px, 380px" alt="Isabelly Pugione sorrindo" width="900" height="1258" loading="lazy" decoding="async">
+    <img class="contato-foto revela" src="img/sorriso-560.webp" srcset="img/sorriso-560.webp 560w, img/sorriso-1000.webp 1000w" sizes="(max-width:860px) 340px, 400px" alt="Isabelly Pugione sorrindo" width="560" height="782" loading="lazy" decoding="async">
   </div>
 </section>
 

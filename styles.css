@@ -409,3 +409,33 @@ h2 em.s{font-size:.7em}
   .hero-txt{margin-top:-72px;position:relative}
   .contato .wrap{gap:20px}
 }
+
+/* ---------- ajuste de tom (feedback 29/12): mais adulto, sem elementos tortos nem sombra dura; cases mantidos ---------- */
+.btn,.topo .btn,.b-preto{border-color:transparent;box-shadow:none}
+.btn:hover,.b-preto:hover{transform:translateY(-2px);box-shadow:0 10px 24px -12px rgba(20,20,20,.55)}
+.btn:active{transform:none;box-shadow:none}
+.num,.comece,.trk.principal{border:0;box-shadow:none;rotate:none!important}
+.num{border-radius:18px}
+.comece{border-radius:20px}
+.trk.principal{border-radius:22px}
+.escolha button{border:0;border-radius:12px}
+.faixa-tag{rotate:none}
+.selo{border:0;box-shadow:0 14px 30px -14px rgba(20,20,20,.6);rotate:none}
+.capa{border:0;border-radius:4px;box-shadow:0 26px 50px -24px rgba(20,20,20,.65)}
+.capa .preco-selo{border:0;rotate:none}
+.met-cab img{border:0;box-shadow:none;border-radius:999px 999px 20px 20px;aspect-ratio:4/5;max-width:300px}
+/* método: etapas numeradas numa linha */
+.pauta{counter-reset:p}
+.pauta::before{display:none}
+.pauta li,.pauta li:nth-child(n){padding:22px 0 0;margin:0;border-left:0;border-top:2px solid var(--marrom)}
+.pauta li::before{counter-increment:p;content:counter(p);display:block;font-family:var(--display);font-size:64px;line-height:1;color:var(--terra);margin-bottom:12px}
+@media (max-width:900px){.pauta{gap:30px}.pauta li,.pauta li:nth-child(n){display:grid;grid-template-columns:52px minmax(0,1fr);padding-top:20px}.pauta li::before{grid-row:1/3;margin:0}}
+/* fotos com o fundo original de estúdio */
+.sobre{padding-bottom:clamp(80px,11vw,140px)}
+.sobre .wrap,.contato .wrap{align-items:center}
+.sobre-txt,.contato-txt{padding-bottom:0}
+.sobre-foto::before{display:none}
+.sobre-foto img,.contato-foto{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:999px 999px 24px 24px}
+.contato{padding-bottom:clamp(80px,11vw,140px)}
+.contato-foto{max-width:400px}
+@media (max-width:860px){.sobre-foto,.contato-foto{max-width:340px;justify-self:start}}
