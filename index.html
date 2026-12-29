@@ -1,276 +1,774 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Isabelly Pugione · Marketing para escolas de música e professores</title>
-<meta name="description" content="Isabelly Pugione, estrategista de marketing para escolas de música, professores e artistas. Método, resultados reais e o Kit Matrículas Abertas para captar alunos pelo Instagram.">
+<title>Marketing para escolas de música e professores | Isabelly Pugione</title>
+<meta name="claude:search" content="Site da Isabelly Pugione, estrategista de marketing para escolas de música e professores. Mostra serviços, o Kit Matrículas Abertas, resultados de clientes, perguntas frequentes e contato pelo WhatsApp. Visual retrô de capa de disco, com letras grandes arredondadas, vinil girando, ondas terracota e âmbar, xadrez e fotos recortadas.">
+<meta name="description" content="Estratégia, conteúdo e anúncios para escolas de música e professores encherem as turmas pelo Instagram. Conheça os serviços, o Kit Matrículas Abertas e resultados reais de clientes.">
 <link rel="canonical" href="https://isabellypugione.com.br/">
+<meta name="theme-color" content="#642714">
+<meta name="robots" content="index, follow, max-image-preview:large">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
-<meta property="og:title" content="Isabelly Pugione · Marketing para escolas de música">
-<meta property="og:description" content="Estratégia, conteúdo e resultados reais para escolas de música, professores e artistas.">
+<meta property="og:site_name" content="Isabelly Pugione">
+<meta property="og:title" content="Marketing para escolas de música e professores | Isabelly Pugione">
+<meta property="og:description" content="Estratégia, conteúdo e anúncios para escolas de música e professores encherem as turmas pelo Instagram.">
 <meta property="og:url" content="https://isabellypugione.com.br/">
 <meta property="og:image" content="https://isabellypugione.com.br/img/compartilhar.jpg">
-<link rel="icon" href="img/icone.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Isabelly Pugione","jobTitle":"Estrategista de marketing para escolas de música","url":"https://isabellypugione.com.br/","sameAs":["https://www.instagram.com/isabelly_pugione/"],"address":{"@type":"PostalAddress","addressRegion":"MG","addressCountry":"BR"}}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=League+Gothic&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Poppins:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="styles.css">
-
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="48x48" href="img/icone-48.png">
+<link rel="apple-touch-icon" href="img/icone-180.png">
+<link rel="preload" href="fonts/bagel-fat-one.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/poppins-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/cormorant-600i.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/ondas-ambar.svg">
+<link rel="preload" as="image" href="img/hero-recorte-560.webp" imagesrcset="img/hero-recorte-560.webp 560w, img/hero-recorte.webp 1100w" imagesizes="(max-width:860px) 320px, 520px" fetchpriority="high">
+<style>
+@font-face{font-family:"Bagel Fat One";src:url(fonts/bagel-fat-one.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Poppins;src:url(fonts/poppins-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Poppins;src:url(fonts/poppins-500.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Poppins;src:url(fonts/poppins-600.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url(fonts/cormorant-500i.woff2) format("woff2");font-weight:500;font-style:italic;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url(fonts/cormorant-600i.woff2) format("woff2");font-weight:600;font-style:italic;font-display:swap}
+:root{
+  --off:#fbf4ec; --papel:#f3e2cf; --terra:#d26125; --terra-esc:#a9481a; --marrom:#642714;
+  --ambar:#f09509; --oliva:#898635; --preto:#141414; --tinta:#2a1a12; --suave:#6b5144;
+  --display:"Funky Bird","Bagel Fat One","Arial Rounded MT Bold",system-ui,sans-serif;
+  --serif:"Cormorant Garamond",Georgia,serif;
+  --texto:Poppins,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --larg:1240px;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px;overflow-x:clip}
+body{margin:0;background:var(--off);color:var(--tinta);font:400 16.5px/1.65 var(--texto);overflow-x:clip;-webkit-font-smoothing:antialiased}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:100;background:url(img/grao.svg);opacity:.06}
+img,video{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1;margin:0;text-wrap:balance}
+h2{font-size:clamp(38px,5.6vw,72px)}
+h3{font-size:clamp(22px,2.4vw,30px)}
+p{margin:0}
+em.s{font-family:var(--serif);font-style:italic;font-weight:600}
+.wrap{max-width:var(--larg);margin:0 auto;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
+.lado{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:600;color:var(--terra)}
+.lado::before{content:"";width:22px;height:22px;border-radius:50%;background:radial-gradient(circle,var(--off) 0 2px,currentColor 3px 5px,var(--preto) 6px)}
+.lead{font-size:clamp(17px,1.5vw,19px);max-width:58ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:15px 28px;border-radius:999px;font-weight:600;font-size:16.5px;text-decoration:none;border:2px solid var(--preto);transition:transform .18s,box-shadow .18s;cursor:pointer;text-align:center;box-shadow:4px 4px 0 var(--preto)}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--preto)}
+.btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--preto)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn:focus-visible,a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--ambar);outline-offset:3px}
+.b-ambar{background:var(--ambar);color:var(--preto)}
+.b-terra{background:var(--terra);color:var(--off)}
+.b-claro{background:var(--off);color:var(--preto)}
+.b-preto{background:var(--preto);color:var(--off);box-shadow:4px 4px 0 var(--ambar)}
+.b-preto:hover{box-shadow:6px 6px 0 var(--ambar)}
+.link{font-weight:600;text-underline-offset:5px;text-decoration-thickness:2px}
+.secao{padding-block:clamp(80px,11vw,140px);position:relative}
+.onda{position:absolute;left:0;bottom:-1px;width:100%;height:clamp(28px,4vw,56px);color:var(--c);pointer-events:none}
+.revela{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}
+.revela.vis{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.revela{opacity:1;transform:none}html{scroll-behavior:auto}}
+.topo{position:sticky;top:0;z-index:50;background:var(--off);border-bottom:2px solid var(--preto);padding-top:env(safe-area-inset-top,0px)}
+.topo .wrap{display:flex;align-items:center;gap:24px;min-height:70px}
+.marca img{height:30px;width:auto}
+.menu{display:flex;gap:28px;margin-left:auto;font-weight:500;font-size:15px}
+.menu a{text-decoration:none;color:var(--marrom);padding-block:10px}
+.menu a:hover{color:var(--terra)}
+.topo .btn{min-height:46px;padding:10px 20px;font-size:15px;box-shadow:3px 3px 0 var(--preto)}
+@media (max-width:900px){.menu{display:none}.topo .btn{margin-left:auto}}
+@media (max-width:420px){.marca img{height:24px}.topo .btn{padding:10px 14px}}
+.barra-cel{display:none}
+@media (max-width:720px){
+  .barra-cel{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px max(12px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(12px,env(safe-area-inset-left,0px));background:var(--preto);transform:translateY(110%);transition:transform .3s}
+  .barra-cel.on{transform:none}
+  .barra-cel .btn{flex:1;min-height:50px;padding:10px 12px;font-size:15px;box-shadow:none}
+}
+.hero{position:relative;background:var(--terra) url(img/ondas-ambar.svg) center/cover;color:var(--off);overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--terra) 32%,rgba(210,97,37,.3) 72%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:24px;align-items:end;min-height:min(86vh,820px);padding-top:clamp(40px,6vw,72px)}
+.hero-txt{display:grid;gap:24px;justify-items:start;padding-bottom:clamp(48px,7vw,96px)}
+.hero .lado{color:var(--off)}
+.hero .lado::before{background:radial-gradient(circle,var(--ambar) 0 2px,var(--off) 3px 5px,var(--preto) 6px)}
+.hero h1{font-size:clamp(50px,7.8vw,112px);line-height:.94}
+.hero h1 em.s{display:block;color:var(--preto);font-size:1.02em;line-height:1}
+.hero .lead{color:#fff1e6}
+.hero .lead b{color:var(--off);font-weight:600}
+.acoes{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px}
+.hero .link{color:var(--off)}
+.prova{display:flex;align-items:center;gap:12px;background:rgba(20,20,20,.22);border-radius:999px;padding:8px 18px 8px 8px;font-size:14px;line-height:1.35;text-decoration:none}
+.prova b{display:grid;place-items:center;flex:none;width:46px;height:46px;border-radius:50%;background:var(--ambar);color:var(--preto);font-family:var(--display);font-weight:400;font-size:15px}
+.hero-palco{position:relative;align-self:end;justify-self:center;width:100%;max-width:520px}
+.disco{position:absolute;left:2%;top:3%;width:96%;aspect-ratio:1;border-radius:50%;
+  background:radial-gradient(circle,var(--off) 0 3%,var(--ambar) 3.2% 16%,var(--preto) 16.4% 18%,transparent 18.2%),repeating-radial-gradient(circle,#161616 0 2px,#262626 2.5px 4px);
+  box-shadow:0 30px 60px -20px rgba(0,0,0,.6);animation:gira 14s linear infinite}
+.disco::after{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 30deg,transparent 0 20%,rgba(255,255,255,.1) 25%,transparent 30% 70%,rgba(255,255,255,.08) 75%,transparent 80%)}
+.hero-palco img{position:relative;width:100%;filter:drop-shadow(0 20px 30px rgba(0,0,0,.35))}
+.selo{position:absolute;right:-2%;top:18%;width:clamp(110px,12vw,146px);aspect-ratio:1;border-radius:50%;background:var(--off);color:var(--preto);display:grid;place-items:center;text-decoration:none;border:2px solid var(--preto);box-shadow:4px 4px 0 var(--preto);rotate:12deg;z-index:2}
+.selo svg{position:absolute;inset:6px;width:calc(100% - 12px);height:calc(100% - 12px);animation:gira 18s linear infinite}
+.selo text{font:600 11px var(--texto);letter-spacing:.1em;fill:var(--terra)}
+.selo b{font-family:var(--display);font-weight:400;font-size:clamp(24px,2.6vw,30px);line-height:1;text-align:center}
+.selo b small{display:block;font:500 10.5px var(--texto);margin-top:3px}
+@keyframes gira{to{rotate:360deg}}
+@media (max-width:860px){
+  .hero::before{background:linear-gradient(0deg,var(--terra) 45%,rgba(210,97,37,.45))}
+  .hero .wrap{grid-template-columns:1fr;min-height:0}
+  .hero-palco{order:-1;max-width:320px}
+  .hero-txt{padding-bottom:56px}
+  .selo{right:-6%}
+}
+.xadrez{height:24px;background:conic-gradient(var(--preto) 25%,var(--off) 0 50%,var(--preto) 0 75%,var(--off) 0) 0 0/24px 24px}
+.faixa{background:var(--preto);color:var(--ambar);overflow:hidden;padding-block:16px}
+.faixa-trilho{display:flex;width:max-content;animation:rola 36s linear infinite}
+.faixa span{font-family:var(--display);font-size:clamp(22px,2.6vw,32px);white-space:nowrap;padding-right:30px;display:inline-flex;align-items:center;gap:30px}
+.faixa span::after{content:"✦";font-family:var(--texto);font-size:.65em;color:var(--terra)}
+@keyframes rola{to{transform:translateX(-50%)}}
+.numeros .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,2.1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.numeros h2{font-size:clamp(32px,3.6vw,46px);color:var(--marrom)}
+.numeros h2 em.s{color:var(--terra)}
+.numeros .fonte{font-size:14.5px;color:var(--suave);margin-top:16px}
+.num-grade{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.num{border-radius:30px;padding:26px 22px 24px;border:2px solid var(--preto);box-shadow:5px 5px 0 var(--preto)}
+.num:nth-child(1){background:var(--ambar);rotate:-1.5deg}
+.num:nth-child(2){background:var(--papel);rotate:1deg}
+.num:nth-child(3){background:var(--oliva);color:var(--off);rotate:-.5deg}
+.num strong{display:block;font-family:var(--display);font-weight:400;font-size:clamp(46px,5vw,72px);line-height:.95;white-space:nowrap}
+.num span{display:block;margin-top:10px;font-size:15px;line-height:1.4;font-weight:500}
+@media (max-width:860px){.numeros .wrap{grid-template-columns:1fr}.num-grade{grid-template-columns:1fr}.num{rotate:0deg!important}}
+.tese{background:var(--preto);color:var(--off);position:relative;overflow:hidden}
+.tese .gigante{position:absolute;left:-2%;bottom:-5%;font-family:var(--display);font-size:clamp(120px,22vw,320px);line-height:.8;color:transparent;-webkit-text-stroke:2px rgba(240,149,9,.25);white-space:nowrap;pointer-events:none;user-select:none}
+.tese .wrap{position:relative;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,96px);align-items:center}
+.tese-foto img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 30%;border-radius:999px 999px 30px 30px}
+.tese h2 em.s{color:var(--ambar);display:block}
+.tese .lead{color:#dccbbe;margin-top:22px}
+.dores{list-style:none;padding:0;margin:36px 0 0;border-top:1px solid rgba(251,244,236,.18)}
+.dores li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;padding:20px 0;border-bottom:1px solid rgba(251,244,236,.18)}
+.dores li::before{content:"✕";display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--terra);color:var(--off);font-weight:600;font-size:15px}
+.dores h3{font-size:22px;color:var(--ambar);margin-bottom:4px}
+.dores p{color:#dccbbe;font-size:15.5px}
+@media (max-width:860px){.tese .wrap{grid-template-columns:1fr}.tese-foto{max-width:360px}}
+.metodo h2{color:var(--marrom)}
+.met-cab{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:40px;align-items:end;margin-bottom:clamp(48px,6vw,72px)}
+.met-cab .lead{color:var(--suave);margin-top:18px}
+.met-cab img{width:100%;max-width:340px;justify-self:end;aspect-ratio:1;object-fit:cover;object-position:80% 35%;border-radius:50%;border:2px solid var(--preto);box-shadow:6px 6px 0 var(--terra)}
+.pauta{list-style:none;padding:0;margin:0;position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.pauta::before{content:"";position:absolute;left:0;right:0;top:0;height:110px;background:repeating-linear-gradient(to bottom,var(--marrom) 0 2px,transparent 2px 27px);opacity:.45}
+.pauta li{position:relative;padding-top:146px}
+.nota{position:absolute;left:10px;top:var(--y);width:34px;height:26px;border-radius:50%;background:var(--terra);rotate:-20deg;border:2px solid var(--preto)}
+.nota::after{content:"";position:absolute;right:-3px;bottom:11px;width:3px;height:62px;background:var(--preto);rotate:20deg;transform-origin:bottom}
+.pauta li:nth-child(1){--y:82px}.pauta li:nth-child(2){--y:55px}.pauta li:nth-child(3){--y:28px}.pauta li:nth-child(4){--y:1px}
+.pauta h3{color:var(--marrom);font-size:26px;margin-bottom:10px}
+.pauta p{color:var(--suave);font-size:15.5px}
+@media (max-width:900px){
+  .met-cab{grid-template-columns:1fr}.met-cab img{justify-self:start;max-width:220px}
+  .pauta{grid-template-columns:1fr;gap:0}
+  .pauta::before{display:none}
+  .pauta li{padding:0 0 28px 40px;border-left:2px dashed rgba(100,39,20,.35);margin-left:18px}
+  .nota{left:-19px;top:0}
+  .nota::after{display:none}
+}
+.servicos{background:var(--marrom);color:var(--off)}
+.serv-cab{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:40px;align-items:end;margin-bottom:clamp(40px,5vw,60px)}
+.servicos .lado{color:var(--ambar)}
+.servicos .lead{color:#ecdccf;margin-top:18px}
+.comece{background:var(--ambar);color:var(--preto);border-radius:26px;padding:22px 24px;border:2px solid var(--preto);box-shadow:5px 5px 0 var(--preto);rotate:2deg}
+.comece b{display:block;font-family:var(--display);font-weight:400;font-size:24px;line-height:1.05;margin-bottom:6px}
+.comece p{font-size:15px;line-height:1.45}
+.comece a{display:inline-block;margin-top:10px}
+.tracklist{border-top:2px solid rgba(251,244,236,.25)}
+.trk{border-bottom:2px solid rgba(251,244,236,.25)}
+.trk summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:64px minmax(0,1fr) auto 44px;gap:18px;align-items:center;padding:24px 0;min-height:44px}
+.trk summary::-webkit-details-marker{display:none}
+.trk .n{font-family:var(--display);font-size:28px;color:var(--ambar)}
+.trk h3{font-size:clamp(28px,3.4vw,46px);color:var(--off)}
+.trk .sub{display:block;font:400 15px/1.45 var(--texto);color:#dccbbe;margin-top:6px}
+.trk .dur{font-size:14px;font-weight:600;color:var(--ambar);white-space:nowrap;text-align:right}
+.trk .mais{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:2px solid rgba(251,244,236,.5);font-size:24px;transition:rotate .25s,background .25s}
+.trk[open] .mais{rotate:45deg;background:var(--ambar);color:var(--preto);border-color:var(--ambar)}
+.trk-corpo{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:22px 40px;align-items:end;padding:0 0 30px 82px}
+.trk-corpo ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 28px;font-size:15.5px}
+.trk-corpo li{display:flex;gap:10px}
+.trk-corpo li::before{content:"✦";color:var(--ambar);flex:none}
+.trk-corpo .obs{grid-column:1/-1;font-size:14px;color:#dccbbe}
+.trk.principal{background:var(--off);color:var(--tinta);border-radius:30px;border:2px solid var(--preto);box-shadow:6px 6px 0 var(--ambar);margin:16px 0;padding-inline:22px}
+.trk.principal summary{padding-block:28px}
+.trk.principal h3{color:var(--marrom)}
+.trk.principal .n,.trk.principal .dur{color:var(--terra)}
+.trk.principal .sub,.trk.principal .obs{color:var(--suave)}
+.trk.principal .mais{border-color:var(--marrom)}
+.trk.principal[open] .mais{background:var(--terra);color:var(--off);border-color:var(--terra)}
+.trk.principal .trk-corpo li::before{color:var(--terra)}
+.faixa-tag{display:inline-block;background:var(--ambar);color:var(--preto);font:600 12.5px var(--texto);border-radius:999px;padding:4px 10px;margin-left:10px;vertical-align:middle;rotate:-3deg}
+@media (max-width:760px){
+  .serv-cab{grid-template-columns:1fr}.comece{rotate:0deg}
+  .trk summary{grid-template-columns:36px minmax(0,1fr) 44px;gap:12px}
+  .trk .dur{grid-column:2;grid-row:2;text-align:left;white-space:normal}
+  .trk .mais{grid-column:3;grid-row:1}
+  .trk-corpo{grid-template-columns:1fr;padding-left:0}
+  .trk-corpo ul{grid-template-columns:1fr}
+  .trk.principal{padding-inline:16px}
+  .faixa-tag{margin:6px 0 0;display:table}
+}
+.kit .wrap{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(40px,6vw,88px);align-items:center}
+.single{position:relative;max-width:480px;width:82%;justify-self:start}
+.single .vinil{position:absolute;top:4%;left:30%;width:92%;aspect-ratio:1;border-radius:50%;
+  background:radial-gradient(circle,var(--off) 0 3%,var(--terra) 3.2% 15%,var(--preto) 15.4% 17%,transparent 17.2%),repeating-radial-gradient(circle,#161616 0 2px,#262626 2.5px 4px);animation:gira 20s linear infinite}
+.capa{position:relative;aspect-ratio:1;border-radius:10px;overflow:hidden;background:var(--terra) url(img/ondas-ambar.svg) center/cover;border:2px solid var(--preto);box-shadow:8px 8px 0 var(--preto)}
+.capa::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(210,97,37,.92) 22%,rgba(210,97,37,.05) 62%)}
+.capa .tit{position:absolute;left:7%;top:6%;right:7%;font-family:var(--display);color:var(--off);font-size:clamp(28px,3.6vw,46px);line-height:.92;z-index:1}
+.capa .tit small{display:block;font:600 12.5px var(--texto);color:var(--preto);margin-bottom:10px;letter-spacing:.04em}
+.capa img{position:absolute;bottom:0;left:40%;translate:-50% 0;height:60%;width:auto;max-width:none;z-index:1}
+.capa .preco-selo{position:absolute;right:5%;bottom:7%;z-index:2;width:31%;aspect-ratio:1;border-radius:50%;background:var(--ambar);display:grid;place-content:center;text-align:center;font-family:var(--display);font-size:clamp(22px,2.8vw,34px);line-height:1;border:2px solid var(--preto);rotate:-10deg;color:var(--preto)}
+.capa .preco-selo small{display:block;font:500 10px var(--texto);margin-top:4px}
+.kit h2{color:var(--marrom);margin:16px 0}
+.kit h2 em.s{color:var(--terra)}
+.kit .lead{color:var(--suave)}
+.kit-itens{list-style:none;padding:0;margin:26px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 24px;counter-reset:k}
+.kit-itens li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;font-size:15px;line-height:1.45}
+.kit-itens li::before{content:counter(k);counter-increment:k;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--marrom);color:var(--off);font:600 13px var(--texto)}
+.kit-itens b{display:block;color:var(--marrom);font-weight:600}
+.kit-itens span{color:var(--suave)}
+.kit-compra{display:flex;flex-wrap:wrap;align-items:center;gap:16px 26px}
+.preco{font-family:var(--display);font-size:clamp(50px,5.4vw,70px);line-height:1;color:var(--marrom)}
+.preco small{display:block;font:500 14px var(--texto);color:var(--suave);margin-top:6px}
+.kit .garantia{font-size:14px;color:var(--suave);margin-top:16px}
+@media (max-width:900px){.kit .wrap{grid-template-columns:1fr}.single{max-width:340px;width:74%}}
+@media (max-width:560px){.kit-itens{grid-template-columns:1fr}}
+.resultados{background:var(--papel)}
+.resultados h2{color:var(--marrom)}
+.res-cab{display:grid;gap:18px;max-width:780px;margin-bottom:clamp(40px,5vw,60px);justify-items:start}
+.res-cab .lead{color:var(--suave)}
+.case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,56px);align-items:start;background:var(--off);border:2px solid var(--preto);border-radius:34px;padding:clamp(22px,4vw,48px);box-shadow:8px 8px 0 var(--preto)}
+.case+.case{margin-top:40px}
+.case-cab{display:grid;gap:8px}
+.case-cab .quando{font-size:14px;font-weight:600;color:var(--terra)}
+.case-cab h3{font-size:clamp(34px,3.8vw,50px);color:var(--marrom)}
+.case-cab .quem{color:var(--suave);font-size:15px}
+.case-resumo{font-size:18px;margin-top:12px}
+.case-resumo b{color:var(--terra);font-weight:600}
+.etapas{display:grid;gap:12px;margin-top:22px}
+.etapas div{display:grid;grid-template-columns:118px minmax(0,1fr);gap:14px;font-size:15px;color:var(--suave)}
+.etapas b{font-weight:600;color:var(--marrom)}
+.metricas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.metricas div{background:var(--papel);border-radius:22px;padding:18px 20px}
+.metricas div:first-child{background:var(--ambar)}
+.metricas strong{display:block;font-family:var(--display);font-weight:400;font-size:clamp(26px,2.8vw,36px);color:var(--marrom);line-height:1.05}
+.metricas div:first-child strong{color:var(--preto)}
+.metricas span{display:block;margin-top:6px;font-size:14px;color:var(--suave);line-height:1.4}
+.metricas div:first-child span{color:var(--tinta)}
+.barras{margin-top:12px;background:var(--marrom);color:var(--off);border-radius:22px;padding:22px}
+.barras .tit4{margin:0 0 12px;font-size:15px;font-weight:600}
+.barra{display:grid;grid-template-columns:42px minmax(0,1fr) 72px;gap:12px;align-items:center;font-size:14px;margin-top:10px}
+.barra i{display:block;height:16px;border-radius:99px;background:var(--ambar)}
+.barra b{text-align:right;font-weight:600}
+.barras p{font-size:13.5px;opacity:.8;margin-top:14px}
+.posts-wrap{grid-column:1/-1;min-width:0}
+.posts{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 6px 16px;scrollbar-width:thin}
+.posts img{flex:none;width:min(210px,56vw);aspect-ratio:4/5;object-fit:cover;border-radius:14px;scroll-snap-align:start;border:2px solid var(--preto)}
+.posts img:nth-child(odd){rotate:-1.5deg}.posts img:nth-child(even){rotate:1.5deg}
+.posts-nav{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:4px}
+.posts-nav p{font-size:13.5px;color:var(--suave)}
+.posts-nav div{display:flex;gap:8px;flex:none}
+.posts-nav button{width:44px;height:44px;border-radius:50%;border:2px solid var(--preto);background:var(--off);font-size:18px;cursor:pointer;color:var(--preto)}
+.posts-nav button:hover{background:var(--ambar)}
+.case-video{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:22px;align-items:center}
+.celular{background:var(--preto);border-radius:34px;padding:10px;max-width:270px;margin:0;box-shadow:6px 6px 0 var(--terra)}
+.celular video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:26px;background:#000}
+.celular figcaption{color:var(--off);font-size:13px;text-align:center;padding:8px 4px 2px}
+@media (max-width:900px){.case{grid-template-columns:1fr}}
+.metricas strong{overflow-wrap:anywhere}
+@media (max-width:560px){.metricas{grid-template-columns:1fr}.case-video{grid-template-columns:1fr}.celular{justify-self:center}.etapas div{grid-template-columns:1fr;gap:2px}}
+.depo{background:var(--papel);padding-top:0}
+.depo h2{color:var(--marrom);margin-bottom:clamp(32px,4vw,48px)}
+.depo-grade{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.depo-card{background:var(--off);border:2px solid var(--preto);border-radius:28px 28px 28px 6px;padding:28px;display:grid;gap:16px;align-content:start;margin:0}
+.depo-card blockquote{margin:0;font-family:var(--serif);font-style:italic;font-weight:600;font-size:24px;line-height:1.3;color:var(--marrom)}
+.depo-card cite{font-style:normal;font-size:14px;color:var(--suave)}
+.depo-card cite b{display:block;color:var(--tinta);font-weight:600}
+.depo-card.vazio{background:transparent;border-style:dashed;border-color:rgba(100,39,20,.4);min-height:190px}
+.depo-card.vazio blockquote{color:rgba(100,39,20,.45)}
+@media (max-width:860px){.depo-grade{grid-template-columns:1fr}}
+.sobre{background:var(--oliva);color:var(--off);overflow:hidden;padding-bottom:0}
+.sobre .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,6vw,88px);align-items:end}
+.sobre-txt{padding-bottom:clamp(80px,11vw,140px)}
+.sobre-foto{position:relative;align-self:end;max-width:440px;width:100%;justify-self:center}
+.sobre-foto::before{content:"";position:absolute;left:2%;right:2%;top:8%;aspect-ratio:1;border-radius:50%;background:var(--ambar);border:2px solid var(--preto)}
+.sobre-foto img{position:relative}
+.sobre .lado{color:var(--off)}
+.sobre .lado::before{background:radial-gradient(circle,var(--ambar) 0 2px,var(--off) 3px 5px,var(--preto) 6px)}
+.sobre h2{margin-top:16px}
+.sobre h2 em.s{color:var(--preto)}
+.sobre p{color:#f8f0e4;margin-top:18px;max-width:58ch}
+.sobre p b{color:var(--off);font-weight:600}
+.sobre .citacao{font-family:var(--serif);font-style:italic;font-weight:600;font-size:clamp(28px,3vw,38px);line-height:1.15;color:var(--preto);margin-top:26px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.tags span{background:var(--off);color:var(--marrom);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:500}
+@media (max-width:860px){.sobre .wrap{grid-template-columns:1fr}.sobre-txt{padding-bottom:0}.sobre-foto{order:2;max-width:320px;margin-top:8px}}
+.faq .wrap{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(28px,5vw,72px);align-items:start}
+.faq h2{color:var(--marrom);margin-top:16px}
+.faq .lead{color:var(--suave);margin-top:16px}
+.faq-lista details{border-bottom:2px solid rgba(100,39,20,.15)}
+.faq-lista summary{list-style:none;cursor:pointer;padding:22px 56px 22px 0;font-weight:600;font-size:17px;color:var(--marrom);position:relative;min-height:44px}
+.faq-lista summary::-webkit-details-marker{display:none}
+.faq-lista summary::after{content:"+";position:absolute;right:0;top:14px;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--papel);font-size:22px;color:var(--terra);transition:rotate .25s}
+.faq-lista details[open] summary::after{rotate:45deg;background:var(--terra);color:var(--off)}
+.faq-lista p{padding:0 0 22px;color:var(--suave);max-width:62ch}
+@media (max-width:860px){.faq .wrap{grid-template-columns:1fr}}
+.contato{background:var(--terra) url(img/ondas-ambar.svg) center/cover;color:var(--off);position:relative;overflow:hidden;padding-bottom:0}
+.contato::before{content:"";position:absolute;inset:0;background:rgba(210,97,37,.8)}
+.contato .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:32px;align-items:end}
+.contato-txt{padding-bottom:clamp(80px,11vw,140px)}
+.contato h2{font-size:clamp(42px,6vw,84px);line-height:.95}
+.contato h2 em.s{color:var(--preto);display:block}
+.contato .lead{color:#fff1e6;margin-top:22px}
+.intencoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.intencoes .btn{min-height:50px;padding:12px 20px;font-size:15px}
+.contato .alt{font-size:15px;color:#fff1e6;margin-top:24px}
+.contato .alt a{color:var(--off);font-weight:600}
+.contato-foto{justify-self:center;max-width:380px;width:100%}
+@media (max-width:860px){.contato .wrap{grid-template-columns:1fr}.contato-txt{padding-bottom:0}.contato-foto{max-width:260px}}
+.agencia{background:var(--preto);color:var(--off);padding-block:28px;border-bottom:1px solid rgba(251,244,236,.12)}
+.agencia .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
+.agencia p{font-size:clamp(17px,1.6vw,20px)}
+.agencia p b{font-family:var(--display);font-weight:400;color:var(--ambar);font-size:1.15em}
+.agencia .breve{font-size:14px;font-weight:600;color:var(--ambar);border:2px solid var(--ambar);border-radius:999px;padding:8px 16px}
+.rodape{background:var(--preto);color:#cbbcb0;padding-block:52px calc(28px + env(safe-area-inset-bottom,0px));font-size:15px}
+.rodape .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:32px}
+.rodape img{height:30px;width:auto;margin-bottom:14px}
+.rodape .rot{color:var(--off);font-size:14px;font-weight:600;margin:0 0 12px}
+.rodape ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.rodape a{text-decoration:none;display:inline-block;padding-block:6px}
+.rodape a:hover{color:var(--ambar)}
+.rodape .copy{grid-column:1/-1;border-top:1px solid rgba(251,244,236,.12);padding-top:20px;font-size:13.5px}
+@media (max-width:720px){.rodape .wrap{grid-template-columns:1fr}.rodape{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}}
+.interna{padding-block:clamp(48px,7vw,96px)}
+.interna .wrap{max-width:820px}
+.interna h1{font-size:clamp(38px,5vw,56px);color:var(--marrom);margin-bottom:24px}
+.interna h2{font-size:26px;color:var(--marrom);margin:36px 0 10px}
+.interna p,.interna li{color:var(--suave)}
+.interna p+p{margin-top:12px}
+.tocando{height:4px;background:rgba(20,20,20,.08)}
+.tocando i{display:block;height:100%;width:0;background:var(--terra)}
+.escolha{display:grid;gap:8px;margin-top:10px}
+.escolha button{font:500 14.5px/1.35 var(--texto);text-align:left;background:var(--off);color:var(--preto);border:2px solid var(--preto);border-radius:16px;padding:12px 40px 12px 14px;min-height:48px;cursor:pointer;position:relative;transition:transform .15s,background .15s}
+.escolha button::after{content:"→";position:absolute;right:14px;top:50%;translate:0 -50%;font-weight:600}
+.escolha button:hover{background:var(--preto);color:var(--off);transform:translateX(3px)}
+.trk.pisca{animation:pisca 1.2s ease}
+@keyframes pisca{0%,100%{box-shadow:none}30%{box-shadow:0 0 0 4px var(--ambar)}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Person","@id":"https://isabellypugione.com.br/#isabelly","name":"Isabelly Pugione","jobTitle":"Estrategista de marketing para escolas de música","url":"https://isabellypugione.com.br/","image":"https://isabellypugione.com.br/img/hero-recorte.webp","sameAs":["https://www.instagram.com/isabelly_pugione/"],"knowsAbout":["Marketing para escolas de música","Instagram para professores de música","Captação de alunos","Tráfego pago","Produção de vídeo"]},
+{"@type":"ProfessionalService","@id":"https://isabellypugione.com.br/#servico","name":"Isabelly Pugione · Marketing para escolas de música","description":"Estratégia, conteúdo, vídeo e anúncios para escolas de música e professores atraírem alunos.","url":"https://isabellypugione.com.br/","image":"https://isabellypugione.com.br/img/compartilhar.jpg","telephone":"+55 31 97248-0675","address":{"@type":"PostalAddress","addressRegion":"MG","addressCountry":"BR"},"areaServed":{"@type":"Country","name":"Brasil"},"founder":{"@id":"https://isabellypugione.com.br/#isabelly"},
+"hasOfferCatalog":{"@type":"OfferCatalog","name":"Serviços","itemListElement":[
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Call de Posicionamento","description":"Diagnóstico do perfil e plano de ação escrito em 60 minutos."}},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"PALCO Start","description":"Implementação de perfil do Instagram para escolas de música em 15 dias úteis."}},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Gestão mensal do Instagram","description":"Estratégia, roteiros, vídeos, design, legendas e relatório mensal."}},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Tráfego pago para escolas de música","description":"Anúncios para levar a escola a quem procura aula de música."}}]}},
+{"@type":"Product","name":"Kit Matrículas Abertas","description":"30 dias de conteúdo pronto para escolas e professores de música atraírem alunos pelo Instagram.","brand":{"@type":"Brand","name":"Isabelly Pugione"},"image":"https://isabellypugione.com.br/img/chao-recorte.webp","offers":{"@type":"Offer","price":"37.00","priceCurrency":"BRL","availability":"https://schema.org/PreOrder","url":"https://isabellypugione.com.br/#kit"}}
+]}
+</script>
 </head>
 <body>
-<header class="topo faixa">
-  <div class="miolo">
-    <a class="assinatura" href="#inicio">Isabelly <span>Pugione</span></a>
-    <nav class="menu" aria-label="Principal">
-      <a href="#metodo">Método</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3 1 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2 .7 2.8.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.2-.1z"/></symbol>
+  <symbol id="i-onda" viewBox="0 0 1440 60" preserveAspectRatio="none"><path fill="currentColor" d="M0 34C160 6 320 6 480 30s320 30 480 6 320-30 480-6V60H0z"/></symbol>
+</svg>
+
+<header class="topo">
+  <div class="wrap">
+    <a class="marca" href="#inicio" aria-label="Isabelly Pugione, início"><img src="img/logo.webp" alt="Isabelly Pugione" width="450" height="67"></a>
+    <nav class="menu" aria-label="Menu principal">
+      <a href="#servicos">Serviços</a>
       <a href="#resultados">Resultados</a>
+      <a href="#metodo">Método</a>
       <a href="#sobre">Sobre</a>
+      <a href="#kit">Kit</a>
     </nav>
+    <a class="btn b-ambar" href="https://wa.me/5531972480675?text=Oi%2C%20Isabelly%21%20Vim%20pelo%20site%20e%20quero%20conversar%20sobre%20a%20minha%20escola." target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Conversar</a>
   </div>
+  <div class="tocando" aria-hidden="true"><i id="progresso"></i></div>
 </header>
 
 <main id="inicio">
-  <section class="hero escuro faixa">
-    <figure class="hero-foto">
-      <img src="img/retrato-hero.webp" alt="Isabelly Pugione, estrategista de marketing para escolas de música, em retrato de estúdio" width="1100" height="1139">
-    </figure>
-    <div class="miolo">
-      <div class="texto">
-        <p class="sobrelinha">Marketing para escolas de música e professores</p>
-        <h1>Estratégia para quem <span class="t">vive de música.</span></h1>
-        <p class="sub"><strong>Sou Isabelly Pugione</strong>, estrategista de marketing para escolas de música, professores e artistas. Ajudo você a ser escolhido pela qualidade da sua aula, e não pelo menor preço.</p>
-        <div class="acoes">
-          <a class="botao" href="#metodo" id="cta-hero">Ver como eu trabalho</a>
-          <a class="link" href="#resultados">Ver resultados de clientes →</a>
-        </div>
-      </div>
-    </div>
-  </section>
 
-  <div class="marquee" aria-hidden="true">
-    <div class="trilho">
-      <span>Escolas de música</span><b>✦</b><span>Professores</span><b>✦</b><span>Cantores</span><b>✦</b><span>Bandas</span><b>✦</b><span>Estúdios</span><b>✦</b><span>Profissionais da voz</span><b>✦</b>
-      <span>Escolas de música</span><b>✦</b><span>Professores</span><b>✦</b><span>Cantores</span><b>✦</b><span>Bandas</span><b>✦</b><span>Estúdios</span><b>✦</b><span>Profissionais da voz</span><b>✦</b>
+<!-- HERO · uma ação principal (lei de Hick), prova social ao lado do botão -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-txt">
+      <span class="lado">Marketing para escolas de música e professores</span>
+      <h1>Estratégia para quem <em class="s">vive de música.</em></h1>
+      <p class="lead">Sou <b>Isabelly Pugione</b>. Ajudo escolas de música e professores a serem escolhidos pela qualidade da aula, e não pelo menor preço.</p>
+      <div class="acoes">
+        <a class="btn b-preto" href="#servicos">Quero mais alunos</a>
+        <a class="link" href="#kit">Prefiro começar sozinho →</a>
+      </div>
+      <a class="prova" href="#resultados"><b>5,9x</b><span>mais alcance em um mês na FonoStart,<br>escola de técnica vocal</span></a>
+    </div>
+    <div class="hero-palco">
+      <div class="disco" aria-hidden="true"></div>
+      <img src="img/hero-recorte-560.webp" srcset="img/hero-recorte-560.webp 560w, img/hero-recorte.webp 1100w" sizes="(max-width:860px) 320px, 520px" alt="Isabelly Pugione de blazer preto e cinto vinho, na frente de um disco de vinil" width="1100" height="1647" fetchpriority="high">
+      <a class="selo" href="#kit">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><defs><path id="circ" d="M50 50m-38 0a38 38 0 1 1 76 0a38 38 0 1 1-76 0"/></defs><text><textPath href="#circ" textLength="236" lengthAdjust="spacing">KIT MATRÍCULAS ABERTAS ✦ </textPath></text></svg>
+        <b>R$ 37<small>o kit</small></b>
+      </a>
     </div>
   </div>
+</section>
 
-  <section class="ficha escuro faixa" aria-label="Quem está por trás">
-    <div class="miolo">
-      <p class="frase revela">Sou estrategista de marketing, aluna de canto há mais de <b>3 anos</b> e esposa de músico. Conheço a música de todos os lados: da sala de aula, do palco e do negócio.</p>
-      <dl class="creditos revela">
-        <div><span class="k">Estratégia e textos</span><span><strong>Isabelly Pugione</strong> <em>· o que a sua escola precisa dizer, e para quem</em></span></div>
-        <div><span class="k">Fotos e vídeos</span><span><strong>Isabelly Pugione</strong> <em>· gravação e edição pensadas para atrair alunos</em></span></div>
-        <div><span class="k">Anúncios e números</span><span><strong>Nathan Rodrigues</strong> <em>· anúncios pagos e acompanhamento dos resultados</em></span></div>
-        <div><span class="k">Agência</span><span><strong>In Design</strong> <em>· a equipe que coloca tudo em prática</em></span></div>
-      </dl>
+<div class="xadrez" aria-hidden="true"></div>
+<div class="faixa" aria-hidden="true">
+  <div class="faixa-trilho">
+    <span>aula experimental</span><span>matrículas abertas</span><span>rematrícula</span><span>recital</span><span>lista de espera</span><span>turma cheia</span>
+    <span>aula experimental</span><span>matrículas abertas</span><span>rematrícula</span><span>recital</span><span>lista de espera</span><span>turma cheia</span>
+  </div>
+</div>
+
+<section class="numeros secao" aria-labelledby="t-numeros">
+  <div class="wrap">
+    <div class="revela">
+      <span class="lado">Lado A · o resultado</span>
+      <h2 id="t-numeros" style="margin-top:16px">Quando o Instagram tem estratégia, <em class="s">o perfil toca.</em></h2>
+      <p class="fonte">FonoStart, escola de técnica vocal, de maio a julho de 2026. Números do próprio Instagram da escola.</p>
     </div>
-  </section>
+    <div class="num-grade">
+      <div class="num revela"><strong>5,9x</strong><span>mais pessoas vendo o perfil em um mês</span></div>
+      <div class="num revela"><strong>4,6x</strong><span>mais cliques para falar com a escola</span></div>
+      <div class="num revela"><strong>+1.733</strong><span>novos seguidores em um mês, depois de um mês perdendo</span></div>
+    </div>
+  </div>
+<svg class="onda" style="--c:var(--preto)" aria-hidden="true"><use href="#i-onda"/></svg>
+</section>
 
-  <section class="tese secao faixa">
-    <div class="miolo">
+<section class="tese secao" aria-labelledby="t-tese">
+  <span class="gigante" aria-hidden="true">clareza</span>
+  <div class="wrap">
+    <div class="tese-foto revela"><img src="img/perfil-560.webp" srcset="img/perfil-560.webp 560w, img/perfil.webp 1100w" sizes="(max-width:860px) 360px, 440px" alt="Isabelly Pugione de perfil, com luz quente no cabelo ruivo" width="1100" height="1647" loading="lazy" decoding="async"></div>
+    <div class="revela">
+      <h2 id="t-tese">Talento não enche turma. <em class="s">Clareza enche.</em></h2>
+      <p class="lead">A maioria das escolas e professores que eu conheço ensina muito bem e comunica mal. O problema raramente é falta de post. É não deixar claro para quem você ensina, por que escolher você e o que o aluno ganha com isso.</p>
+      <ul class="dores">
+        <li><div><h3>A agenda depende de indicação</h3><p>Quando os indicados acabam, a turma esvazia, e janeiro vira mês de ansiedade em vez de matrícula.</p></div></li>
+        <li><div><h3>O preço é comparado com o da esquina</h3><p>Se a comunicação não mostra a diferença da sua aula, o único critério que sobra para o aluno é o preço.</p></div></li>
+        <li><div><h3>O Instagram existe, mas não traz aluno</h3><p>Post bonito, sem mensagem e sem convite. O seguidor curte, mas não chama no WhatsApp.</p></div></li>
+      </ul>
+    </div>
+  </div>
+<svg class="onda" style="--c:var(--off)" aria-hidden="true"><use href="#i-onda"/></svg>
+</section>
+
+<section class="metodo secao" id="metodo" aria-labelledby="t-metodo">
+  <div class="wrap">
+    <div class="met-cab">
       <div class="revela">
-        <h2>Talento não enche turma. <em>Clareza enche.</em></h2>
+        <span class="lado">Lado A · o método</span>
+        <h2 id="t-metodo" style="margin-top:16px">Como eu faço marketing para escolas de música</h2>
+        <p class="lead">Eu não começo pelo post. Começo entendendo o que trava as matrículas, e só depois decido o que postar, onde divulgar e como saber se funcionou.</p>
       </div>
-      <p class="apoio revela">A maioria das escolas e professores que eu conheço ensina muito bem e comunica mal. O problema raramente é falta de post. É falta de deixar claro para quem você ensina, por que escolher você e o que o aluno ganha com isso.</p>
+      <img class="revela" src="img/notebook-larga-480.webp" srcset="img/notebook-larga-480.webp 480w, img/notebook-larga.webp 1135w" sizes="(max-width:900px) 220px, 340px" alt="Isabelly sorrindo, deitada no chão do estúdio com o notebook" width="1135" height="703" loading="lazy" decoding="async">
     </div>
-    <div class="miolo solto">
-      <div class="dores">
-        <div class="dor revela"><h3>A agenda depende de indicação</h3><p>Quando os indicados acabam, a turma esvazia, e janeiro vira um mês de ansiedade em vez de matrícula.</p></div>
-        <div class="dor revela"><h3>O preço é comparado com o da esquina</h3><p>Se a sua comunicação não mostra a diferença da sua aula, o único critério que sobra para o aluno é o preço.</p></div>
-        <div class="dor revela"><h3>O Instagram existe, mas não traz alunos</h3><p>Posts bonitos, sem mensagem e sem convite. O seguidor curte, mas não chama no WhatsApp.</p></div>
-      </div>
-    </div>
-  </section>
+    <ol class="pauta">
+      <li class="revela"><i class="nota" aria-hidden="true"></i><h3>Entender</h3><p>Olho o seu Instagram, o seu Google e o seu atendimento no WhatsApp, com olhar de quem faz marketing e de quem já foi aluna.</p></li>
+      <li class="revela"><i class="nota" aria-hidden="true"></i><h3>Posicionar</h3><p>Definimos para quem você ensina e o que te diferencia, de um jeito que a pessoa entenda em cinco segundos.</p></li>
+      <li class="revela"><i class="nota" aria-hidden="true"></i><h3>Criar</h3><p>Roteiros, vídeos e posts com um objetivo claro: fazer a pessoa marcar uma aula experimental ou se matricular.</p></li>
+      <li class="revela"><i class="nota" aria-hidden="true"></i><h3>Divulgar e medir</h3><p>Instagram, Google e anúncios, acompanhando quantas pessoas chamaram, quantas fizeram aula e quantas se matricularam.</p></li>
+    </ol>
+  </div>
+<svg class="onda" style="--c:var(--marrom)" aria-hidden="true"><use href="#i-onda"/></svg>
+</section>
 
-  <section class="metodo secao faixa" id="metodo">
-    <div class="miolo">
-      <div class="cabeca">
-        <div class="revela"><p class="sobrelinha">Método</p><h2>Como eu faço marketing para escolas de música</h2></div>
-        <p class="revela">Eu não começo pelo post. Começo entendendo o que está travando as matrículas e só depois decido o que postar, onde divulgar e como saber se funcionou.</p>
+<!-- SERVIÇOS · tracklist: poucas opções à vista (Hick), faixa principal destacada (Von Restorff) -->
+<section class="servicos secao" id="servicos" aria-labelledby="t-servicos">
+  <div class="wrap">
+    <div class="serv-cab">
+      <div class="revela">
+        <span class="lado">Lado B · os serviços</span>
+        <h2 id="t-servicos" style="margin-top:16px">Serviços para escolas de música e professores</h2>
+        <p class="lead">Sem pacote engessado. Você começa pelo que faz sentido para a sua escola agora, e cada faixa prepara a próxima.</p>
       </div>
-      <ol class="faixas">
-        <li class="revela"><span class="n">01</span><h3>Entender o problema</h3><p>Olho seu Instagram, seu Google e seu atendimento no WhatsApp, com olhar de quem faz marketing e de quem já foi aluna.</p></li>
-        <li class="revela"><span class="n">02</span><h3>Deixar claro por que você</h3><p>Definimos para quem você ensina e o que te diferencia da escola da esquina, de um jeito que a pessoa entenda em cinco segundos.</p></li>
-        <li class="revela"><span class="n">03</span><h3>Criar o conteúdo certo</h3><p>Roteiros, vídeos e posts com um objetivo claro: fazer a pessoa marcar uma aula experimental ou se matricular.</p></li>
-        <li class="revela"><span class="n">04</span><h3>Divulgar e medir</h3><p>Instagram, Google e anúncios, acompanhando quantas pessoas chamaram, quantas fizeram aula e quantas se matricularam.</p></li>
-      </ol>
+      <div class="comece revela">
+        <b>Qual é o seu momento?</b>
+        <div class="escolha" role="group" aria-label="Escolha o seu momento">
+          <button type="button" data-abre="trk-call">Quero entender o que trava as matrículas</button>
+          <button type="button" data-abre="trk-palco">Quero o perfil pronto para receber aluno</button>
+          <button type="button" data-vai="kit">Quero fazer sozinho, gastando pouco</button>
+        </div>
+      </div>
     </div>
-  </section>
 
-  <section class="kit secao faixa" id="kit">
-    <div class="miolo">
+    <div class="tracklist">
+      <details class="trk revela" id="trk-call">
+        <summary><span class="n">01</span><span><h3>Call de Posicionamento</h3><span class="sub">Clareza antes de investir.</span></span><span class="dur">60 min</span><span class="mais" aria-hidden="true">+</span></summary>
+        <div class="trk-corpo">
+          <ul><li>Diagnóstico do seu perfil</li><li>O que está travando as matrículas</li><li>Plano de ação por escrito</li><li>Desconto no PALCO em até 30 dias</li></ul>
+          <a class="btn b-ambar" href="https://wa.me/5531972480675?text=Oi%2C%20Isabelly%21%20Quero%20agendar%20uma%20Call%20de%20Posicionamento." target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Agendar a call</a>
+        </div>
+      </details>
+
+      <details class="trk principal revela" id="trk-palco" open>
+        <summary><span class="n">02</span><span><h3>PALCO Start <span class="faixa-tag">faixa principal</span></h3><span class="sub">Seu Instagram pronto para receber aluno, do diagnóstico ao conteúdo.</span></span><span class="dur">15 dias úteis</span><span class="mais" aria-hidden="true">+</span></summary>
+        <div class="trk-corpo">
+          <ul><li>Diagnóstico e posicionamento</li><li>Bio, destaques e posts fixados</li><li>Linha visual do perfil</li><li>6 carrosséis e 6 vídeos</li><li>Guia PALCO para continuar sozinho</li><li>30 dias de acompanhamento</li></ul>
+          <a class="btn b-terra" href="https://wa.me/5531972480675?text=Oi%2C%20Isabelly%21%20Quero%20saber%20mais%20sobre%20o%20PALCO%20Start%20para%20a%20minha%20escola." target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Quero o PALCO Start</a>
+        </div>
+      </details>
+
+      <details class="trk revela">
+        <summary><span class="n">03</span><span><h3>Gestão do Instagram</h3><span class="sub">Constância sem você pensar nisso toda semana.</span></span><span class="dur">mensal · mínimo 3 meses</span><span class="mais" aria-hidden="true">+</span></summary>
+        <div class="trk-corpo">
+          <ul><li>Planejamento e roteiros do mês</li><li>Gravação e edição de vídeos</li><li>Design, legendas e agendamento</li><li>Relatório de contatos e matrículas</li></ul>
+          <a class="btn b-ambar" href="https://wa.me/5531972480675?text=Oi%2C%20Isabelly%21%20Quero%20saber%20como%20funciona%20a%20gest%C3%A3o%20mensal%20do%20Instagram." target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Quero a gestão</a>
+        </div>
+      </details>
+
+      <details class="trk revela">
+        <summary><span class="n">04</span><span><h3>Tráfego pago</h3><span class="sub">Anúncios para quem procura aula de música agora, com Nathan Rodrigues.</span></span><span class="dur">mensal · verba à parte</span><span class="mais" aria-hidden="true">+</span></summary>
+        <div class="trk-corpo">
+          <ul><li>Campanhas para aula experimental e matrícula</li><li>Acompanhamento dos contatos no WhatsApp</li><li>Relatório de resultados</li><li>Entra com o perfil pronto, para não queimar verba</li></ul>
+          <a class="btn b-ambar" href="https://wa.me/5531972480675?text=Oi%2C%20Isabelly%21%20Quero%20saber%20sobre%20an%C3%BAncios%20%28tr%C3%A1fego%20pago%29%20para%20a%20minha%20escola." target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Quero anunciar</a>
+        </div>
+      </details>
+
+      <details class="trk revela">
+        <summary><span class="n">05</span><span><h3>Mentoria para escolas</h3><span class="sub">Encontros em grupo para donos de escola. Em breve.</span></span><span class="dur">lista de espera</span><span class="mais" aria-hidden="true">+</span></summary>
+        <div class="trk-corpo">
+          <ul><li>Para quem quer fazer o próprio marketing com método</li><li>Abre quando os próximos casos estiverem documentados</li></ul>
+          <a class="btn b-ambar" href="https://wa.me/5531972480675?text=Oi%2C%20Isabelly%21%20Quero%20entrar%20na%20lista%20de%20espera%20da%20mentoria%20para%20escolas%20de%20m%C3%BAsica." target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Entrar na lista de espera</a>
+        </div>
+      </details>
+    </div>
+  </div>
+<svg class="onda" style="--c:var(--off)" aria-hidden="true"><use href="#i-onda"/></svg>
+</section>
+
+<!-- KIT · o single -->
+<section class="kit secao" id="kit" aria-labelledby="t-kit">
+  <div class="wrap">
+    <div class="single revela" aria-hidden="true">
+      <div class="vinil"></div>
+      <div class="capa">
+        <p class="tit"><small>O SINGLE · 30 DIAS</small>Kit Matrículas Abertas</p>
+        <img src="img/chao-recorte-480.webp" srcset="img/chao-recorte-480.webp 480w, img/chao-recorte.webp 1000w" sizes="(max-width:900px) 200px, 300px" alt="" width="480" height="521" loading="lazy" decoding="async">
+        <p class="preco-selo">R$ 37<small>uma vez só</small></p>
+      </div>
+    </div>
+    <div class="revela">
+      <span class="lado">O single · para começar sozinho</span>
+      <h2 id="t-kit">Kit Matrículas <em class="s">Abertas</em></h2>
+      <p class="lead">30 dias de conteúdo pronto para atrair alunos pelo Instagram. Você publica o primeiro post hoje, em uns 15 minutos por dia, só com celular e Canva.</p>
+      <ul class="kit-itens">
+        <li><div><b>Calendário de 30 dias</b><span>O que postar em cada dia.</span></div></li>
+        <li><div><b>Roteiros de vídeo</b><span>Para qualquer instrumento.</span></div></li>
+        <li><div><b>Legendas prontas</b><span>Para escola e professor particular.</span></div></li>
+        <li><div><b>Modelos no Canva</b><span>Com aula curta de edição.</span></div></li>
+        <li><div><b>3 vídeos de exemplo</b><span>Veja antes de gravar o seu.</span></div></li>
+        <li><div><b>Checklist diário</b><span>Uma página para imprimir.</span></div></li>
+      </ul>
+      <div class="kit-compra">
+        <p class="preco">R$ 37<small>pagamento único, sem mensalidade</small></p>
+        <a class="btn b-terra" id="btn-kit" data-checkout="" href="https://wa.me/5531972480675?text=Oi%2C%20Isabelly%21%20Quero%20entrar%20na%20lista%20de%20espera%20do%20Kit%20Matr%C3%ADculas%20Abertas." target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg><span>Entrar na lista de espera</span></a>
+      </div>
+      <p class="garantia" id="kit-nota">O kit abre em breve. Na compra: acesso na hora pela Kiwify, Pix ou cartão e 7 dias de garantia.</p>
+    </div>
+  </div>
+<svg class="onda" style="--c:var(--papel)" aria-hidden="true"><use href="#i-onda"/></svg>
+</section>
+
+<section class="resultados secao" id="resultados" aria-labelledby="t-resultados">
+  <div class="wrap">
+    <div class="res-cab revela">
+      <span class="lado">Os cases</span>
+      <h2 id="t-resultados">Resultado com método, <em class="s">não com sorte</em></h2>
+      <p class="lead">De onde o perfil partiu, o que eu vi, o que mudamos e o que aconteceu depois. Os números são do próprio Instagram dos clientes.</p>
+    </div>
+
+    <article class="case revela">
       <div>
-        <p class="catalogo">Comece por aqui · para escolas e professores de música</p>
-        <h2>Kit Matrículas Abertas</h2>
-        <p class="promessa">30 dias de conteúdo pronto para atrair alunos pelo Instagram. Você publica o primeiro post hoje.</p>
-        <ul class="lista">
-          <li><b>Calendário</b><span>O que postar em cada dia, durante 30 dias.</span></li>
-          <li><b>Roteiros e legendas</b><span>Textos prontos para os seus vídeos e posts, para adaptar ao seu instrumento.</span></li>
-          <li><b>Modelos no Canva</b><span>Posts e stories editáveis, com uma aula curta mostrando como trocar foto, cor e texto.</span></li>
-        </ul>
-        <p class="ver-mais"><a class="link" href="/kit">Ver tudo o que vem no kit →</a></p>
-      </div>
-      <div class="vitrine revela">
-        <div class="celulares" aria-label="Exemplos de posts do kit">
-          <div class="celular"><div class="tela a"><span class="dia">Dia 1</span><p class="gancho">Por que eu <em>ensino</em> música</p><span class="rodape-post">Apresentação</span></div></div>
-          <div class="celular"><div class="tela b"><span class="dia">Dia 8</span><p class="gancho">O que acontece na <em>primeira aula</em></p><span class="rodape-post">Bastidores</span></div></div>
-          <div class="celular"><div class="tela c"><span class="dia">Dia 22</span><p class="gancho">Matrículas abertas para 2027</p><span class="rodape-post">Convite</span></div></div>
-        </div>
-        <div class="compra">
-          <div class="preco"><div class="selo" aria-hidden="true"><div class="anel"><small>Kit</small><span>R$ 37</span></div></div><p><b>Pagamento único</b>acesso na hora, sem mensalidade</p></div>
-          <a class="botao" href="/kit">Quero conhecer o kit</a>
-          <p class="confianca"><span>Pagamento seguro pela Kiwify</span><span>7 dias de garantia</span></p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="provas secao escuro faixa" id="resultados">
-    <div class="miolo">
-      <div class="cabeca">
-        <h2 class="revela">Resultado com método, <em>não com sorte</em></h2>
-        <p class="revela">Em cada projeto, mostro de onde o perfil partiu, o que eu identifiquei, o que mudamos e o que aconteceu depois. Os números são do próprio Instagram dos clientes.</p>
-      </div>
-      <article class="caso revela">
-        <div>
-          <p class="catalogo">01 · maio a julho de 2026</p>
+        <div class="case-cab">
+          <span class="quando">Maio a julho de 2026</span>
           <h3>FonoStart</h3>
-          <p class="quem">Escola de técnica vocal para cantores · Mayra Freire</p>
-          <p class="resumo">Em dois meses, o perfil passou a chegar a <b>quase seis vezes mais pessoas</b>, e os cliques para falar com a escola <b>mais que quadruplicaram</b>.</p>
-          <div class="passos">
-            <div><b>Antes</b><span>A escola já postava, mas quase só os próprios seguidores viam. Pouca gente nova chegava, e pouca gente clicava para falar com a escola.</span></div>
-            <div><b>O que vi</b><span>O problema não era postar mais. Era postar o conteúdo certo, para a pessoa certa, no formato que o Instagram mais mostra hoje.</span></div>
-            <div><b>O que mudamos</b><span>Vídeos curtos (Reels) como formato principal e temas que interessam a cantores que ainda não conheciam a escola.</span></div>
-            <div><b>Depois</b><span>7 em cada 10 visualizações passaram a vir de pessoas que ainda não seguiam a FonoStart.</span></div>
-          </div>
-          <div class="numeros">
-            <div><b>104 mil → 612 mil</b><small>pessoas alcançadas no mês, de maio a junho</small></div>
-            <div><b>−66 → +1.733</b><small>novos seguidores no mês, já descontando quem saiu</small></div>
-            <div><b>92 → 427</b><small>cliques no link do perfil, de maio a julho</small></div>
-            <div><b>3.995 → 8.002</b><small>visitas ao perfil, de maio a junho</small></div>
-          </div>
+          <span class="quem">Escola de técnica vocal para cantores · Mayra Freire</span>
         </div>
-        <div class="grafico" role="img" aria-label="Visualizações por mês: maio 190 mil, junho 1,13 milhão, julho 1,36 milhão">
-          <h4>Visualizações por mês</h4>
-          <div class="barras">
-            <div class="barra-c"><span class="v">190 mil</span><i style="height:14%"></i></div>
-            <div class="barra-c"><span class="v">1,13 mi</span><i style="height:83%"></i></div>
-            <div class="barra-c"><span class="v">1,36 mi</span><i style="height:100%"></i></div>
-          </div>
-          <div class="meses"><span>Mai</span><span>Jun</span><span>Jul</span></div>
+        <p class="case-resumo">Em dois meses, o perfil passou a chegar a <b>quase seis vezes mais pessoas</b>, e os cliques para falar com a escola <b>mais que quadruplicaram</b>.</p>
+        <div class="etapas">
+          <div><b>Antes</b><span>A escola já postava, mas quase só os próprios seguidores viam.</span></div>
+          <div><b>O que vi</b><span>O problema não era postar mais. Era postar o conteúdo certo, para a pessoa certa, no formato que o Instagram mais mostra.</span></div>
+          <div><b>O que mudamos</b><span>Reels como formato principal e temas que interessam a cantores que ainda não conheciam a escola.</span></div>
+          <div><b>Depois</b><span>7 em cada 10 visualizações passaram a vir de quem ainda não seguia a FonoStart.</span></div>
+        </div>
+      </div>
+      <div>
+        <div class="metricas">
+          <div><strong>104 mil → 612 mil</strong><span>pessoas alcançadas no mês, de maio a junho</span></div>
+          <div><strong>−66 → +1.733</strong><span>novos seguidores no mês, já descontando quem saiu</span></div>
+          <div><strong>92 → 427</strong><span>cliques no link do perfil, de maio a julho</span></div>
+          <div><strong>3.995 → 8.002</strong><span>visitas ao perfil, de maio a junho</span></div>
+        </div>
+        <div class="barras" role="img" aria-label="Visualizações por mês: maio 190 mil, junho 1,13 milhão, julho 1,36 milhão">
+          <p class="tit4">Visualizações por mês</p>
+          <div class="barra"><span>Mai</span><i style="width:14%"></i><b>190 mil</b></div>
+          <div class="barra"><span>Jun</span><i style="width:83%"></i><b>1,13 mi</b></div>
+          <div class="barra"><span>Jul</span><i style="width:100%"></i><b>1,36 mi</b></div>
           <p>De 190 mil para 1,36 milhão de visualizações por mês em dois meses.</p>
         </div>
-      </article>
-      <article class="caso-2 revela">
-        <div class="caso-2-texto">
-          <p class="catalogo">02 · em andamento</p>
-          <h3>Studio de Música Letícia Bertoldi</h3>
-          <p class="quem">Escola de música em Pinhalzinho · Letícia Bertoldi</p>
-          <div class="passos">
-            <div><b>Antes</b><span>Aulas de qualidade, mas um Instagram que não mostrava quem era a Letícia nem como era estudar com ela.</span></div>
-            <div><b>O que mudamos</b><span>Um perfil com a cara dela: personalidade, bastidores do studio e convites diretos para começar, com planejamento, roteiros e visual novos.</span></div>
-            <div><b>Agora</b><span>Os quatro primeiros posts da nova fase já estão no ar. Os números entram aqui quando o primeiro ciclo fechar.</span></div>
-          </div>
-          <p class="ver"><span class="status">Nova fase no ar</span><a class="link" href="https://www.instagram.com/bertoldi_leticia/" target="_blank" rel="noopener">Ver o perfil @bertoldi_leticia ↗</a></p>
-        </div>
-        <div class="posts" aria-label="Vídeo da Letícia e dois posts da nova fase do perfil">
-          <figure class="video-feedback">
-            <video controls playsinline preload="none" poster="img/leticia-video-capa.jpg" width="720" height="1280">
-              <source src="video/leticia-depoimento.mp4" type="video/mp4">
-            </video>
-            <figcaption>A Letícia vendo os posts · ative o som</figcaption>
-          </figure>
-          <figure><img src="img/leticia-1.webp" alt="Post 'Quem é essa?' apresentando a Letícia com um livro de partituras" width="350" height="464" loading="lazy"><figcaption>Apresentação</figcaption></figure>
-          <figure><img src="img/leticia-2.webp" alt="Post 'Bora começar no Studio?' com a Letícia deitada segurando um violão" width="350" height="464" loading="lazy"><figcaption>Convite para começar</figcaption></figure>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <section class="sobre secao escuro faixa" id="sobre">
-    <figure class="sobre-foto">
-      <img src="img/palco.webp" alt="Isabelly cantando no palco, sob feixes de luz" width="1600" height="1066" loading="lazy">
-    </figure>
-    <div class="miolo">
-      <div class="revela">
-        <p class="sobrelinha">Sobre</p>
-        <h2>Penso como estrategista. Sinto como aluna.</h2>
-        <div class="corpo">
-          <p>Cuido da <strong>estratégia, da marca, dos textos e dos vídeos</strong>. Não para fazer de tudo, mas para olhar a comunicação inteira: qual é o problema, como as pessoas veem a sua escola hoje, como deveriam ver e o que precisa ficar claro.</p>
-          <p>Há mais de três anos estudo canto. Já passei por diferentes professores, escolas e formatos, e sei o que faz um aluno escolher, desistir ou indicar. Isso muda a forma como eu comunico uma escola.</p>
-        </div>
-        <blockquote>Antes do post, a estratégia. O resto é consequência.</blockquote>
       </div>
-    </div>
-  </section>
+      <div class="posts-wrap">
+        <div class="posts" id="posts-fono" tabindex="0" aria-label="Posts criados para a FonoStart">
+          <img src="img/port/fonostart-1-320.webp" srcset="img/port/fonostart-1-320.webp 320w, img/port/fonostart-1.webp 640w" sizes="210px" alt="Carrossel da FonoStart sobre diagnóstico vocal" width="640" height="800" loading="lazy" decoding="async">
+          <img src="img/port/fonostart-2-320.webp" srcset="img/port/fonostart-2-320.webp 320w, img/port/fonostart-2.webp 640w" sizes="210px" alt="Post da FonoStart mostrando o perfil da escola" width="640" height="800" loading="lazy" decoding="async">
+          <img src="img/port/fonostart-3-320.webp" srcset="img/port/fonostart-3-320.webp 320w, img/port/fonostart-3.webp 640w" sizes="210px" alt="Post contando como a FonoStart nasceu" width="640" height="800" loading="lazy" decoding="async">
+          <img src="img/port/fonostart-4-320.webp" srcset="img/port/fonostart-4-320.webp 320w, img/port/fonostart-4.webp 640w" sizes="210px" alt="Post sobre a FonoStart atendendo alunos em outros países" width="640" height="800" loading="lazy" decoding="async">
+          <img src="img/port/fonostart-5-320.webp" srcset="img/port/fonostart-5-320.webp 320w, img/port/fonostart-5.webp 640w" sizes="210px" alt="Post da FonoStart sobre exercício de agudo" width="640" height="800" loading="lazy" decoding="async">
+          <img src="img/port/fonostart-6-320.webp" srcset="img/port/fonostart-6-320.webp 320w, img/port/fonostart-6.webp 640w" sizes="210px" alt="Post da FonoStart sobre entender a causa no treino vocal" width="640" height="800" loading="lazy" decoding="async">
+        </div>
+        <div class="posts-nav"><p>Alguns dos posts criados para a FonoStart.</p><div><button type="button" data-alvo="posts-fono" data-dir="-1" aria-label="Posts anteriores">←</button><button type="button" data-alvo="posts-fono" data-dir="1" aria-label="Próximos posts">→</button></div></div>
+      </div>
+    </article>
 
-  <section class="faq secao faixa" id="trabalhar">
-    <div class="miolo final-home">
+    <article class="case revela">
       <div>
-        <p class="sobrelinha">Trabalhe comigo</p>
-        <h2>Por onde começar?</h2>
-        <figure class="retrato foto respiro">
-          <img src="img/bastidores.webp" alt="Isabelly rindo com o celular na mão, em um parque" width="760" height="950" loading="lazy">
+        <div class="case-cab">
+          <span class="quando">Em andamento</span>
+          <h3>Studio Letícia Bertoldi</h3>
+          <span class="quem">Escola de música em Pinhalzinho · Letícia Bertoldi</span>
+        </div>
+        <div class="etapas">
+          <div><b>Antes</b><span>Aulas de qualidade, mas um Instagram que não mostrava quem era a Letícia nem como era estudar com ela.</span></div>
+          <div><b>O que mudamos</b><span>Um perfil com a cara dela: personalidade, bastidores do studio, humor e convites diretos para começar, com planejamento, roteiros e visual novos.</span></div>
+          <div><b>Agora</b><span>A nova fase está no ar. Os números entram aqui quando o primeiro ciclo fechar.</span></div>
+        </div>
+        <p style="margin-top:22px"><a class="link" href="https://www.instagram.com/bertoldi_leticia/" target="_blank" rel="noopener">Ver o perfil @bertoldi_leticia →</a></p>
+      </div>
+      <div class="case-video">
+        <figure class="celular">
+          <video controls playsinline preload="none" poster="img/leticia-video-capa.webp" width="360" height="640"><source src="video/leticia-depoimento.mp4" type="video/mp4"></video>
+          <figcaption>A Letícia vendo os novos posts · ative o som</figcaption>
         </figure>
+        <p class="case-resumo">A reação da Letícia ao ver o perfil novo pela primeira vez.</p>
       </div>
-      <div class="opcoes">
-        <div class="opcao revela">
-          <div><h3>Quero fazer eu mesmo</h3><p>O Kit Matrículas Abertas traz 30 dias de conteúdo pronto para você postar com estratégia, em 15 minutos por dia.</p></div>
-          <a class="botao" href="/kit">Ver o kit · R$ 37</a>
+      <div class="posts-wrap">
+        <div class="posts" id="posts-leti" tabindex="0" aria-label="Posts criados para o Studio Letícia Bertoldi">
+          <img src="img/port/leticia-1-320.webp" srcset="img/port/leticia-1-320.webp 320w, img/port/leticia-1.webp 640w" sizes="210px" alt="Carrossel do Studio Letícia Bertoldi: seu mundo musical começa aqui" width="640" height="800" loading="lazy" decoding="async">
+          <img src="img/port/leticia-2-320.webp" srcset="img/port/leticia-2-320.webp 320w, img/port/leticia-2.webp 640w" sizes="210px" alt="Post com cachorro de jaqueta tocando guitarra: escolha seu instrumento" width="640" height="800" loading="lazy" decoding="async">
+          <img src="img/port/leticia-3-320.webp" srcset="img/port/leticia-3-320.webp 320w, img/port/leticia-3.webp 640w" sizes="210px" alt="Post: não tenho fôrma de voz, com alunas cantando no recital" width="640" height="800" loading="lazy" decoding="async">
+          <img src="img/port/leticia-4-320.webp" srcset="img/port/leticia-4-320.webp 320w, img/port/leticia-4.webp 640w" sizes="210px" alt="Post: rolou o match, com o perfil do studio" width="640" height="800" loading="lazy" decoding="async">
+          <img src="img/port/leticia-5-320.webp" srcset="img/port/leticia-5-320.webp 320w, img/port/leticia-5.webp 640w" sizes="210px" alt="Carrossel: bora começar no studio" width="640" height="800" loading="lazy" decoding="async">
+          <img src="img/port/leticia-6-320.webp" srcset="img/port/leticia-6-320.webp 320w, img/port/leticia-6.webp 640w" sizes="210px" alt="Post sobre matrículas 2027 com a turma do recital" width="640" height="800" loading="lazy" decoding="async">
         </div>
-        <div class="opcao revela">
-          <div><h3>Quero que façam por mim</h3><p>Na In Design, minha agência, cuidamos de tudo: estratégia, conteúdo, vídeos e anúncios, com relatório mensal de contatos e matrículas.</p></div>
-          <a class="botao escuro-btn" href="https://wa.me/5531972480675?text=Ol%C3%A1%2C%20Isabelly!%20Quero%20saber%20mais%20sobre%20a%20gest%C3%A3o%20de%20marketing%20para%20a%20minha%20escola." target="_blank" rel="noopener">Conversar no WhatsApp</a>
-        </div>
+        <div class="posts-nav"><p>Alguns dos posts criados para o Studio Letícia Bertoldi.</p><div><button type="button" data-alvo="posts-leti" data-dir="-1" aria-label="Posts anteriores">←</button><button type="button" data-alvo="posts-leti" data-dir="1" aria-label="Próximos posts">→</button></div></div>
       </div>
+    </article>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS: troque cada .depo-card.vazio por um depoimento real
+     <figure class="depo-card"><blockquote>texto</blockquote><cite><b>Nome</b>Escola · cidade</cite></figure> -->
+<section class="depo secao" aria-labelledby="t-depo">
+  <div class="wrap">
+    <h2 id="t-depo" class="revela">O que dizem as escolas</h2>
+    <div class="depo-grade">
+      <figure class="depo-card vazio revela"><blockquote>Espaço para o depoimento 1</blockquote><cite><b>Nome do cliente</b>Escola · cidade</cite></figure>
+      <figure class="depo-card vazio revela"><blockquote>Espaço para o depoimento 2</blockquote><cite><b>Nome do cliente</b>Escola · cidade</cite></figure>
+      <figure class="depo-card vazio revela"><blockquote>Espaço para o depoimento 3</blockquote><cite><b>Nome do cliente</b>Escola · cidade</cite></figure>
     </div>
-  </section>
+  </div>
+<svg class="onda" style="--c:var(--oliva)" aria-hidden="true"><use href="#i-onda"/></svg>
+</section>
+
+<section class="sobre secao" id="sobre" aria-labelledby="t-sobre">
+  <div class="wrap">
+    <div class="sobre-foto revela"><img src="img/cadeira-recorte-460.webp" srcset="img/cadeira-recorte-460.webp 460w, img/cadeira-recorte.webp 900w" sizes="(max-width:860px) 320px, 440px" alt="Isabelly Pugione sentada ao contrário numa cadeira de madeira" width="900" height="1389" loading="lazy" decoding="async"></div>
+    <div class="sobre-txt revela">
+      <span class="lado">Quem assina</span>
+      <h2 id="t-sobre">Prazer, <em class="s">Isabelly Pugione.</em></h2>
+      <p>Sou <b>estrategista de marketing para escolas de música e professores</b>. Cuido da estratégia, da marca, dos textos e dos vídeos. Não para fazer de tudo, mas para olhar a comunicação inteira: qual é o problema, como as pessoas veem a sua escola hoje e o que precisa ficar claro.</p>
+      <p>Estudo canto há mais de três anos e sou esposa de músico. Já passei por diferentes professores, escolas e formatos, e sei o que faz um aluno escolher, desistir ou indicar. Os anúncios ficam com o <b>Nathan Rodrigues</b>, que cuida do tráfego pago e dos números.</p>
+      <p class="citacao">Penso como estrategista. Sinto como aluna.</p>
+      <div class="tags"><span>Estratégia e posicionamento</span><span>Roteiro e vídeo</span><span>Instagram para escolas</span><span>Anúncios</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="faq secao" id="duvidas" aria-labelledby="t-faq">
+  <div class="wrap">
+    <div class="revela">
+      <span class="lado">Bis · dúvidas</span>
+      <h2 id="t-faq">Perguntas frequentes</h2>
+      <p class="lead">Não achou a sua? Me chama no WhatsApp, eu respondo pessoalmente.</p>
+    </div>
+    <div class="faq-lista revela">
+      <details><summary>Por onde eu começo?</summary><p>Se você quer fazer sozinho e gastar pouco, comece pelo Kit Matrículas Abertas. Se quer entender o que está travando as matrículas antes de investir, a Call de Posicionamento. Se quer o perfil pronto para receber aluno, o PALCO Start.</p></details>
+      <details><summary>Qual a diferença entre o PALCO Start e a gestão?</summary><p>O PALCO Start é um projeto de 15 dias úteis para deixar o perfil pronto: posicionamento, visual e os primeiros conteúdos. A gestão é mensal: eu sigo cuidando da estratégia e da produção mês a mês.</p></details>
+      <details><summary>Por que os serviços não têm preço no site?</summary><p>Cada escola chega num momento diferente. Na conversa eu entendo o seu caso e te mando a proposta certa, sem pacote que não serve para você.</p></details>
+      <details><summary>Vocês prometem número de matrículas?</summary><p>Não. Matrícula também depende de atendimento, preço e cidade, coisas que eu não controlo. Eu prometo método, entrega e acompanhamento, e mostro os números do seu perfil todo mês.</p></details>
+      <details><summary>Atende só no Vale do Aço?</summary><p>Não. O atendimento é online, para escolas e professores de todo o Brasil.</p></details>
+      <details><summary>Sou professor particular. Serve para mim?</summary><p>Serve. O kit tem legendas em versão para professor particular, e os serviços se adaptam a quem dá aula sozinho.</p></details>
+      <details><summary>A verba dos anúncios está inclusa no tráfego pago?</summary><p>Não. A verba é paga direto ao Instagram ou ao Google e fica separada do serviço. Na conversa a gente define um valor que faça sentido para a sua escola.</p></details>
+      <details><summary>Preciso aparecer nos vídeos?</summary><p>Ajuda muito, porque as pessoas escolhem professor, não logotipo. Mas a gente encontra um formato que funcione para você: bastidores, alunos, mãos no instrumento.</p></details>
+    </div>
+  </div>
+<svg class="onda" style="--c:var(--terra)" aria-hidden="true"><use href="#i-onda"/></svg>
+</section>
+
+<!-- CONTATO · fim forte (regra do pico-fim) -->
+<section class="contato secao" id="contato" aria-labelledby="t-contato">
+  <div class="wrap">
+    <div class="contato-txt revela">
+      <h2 id="t-contato">Vamos olhar para a sua escola <em class="s">com estratégia?</em></h2>
+      <p class="lead">Me conta o momento da sua escola no WhatsApp. Eu respondo pessoalmente e te digo por onde faz sentido começar.</p>
+      <div class="intencoes">
+        <a class="btn b-preto" href="https://wa.me/5531972480675?text=Oi%2C%20Isabelly%21%20Quero%20agendar%20uma%20Call%20de%20Posicionamento." target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Agendar a call</a>
+        <a class="btn b-claro" href="https://wa.me/5531972480675?text=Oi%2C%20Isabelly%21%20Vim%20pelo%20site%20e%20quero%20conversar%20sobre%20a%20minha%20escola." target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Falar de outro assunto</a>
+      </div>
+      <p class="alt">Prefere outro canal? WhatsApp (31) 97248-0675 ou direct no Instagram <a href="https://www.instagram.com/isabelly_pugione/" target="_blank" rel="noopener">@isabelly_pugione</a></p>
+    </div>
+    <img class="contato-foto revela" src="img/sorriso-recorte-420.webp" srcset="img/sorriso-recorte-420.webp 420w, img/sorriso-recorte.webp 900w" sizes="(max-width:860px) 260px, 380px" alt="Isabelly Pugione sorrindo" width="900" height="1258" loading="lazy" decoding="async">
+  </div>
+</section>
+
+<aside class="agencia" aria-label="Agência para outros negócios">
+  <div class="wrap">
+    <p>Não tem escola de música? Para outros negócios, conheça a <b>Pugione Mkt</b>, minha agência de marketing e audiovisual.</p>
+    <span class="breve" data-agencia>Site em breve</span>
+  </div>
+</aside>
+
 </main>
 
-<footer class="rodape faixa">
-  <div class="miolo">
+<footer class="rodape">
+  <div class="wrap">
     <div>
-      <a class="assinatura" href="#inicio">Isabelly <span style="color:var(--terracota)">Pugione</span></a>
-      <p class="tag">Estratégia e marketing para quem vive de música.</p>
+      <img src="img/logo-claro.webp" alt="Isabelly Pugione" width="450" height="67" loading="lazy" decoding="async">
+      <p>Estratégia e marketing para quem vive de música.</p>
     </div>
     <div>
-      <h4>Contato</h4>
+      <p class="rot">Contato</p>
       <ul>
-        <li>WhatsApp <span class="zap">(31) 97248-0675</span></li>
-        <li><a href="https://wa.me/5531972480675" target="_blank" rel="noopener">Abrir conversa no WhatsApp ↗</a></li>
+        <li><a href="https://wa.me/5531972480675?text=Oi%2C%20Isabelly%21%20Vim%20pelo%20site." target="_blank" rel="noopener">WhatsApp (31) 97248-0675</a></li>
         <li><a href="https://www.instagram.com/isabelly_pugione/" target="_blank" rel="noopener">@isabelly_pugione</a></li>
       </ul>
     </div>
     <div>
-      <h4>Links</h4>
+      <p class="rot">Links</p>
       <ul>
-        <li><a href="/kit">Kit Matrículas Abertas</a></li>
-        <li>Agência: <a href="https://www.instagram.com/agenciain_design/" target="_blank" rel="noopener">In Design</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#kit">Kit Matrículas Abertas</a></li>
         <li><a href="politica.html">Política de privacidade</a></li>
       </ul>
     </div>
-    <div class="base"><span>© 2026 Isabelly Pugione · Vale do Aço, MG · atendimento em todo o Brasil</span></div>
+    <p class="copy">© 2026 Isabelly Pugione · Vale do Aço, MG · atendimento online para todo o Brasil</p>
   </div>
 </footer>
 
+<div class="barra-cel" id="barra-cel">
+  <a class="btn b-ambar" href="https://wa.me/5531972480675?text=Oi%2C%20Isabelly%21%20Vim%20pelo%20site%20e%20quero%20conversar%20sobre%20a%20minha%20escola." target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Conversar</a>
+  <a class="btn b-claro" href="#kit">Kit · R$ 37</a>
+</div>
 
-
-<script>
-(function () {
-  if ('IntersectionObserver' in window) {
-    var io = new IntersectionObserver(function (es) {
-      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.remove('fora'); io.unobserve(e.target); } });
-    }, { rootMargin: '0px 0px -8% 0px' });
-    document.querySelectorAll('.revela').forEach(function (el) {
-      var r = el.getBoundingClientRect();
-      if (r.top > window.innerHeight) { el.classList.add('fora'); io.observe(el); }
-    });
-  }
-})();
-</script>
-
+<script src="script.js" defer></script>
 </body>
 </html>
