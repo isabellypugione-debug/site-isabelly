@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Marketing para escolas de música e professores | Isabelly Pugione</title>
+<meta name="claude:search" content="Site da Isabelly Pugione, estrategista de marketing para escolas de música e professores. Mostra serviços, o Kit Matrículas Abertas, resultados de clientes, perguntas frequentes e contato pelo WhatsApp. Visual de capa de disco, com títulos condensados em caixa alta, vinil girando e tons de terracota e âmbar.">
+<meta name="description" content="Estratégia, conteúdo e anúncios para escolas de música e professores encherem as turmas pelo Instagram. Conheça os serviços, o Kit Matrículas Abertas e resultados reais de clientes.">
+<link rel="canonical" href="https://isabellypugione.com.br/">
+<meta name="theme-color" content="#642714">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Isabelly Pugione">
+<meta property="og:title" content="Marketing para escolas de música e professores | Isabelly Pugione">
+<meta property="og:description" content="Estratégia, conteúdo e anúncios para escolas de música e professores encherem as turmas pelo Instagram.">
+<meta property="og:url" content="https://isabellypugione.com.br/">
+<meta property="og:image" content="https://isabellypugione.com.br/img/compartilhar.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/img/favicon.svg">
+<link rel="icon" type="image/png" sizes="48x48" href="/img/favicon-48.png">
+<link rel="apple-touch-icon" href="/img/favicon-180.png">
+<link rel="preload" href="fonts/league-gothic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/poppins-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/cormorant-600i.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/ondas-ambar.svg">
+<link rel="preload" as="image" href="img/hero-recorte-560.webp" imagesrcset="img/hero-recorte-560.webp 560w, img/hero-recorte.webp 1100w" imagesizes="(max-width:860px) 320px, 520px" fetchpriority="high">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Person","@id":"https://isabellypugione.com.br/#isabelly","name":"Isabelly Pugione","jobTitle":"Estrategista de marketing para escolas de música","url":"https://isabellypugione.com.br/","image":"https://isabellypugione.com.br/img/hero-recorte.webp","sameAs":["https://www.instagram.com/isabelly_pugione/"],"knowsAbout":["Marketing para escolas de música","Instagram para professores de música","Captação de alunos","Tráfego pago","Produção de vídeo"]},
+{"@type":"ProfessionalService","@id":"https://isabellypugione.com.br/#servico","name":"Isabelly Pugione · Marketing para escolas de música","description":"Estratégia, conteúdo, vídeo e anúncios para escolas de música e professores atraírem alunos.","url":"https://isabellypugione.com.br/","image":"https://isabellypugione.com.br/img/compartilhar.jpg","telephone":"+55 31 97248-0675","address":{"@type":"PostalAddress","addressRegion":"MG","addressCountry":"BR"},"areaServed":{"@type":"Country","name":"Brasil"},"founder":{"@id":"https://isabellypugione.com.br/#isabelly"},
+"hasOfferCatalog":{"@type":"OfferCatalog","name":"Serviços","itemListElement":[
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Call de Posicionamento","description":"Diagnóstico do perfil e plano de ação escrito em 60 minutos."}},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"PALCO Start","description":"Implementação de perfil do Instagram para escolas de música em 15 dias úteis."}},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Gestão mensal do Instagram","description":"Estratégia, roteiros, vídeos, design, legendas e relatório mensal."}},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mentoria para escolas de música","description":"Estruturação da escola de música inteira: marketing, comercial, serviços, pedagógico, rotina e números."}},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Tráfego pago para escolas de música","description":"Anúncios para levar a escola a quem procura aula de música."}}]}},
+{"@type":"Product","name":"Kit Matrículas Abertas","description":"30 dias de conteúdo pronto para escolas e professores de música atraírem alunos pelo Instagram.","brand":{"@type":"Brand","name":"Isabelly Pugione"},"image":"https://isabellypugione.com.br/img/chao-recorte.webp","offers":{"@type":"Offer","price":"37.00","priceCurrency":"BRL","availability":"https://schema.org/PreOrder","url":"https://isabellypugione.com.br/#kit"}}
+]}
+</script>
+</head>

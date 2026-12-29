@@ -1,0 +1,458 @@
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3 1 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2 .7 2.8.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.2-.1z"/></symbol>
+  <symbol id="i-onda" viewBox="0 0 1440 60" preserveAspectRatio="none"><path fill="currentColor" d="M0 34C160 6 320 6 480 30s320 30 480 6 320-30 480-6V60H0z"/></symbol>
+</svg>
+
+<header class="topo">
+  <div class="wrap">
+    <a class="marca" href="#inicio" aria-label="Isabelly Pugione, início"><img src="img/logo.webp" alt="Isabelly Pugione" width="450" height="67"></a>
+    <nav class="menu" aria-label="Menu principal">
+      <a href="#servicos">Serviços</a>
+      <a href="#resultados">Resultados</a>
+      <a href="#metodo">Método</a>
+      <a href="#sobre">Sobre</a>
+      <a href="/conteudos/">Conteúdos</a>
+      <a href="#kit">Kit</a>
+    </nav>
+    <a class="btn b-ambar" href="{{wa:Oi, Isabelly! Vim pelo site e quero conversar sobre a minha escola.}}" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Conversar</a>
+  </div>
+  <div class="tocando" aria-hidden="true"><i id="progresso"></i></div>
+</header>
+
+<main id="inicio">
+
+<!-- HERO · uma ação principal (lei de Hick), prova social ao lado do botão -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-txt">
+      <span class="lado">Marketing para escolas de música e professores</span>
+      <h1>Estratégia para quem <em class="s">vive de música.</em></h1>
+      <p class="lead">Sou <b>Isabelly Pugione</b>. Ajudo escolas de música e professores a serem escolhidos pela qualidade da aula, e não pelo menor preço.</p>
+      <div class="acoes">
+        <a class="btn b-preto" href="#servicos">Quero mais alunos</a>
+        <a class="link" href="#kit">Prefiro começar sozinho →</a>
+      </div>
+      <a class="prova" href="#resultados"><b>5,9x</b><span>mais alcance em um mês na FonoStart,<br>escola de técnica vocal</span></a>
+    </div>
+    <div class="hero-palco">
+      <div class="disco" aria-hidden="true"></div>
+      <img src="img/hero-recorte-560.webp" srcset="img/hero-recorte-560.webp 560w, img/hero-recorte.webp 1100w" sizes="(max-width:860px) 320px, 520px" alt="Isabelly Pugione de blazer preto e cinto vinho, na frente de um disco de vinil" width="1100" height="1647" fetchpriority="high">
+      <a class="selo" href="#kit">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><defs><path id="circ" d="M50 50m-41 0a41 41 0 1 1 82 0a41 41 0 1 1-82 0"/></defs><text><textPath href="#circ" textLength="254" lengthAdjust="spacing">KIT MATRÍCULAS ABERTAS ✦ </textPath></text></svg>
+        <b>R$ 37<small>o kit</small></b>
+      </a>
+    </div>
+  </div>
+</section>
+
+<div class="faixa" aria-hidden="true">
+  <div class="faixa-trilho">
+    <span>aula experimental</span><span>matrículas abertas</span><span>rematrícula</span><span>recital</span><span>lista de espera</span><span>turma cheia</span>
+    <span>aula experimental</span><span>matrículas abertas</span><span>rematrícula</span><span>recital</span><span>lista de espera</span><span>turma cheia</span>
+  </div>
+</div>
+
+<section class="numeros secao" aria-labelledby="t-numeros">
+  <div class="wrap">
+    <div class="revela">
+      <span class="lado">Lado A · o resultado</span>
+      <h2 id="t-numeros" style="margin-top:16px">Quando o Instagram tem estratégia, <em class="s">o perfil toca.</em></h2>
+      <p class="fonte">FonoStart, escola de técnica vocal, de maio a julho de 2026. Números do próprio Instagram da escola.</p>
+    </div>
+    <div class="num-grade">
+      <div class="num revela"><strong>5,9x</strong><span>mais pessoas vendo o perfil em um mês</span></div>
+      <div class="num revela"><strong>4,6x</strong><span>mais cliques para falar com a escola</span></div>
+      <div class="num revela"><strong>+1.733</strong><span>novos seguidores em um mês, depois de um mês perdendo</span></div>
+    </div>
+  </div>
+<svg class="onda" style="--c:var(--preto)" aria-hidden="true"><use href="#i-onda"/></svg>
+</section>
+
+<section class="tese secao" aria-labelledby="t-tese">
+  <span class="gigante" aria-hidden="true">clareza</span>
+  <div class="wrap">
+    <div class="tese-foto revela"><img src="img/perfil-560.webp" srcset="img/perfil-560.webp 560w, img/perfil.webp 1100w" sizes="(max-width:860px) 360px, 440px" alt="Isabelly Pugione de perfil, com luz quente no cabelo ruivo" width="1100" height="1647" loading="lazy" decoding="async"></div>
+    <div class="revela">
+      <h2 id="t-tese">Talento não enche turma. <em class="s">Clareza enche.</em></h2>
+      <p class="lead">A maioria das escolas e professores que eu conheço ensina muito bem e comunica mal. O problema raramente é falta de post. É não deixar claro para quem você ensina, por que escolher você e o que o aluno ganha com isso.</p>
+      <ul class="dores">
+        <li><div><h3>A agenda depende de indicação</h3><p>Quando os indicados acabam, a turma esvazia, e janeiro vira mês de ansiedade em vez de matrícula.</p></div></li>
+        <li><div><h3>O preço é comparado com o da esquina</h3><p>Se a comunicação não mostra a diferença da sua aula, o único critério que sobra para o aluno é o preço.</p></div></li>
+        <li><div><h3>O Instagram existe, mas não traz aluno</h3><p>Post bonito, sem mensagem e sem convite. O seguidor curte, mas não chama no WhatsApp.</p></div></li>
+      </ul>
+    </div>
+  </div>
+<svg class="onda" style="--c:var(--off)" aria-hidden="true"><use href="#i-onda"/></svg>
+</section>
+
+<section class="metodo secao" id="metodo" aria-labelledby="t-metodo">
+  <div class="wrap">
+    <div class="met-cab">
+      <div class="revela">
+        <span class="lado">Lado A · o método</span>
+        <h2 id="t-metodo" style="margin-top:16px">Como eu faço marketing para escolas de música</h2>
+        <p class="lead">Eu não começo pelo post. Começo entendendo o que trava as matrículas, e só depois decido o que postar, onde divulgar e como saber se funcionou.</p>
+      </div>
+      <img class="revela" src="img/notebook-larga-480.webp" srcset="img/notebook-larga-480.webp 480w, img/notebook-larga.webp 1135w" sizes="(max-width:900px) 220px, 340px" alt="Isabelly sorrindo, deitada no chão do estúdio com o notebook" width="1135" height="703" loading="lazy" decoding="async">
+    </div>
+    <ol class="pauta">
+      <li class="revela"><h3>Entender</h3><p>Olho o seu Instagram, o seu Google e o seu atendimento no WhatsApp, com olhar de quem faz marketing e de quem já foi aluna.</p></li>
+      <li class="revela"><h3>Posicionar</h3><p>Defino para quem você ensina e o que te diferencia, de um jeito que a pessoa entenda em cinco segundos.</p></li>
+      <li class="revela"><h3>Criar</h3><p>Roteiros, vídeos e posts com um objetivo claro: fazer a pessoa marcar uma aula experimental ou se matricular.</p></li>
+      <li class="revela"><h3>Divulgar e medir</h3><p>Instagram, Google e anúncios, acompanhando quantas pessoas chamaram, quantas fizeram aula e quantas se matricularam.</p></li>
+    </ol>
+  </div>
+<svg class="onda" style="--c:var(--marrom)" aria-hidden="true"><use href="#i-onda"/></svg>
+</section>
+
+<!-- SERVIÇOS · tracklist: poucas opções à vista (Hick), faixa principal destacada (Von Restorff) -->
+<section class="servicos secao" id="servicos" aria-labelledby="t-servicos">
+  <div class="wrap">
+    <div class="serv-cab">
+      <div class="revela">
+        <span class="lado">Lado B · os serviços</span>
+        <h2 id="t-servicos" style="margin-top:16px">Serviços para escolas de música e professores</h2>
+        <p class="lead">Sem pacote engessado. Você começa pelo que faz sentido para a sua escola agora, e cada faixa prepara a próxima.</p>
+      </div>
+      <div class="comece revela">
+        <b>Qual é o seu momento?</b>
+        <div class="escolha" role="group" aria-label="Escolha o seu momento">
+          <button type="button" data-abre="trk-call">Quero entender o que trava as matrículas</button>
+          <button type="button" data-abre="trk-palco">Quero o perfil pronto para receber aluno</button>
+          <button type="button" data-vai="mentoria">Quero organizar a escola inteira</button>
+          <button type="button" data-vai="kit">Quero fazer sozinho, gastando pouco</button>
+        </div>
+        <a class="rx-link" href="/raio-x">Não sabe? Faça o raio-x grátis em 3 minutos →</a>
+      </div>
+    </div>
+
+    <div class="tracklist">
+      <details class="trk revela" id="trk-call">
+        <summary><span class="n">01</span><span><h3>Call de Posicionamento</h3><span class="sub">Clareza antes de investir.</span></span><span class="dur">60 min</span><span class="mais" aria-hidden="true">+</span></summary>
+        <div class="trk-corpo">
+          <ul><li>Diagnóstico do seu perfil</li><li>O que está travando as matrículas</li><li>Plano de ação por escrito</li><li>Desconto no PALCO em até 30 dias</li></ul>
+          <a class="btn b-ambar" href="{{wa:Oi, Isabelly! Quero agendar uma Call de Posicionamento.}}" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Agendar a call</a>
+        </div>
+      </details>
+
+      <details class="trk principal revela" id="trk-palco" open>
+        <summary><span class="n">02</span><span><h3>PALCO Start <span class="faixa-tag">faixa principal</span></h3><span class="sub">Seu Instagram pronto para receber aluno, do diagnóstico ao conteúdo.</span></span><span class="dur">15 dias úteis</span><span class="mais" aria-hidden="true">+</span></summary>
+        <div class="trk-corpo">
+          <ul><li>Diagnóstico e posicionamento</li><li>Bio, destaques e posts fixados</li><li>Linha visual do perfil</li><li>6 carrosséis e 6 vídeos</li><li>Guia PALCO para continuar sozinho</li><li>30 dias de acompanhamento</li></ul>
+          <a class="btn b-terra" href="{{wa:Oi, Isabelly! Quero saber mais sobre o PALCO Start para a minha escola.}}" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Quero o PALCO Start</a>
+        </div>
+      </details>
+
+      <details class="trk revela">
+        <summary><span class="n">03</span><span><h3>Gestão do Instagram</h3><span class="sub">Constância sem você pensar nisso toda semana.</span></span><span class="dur">mensal · mínimo 3 meses</span><span class="mais" aria-hidden="true">+</span></summary>
+        <div class="trk-corpo">
+          <ul><li>Planejamento e roteiros do mês</li><li>Gravação e edição de vídeos</li><li>Design, legendas e agendamento</li><li>Relatório de contatos e matrículas</li></ul>
+          <a class="btn b-ambar" href="{{wa:Oi, Isabelly! Quero saber como funciona a gestão mensal do Instagram.}}" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Quero a gestão</a>
+        </div>
+      </details>
+
+      <details class="trk revela">
+        <summary><span class="n">04</span><span><h3>Tráfego pago</h3><span class="sub">Anúncios para quem procura aula de música agora, com Nathan Rodrigues.</span></span><span class="dur">mensal · verba à parte</span><span class="mais" aria-hidden="true">+</span></summary>
+        <div class="trk-corpo">
+          <ul><li>Campanhas para aula experimental e matrícula</li><li>Acompanhamento dos contatos no WhatsApp</li><li>Relatório de resultados</li><li>Entra com o perfil pronto, para não queimar verba</li></ul>
+          <a class="btn b-ambar" href="{{wa:Oi, Isabelly! Quero saber sobre anúncios (tráfego pago) para a minha escola.}}" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Quero anunciar</a>
+        </div>
+      </details>
+
+      <details class="trk revela" id="trk-mentoria">
+        <summary><span class="n">05</span><span><h3>Mentoria para escolas</h3><span class="sub">A escola inteira organizada, do marketing ao pedagógico.</span></span><span class="dur">3 meses · atendimento individual</span><span class="mais" aria-hidden="true">+</span></summary>
+        <div class="trk-corpo">
+          <ul><li>Diagnóstico e auditoria do processo</li><li>Marketing, comercial e serviços</li><li>Pedagógico, rotina e números</li><li>Reunião a cada 15 dias por 3 meses</li></ul>
+          <a class="btn b-ambar" href="#mentoria">Ver a mentoria</a>
+        </div>
+      </details>
+    </div>
+  </div>
+<svg class="onda" style="--c:var(--papel)" aria-hidden="true"><use href="#i-onda"/></svg>
+</section>
+
+<!-- MENTORIA -->
+<section class="mentoria secao" id="mentoria" aria-labelledby="t-mentoria">
+  <div class="wrap">
+    <div class="men-cab revela">
+      <div>
+        <span class="lado">Álbum completo · mentoria para escolas</span>
+        <h2 id="t-mentoria">A escola inteira no mesmo tom, <em class="s">não só o Instagram.</em></h2>
+      </div>
+      <p class="lead">Post bom traz gente até a porta. Se o atendimento demora, o plano confunde ou a aula não segura o aluno, a matrícula se perde depois. Na mentoria, estruturamos com você todas as partes da escola.</p>
+    </div>
+    <ul class="frentes">
+      <li class="revela"><h3>Marketing</h3><p>Para quem a escola fala, o que ela publica e por onde o aluno novo chega.</p></li>
+      <li class="revela"><h3>Comercial</h3><p>Do primeiro “oi” no WhatsApp à aula experimental e à matrícula, com roteiro e retorno para quem sumiu.</p></li>
+      <li class="revela"><h3>Serviços</h3><p>Quais aulas, planos e turmas oferecer, com regras claras e preço que fecha a conta.</p></li>
+      <li class="revela"><h3>Pedagógico</h3><p>O caminho do aluno dentro da escola, para ele perceber que evolui e querer continuar.</p></li>
+      <li class="revela"><h3>Rotina e números</h3><p>Quem faz o quê e o que acompanhar todo mês, para decidir olhando dados.</p></li>
+    </ul>
+    <div class="recebe revela">
+      <div class="recebe-cab">
+        <h3>O que a sua escola recebe</h3>
+        <p>O atendimento é individual, escola por escola, com reunião a cada 15 dias durante 3 meses.</p>
+      </div>
+      <ul>
+        <li><b>Diagnóstico da escola</b> O que funciona, o que trava e por onde começar.</li>
+        <li><b>Auditoria de todo o processo</b> Do primeiro contato até o aluno em aula.</li>
+        <li><b>Análise da concorrência</b> O que as outras escolas oferecem e onde a sua se diferencia.</li>
+        <li><b>Canais de captação</b> De onde vêm os alunos novos, com cada canal estruturado.</li>
+        <li><b>Roteiro de atendimento</b> O que responder, quando e como convidar para a aula.</li>
+        <li><b>Tabela de planos</b> Aulas, preços e condições fáceis de entender.</li>
+      </ul>
+      <p class="bonus"><b>Desconto para quem é da mentoria:</b> condição especial em site, tráfego pago e social media.</p>
+    </div>
+    <div class="conduz revela">
+      <div>
+        <h3>Nathan Rodrigues</h3>
+        <p class="papel">Processos, comercial e números</p>
+        <p>Músico e engenheiro de produção. Foi professor em uma escola de música por 7 anos. Hoje mede dados e otimiza os times comercial e de tráfego de uma das maiores faculdades de pós-graduação do Brasil.</p>
+      </div>
+      <div>
+        <h3>Isabelly Pugione</h3>
+        <p class="papel">Posicionamento, conteúdo e marca</p>
+        <p>Estrategista de marketing para escolas de música e aluna de canto há mais de três anos. Traz o olhar de quem escolhe onde estudar.</p>
+      </div>
+      <div class="men-acao">
+        <p>Conta como a sua escola está hoje. A gente te diz se a mentoria faz sentido agora.</p>
+        <a class="btn b-terra" href="{{wa:Oi, Isabelly! Quero conversar sobre a mentoria para a minha escola.}}" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Falar sobre a mentoria</a>
+      </div>
+    </div>
+  </div>
+<svg class="onda" style="--c:var(--off)" aria-hidden="true"><use href="#i-onda"/></svg>
+</section>
+
+<!-- KIT · o single -->
+<section class="kit secao" id="kit" aria-labelledby="t-kit">
+  <div class="wrap">
+    <div class="single revela" aria-hidden="true">
+      <div class="vinil"></div>
+      <div class="capa">
+        <p class="tit"><small>O SINGLE · 30 DIAS</small>Kit Matrículas Abertas</p>
+        <img src="img/chao-recorte-480.webp" srcset="img/chao-recorte-480.webp 480w, img/chao-recorte.webp 1000w" sizes="(max-width:900px) 200px, 300px" alt="" width="480" height="521" loading="lazy" decoding="async">
+        <p class="preco-selo">R$ 37<small>uma vez só</small></p>
+      </div>
+    </div>
+    <div class="revela">
+      <span class="lado">O single · para começar sozinho</span>
+      <h2 id="t-kit">Kit Matrículas <em class="s">Abertas</em></h2>
+      <p class="lead">30 dias de conteúdo pronto para atrair alunos pelo Instagram. Você publica o primeiro post hoje, em uns 15 minutos por dia, só com celular e Canva.</p>
+      <ul class="kit-itens">
+        <li><div><b>Calendário de 30 dias</b><span>O que postar em cada dia.</span></div></li>
+        <li><div><b>Roteiros de vídeo</b><span>Para qualquer instrumento.</span></div></li>
+        <li><div><b>Legendas prontas</b><span>Para escola e professor particular.</span></div></li>
+        <li><div><b>Modelos no Canva</b><span>Com aula curta de edição.</span></div></li>
+        <li><div><b>3 vídeos de exemplo</b><span>Veja antes de gravar o seu.</span></div></li>
+        <li><div><b>Checklist diário</b><span>Uma página para imprimir.</span></div></li>
+      </ul>
+      <div class="kit-compra">
+        <p class="preco">R$ 37<small>pagamento único, sem mensalidade</small></p>
+        <a class="btn b-terra" id="btn-kit" data-checkout="" href="{{wa:Oi, Isabelly! Quero entrar na lista de espera do Kit Matrículas Abertas.}}" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg><span>Entrar na lista de espera</span></a>
+      </div>
+      <p class="garantia" id="kit-nota">O kit abre em breve. Na compra: acesso na hora pela Kiwify, Pix ou cartão e 7 dias de garantia.</p>
+    </div>
+  </div>
+<svg class="onda" style="--c:var(--papel)" aria-hidden="true"><use href="#i-onda"/></svg>
+</section>
+
+<section class="resultados secao" id="resultados" aria-labelledby="t-resultados">
+  <div class="wrap">
+    <div class="res-cab revela">
+      <span class="lado">Os cases</span>
+      <h2 id="t-resultados">Resultado com método, <em class="s">não com sorte</em></h2>
+      <p class="lead">De onde o perfil partiu, o que eu vi, o que mudamos e o que aconteceu depois. Os números são do próprio Instagram dos clientes.</p>
+    </div>
+
+    <article class="case revela">
+      <div>
+        <div class="case-cab">
+          <span class="quando">Maio a julho de 2026</span>
+          <h3>FonoStart</h3>
+          <span class="quem">Escola de técnica vocal para cantores · Mayra Freire</span>
+        </div>
+        <p class="case-resumo">Em dois meses, o perfil passou a chegar a <b>quase seis vezes mais pessoas</b>, e os cliques para falar com a escola <b>mais que quadruplicaram</b>.</p>
+        <div class="etapas">
+          <div><b>Antes</b><span>A escola já postava, mas quase só os próprios seguidores viam.</span></div>
+          <div><b>O que vi</b><span>O problema não era postar mais. Era postar o conteúdo certo, para a pessoa certa, no formato que o Instagram mais mostra.</span></div>
+          <div><b>O que mudamos</b><span>Reels como formato principal e temas que interessam a cantores que ainda não conheciam a escola.</span></div>
+          <div><b>Depois</b><span>7 em cada 10 visualizações passaram a vir de quem ainda não seguia a FonoStart.</span></div>
+        </div>
+      </div>
+      <div>
+        <div class="metricas">
+          <div><strong>104 mil → 612 mil</strong><span>pessoas alcançadas no mês, de maio a junho</span></div>
+          <div><strong>−66 → +1.733</strong><span>novos seguidores no mês, já descontando quem saiu</span></div>
+          <div><strong>92 → 427</strong><span>cliques no link do perfil, de maio a julho</span></div>
+          <div><strong>3.995 → 8.002</strong><span>visitas ao perfil, de maio a junho</span></div>
+        </div>
+        <div class="barras" role="img" aria-label="Visualizações por mês: maio 190 mil, junho 1,13 milhão, julho 1,36 milhão">
+          <p class="tit4">Visualizações por mês</p>
+          <div class="barra"><span>Mai</span><i style="width:14%"></i><b>190 mil</b></div>
+          <div class="barra"><span>Jun</span><i style="width:83%"></i><b>1,13 mi</b></div>
+          <div class="barra"><span>Jul</span><i style="width:100%"></i><b>1,36 mi</b></div>
+          <p>De 190 mil para 1,36 milhão de visualizações por mês em dois meses.</p>
+        </div>
+      </div>
+      <div class="posts-wrap">
+        <div class="posts" id="posts-fono" tabindex="0" aria-label="Posts criados para a FonoStart">
+          <img src="img/port/fonostart-1-320.webp" srcset="img/port/fonostart-1-320.webp 320w, img/port/fonostart-1.webp 640w" sizes="210px" alt="Carrossel da FonoStart sobre diagnóstico vocal" width="640" height="800" loading="lazy" decoding="async">
+          <img src="img/port/fonostart-2-320.webp" srcset="img/port/fonostart-2-320.webp 320w, img/port/fonostart-2.webp 640w" sizes="210px" alt="Post da FonoStart mostrando o perfil da escola" width="640" height="800" loading="lazy" decoding="async">
+          <img src="img/port/fonostart-3-320.webp" srcset="img/port/fonostart-3-320.webp 320w, img/port/fonostart-3.webp 640w" sizes="210px" alt="Post contando como a FonoStart nasceu" width="640" height="800" loading="lazy" decoding="async">
+          <img src="img/port/fonostart-4-320.webp" srcset="img/port/fonostart-4-320.webp 320w, img/port/fonostart-4.webp 640w" sizes="210px" alt="Post sobre a FonoStart atendendo alunos em outros países" width="640" height="800" loading="lazy" decoding="async">
+          <img src="img/port/fonostart-5-320.webp" srcset="img/port/fonostart-5-320.webp 320w, img/port/fonostart-5.webp 640w" sizes="210px" alt="Post da FonoStart sobre exercício de agudo" width="640" height="800" loading="lazy" decoding="async">
+          <img src="img/port/fonostart-6-320.webp" srcset="img/port/fonostart-6-320.webp 320w, img/port/fonostart-6.webp 640w" sizes="210px" alt="Post da FonoStart sobre entender a causa no treino vocal" width="640" height="800" loading="lazy" decoding="async">
+        </div>
+        <div class="posts-nav"><p>Alguns dos posts criados para a FonoStart.</p><div><button type="button" data-alvo="posts-fono" data-dir="-1" aria-label="Posts anteriores">←</button><button type="button" data-alvo="posts-fono" data-dir="1" aria-label="Próximos posts">→</button></div></div>
+      </div>
+    </article>
+
+    <article class="case revela">
+      <div>
+        <div class="case-cab">
+          <span class="quando">Em andamento</span>
+          <h3>Studio Letícia Bertoldi</h3>
+          <span class="quem">Escola de música em Pinhalzinho · Letícia Bertoldi</span>
+        </div>
+        <div class="etapas">
+          <div><b>Antes</b><span>Aulas de qualidade, mas um Instagram que não mostrava quem era a Letícia nem como era estudar com ela.</span></div>
+          <div><b>O que mudamos</b><span>Um perfil com a cara dela: personalidade, bastidores do studio, humor e convites diretos para começar, com planejamento, roteiros e visual novos.</span></div>
+          <div><b>Agora</b><span>A nova fase está no ar. Os números entram aqui quando o primeiro ciclo fechar.</span></div>
+        </div>
+        <p style="margin-top:22px"><a class="link" href="https://www.instagram.com/bertoldi_leticia/" target="_blank" rel="noopener">Ver o perfil @bertoldi_leticia →</a></p>
+      </div>
+      <div class="case-video">
+        <figure class="celular">
+          <video controls playsinline preload="none" poster="img/leticia-capa-v2.webp" width="360" height="640"><source src="video/leticia-depoimento.mp4" type="video/mp4"></video>
+          <figcaption>A Letícia vendo os novos posts · ative o som</figcaption>
+        </figure>
+        <p class="case-resumo">A reação da Letícia ao ver o perfil novo pela primeira vez.</p>
+      </div>
+      <div class="posts-wrap">
+        <div class="posts" id="posts-leti" tabindex="0" aria-label="Posts criados para o Studio Letícia Bertoldi">
+          <img src="img/port/leticia-1-320.webp" srcset="img/port/leticia-1-320.webp 320w, img/port/leticia-1.webp 640w" sizes="210px" alt="Carrossel do Studio Letícia Bertoldi: seu mundo musical começa aqui" width="640" height="800" loading="lazy" decoding="async">
+          <img src="img/port/leticia-2-320.webp" srcset="img/port/leticia-2-320.webp 320w, img/port/leticia-2.webp 640w" sizes="210px" alt="Post com cachorro de jaqueta tocando guitarra: escolha seu instrumento" width="640" height="800" loading="lazy" decoding="async">
+          <img src="img/port/leticia-3-320.webp" srcset="img/port/leticia-3-320.webp 320w, img/port/leticia-3.webp 640w" sizes="210px" alt="Post: não tenho fôrma de voz, com alunas cantando no recital" width="640" height="800" loading="lazy" decoding="async">
+          <img src="img/port/leticia-4-320.webp" srcset="img/port/leticia-4-320.webp 320w, img/port/leticia-4.webp 640w" sizes="210px" alt="Post: rolou o match, com o perfil do studio" width="640" height="800" loading="lazy" decoding="async">
+          <img src="img/port/leticia-5-320.webp" srcset="img/port/leticia-5-320.webp 320w, img/port/leticia-5.webp 640w" sizes="210px" alt="Carrossel: bora começar no studio" width="640" height="800" loading="lazy" decoding="async">
+          <img src="img/port/leticia-6-320.webp" srcset="img/port/leticia-6-320.webp 320w, img/port/leticia-6.webp 640w" sizes="210px" alt="Post sobre matrículas 2027 com a turma do recital" width="640" height="800" loading="lazy" decoding="async">
+        </div>
+        <div class="posts-nav"><p>Alguns dos posts criados para o Studio Letícia Bertoldi.</p><div><button type="button" data-alvo="posts-leti" data-dir="-1" aria-label="Posts anteriores">←</button><button type="button" data-alvo="posts-leti" data-dir="1" aria-label="Próximos posts">→</button></div></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS: troque cada .depo-card.vazio por um depoimento real
+     <figure class="depo-card"><blockquote>texto</blockquote><cite><b>Nome</b>Escola · cidade</cite></figure> -->
+<section class="depo secao" data-nosnippet aria-labelledby="t-depo">
+  <div class="wrap">
+    <h2 id="t-depo" class="revela">O que dizem as escolas</h2>
+    <div class="depo-grade">
+      <figure class="depo-card vazio revela"><blockquote>Espaço para o depoimento 1</blockquote><cite><b>Nome do cliente</b>Escola · cidade</cite></figure>
+      <figure class="depo-card vazio revela"><blockquote>Espaço para o depoimento 2</blockquote><cite><b>Nome do cliente</b>Escola · cidade</cite></figure>
+      <figure class="depo-card vazio revela"><blockquote>Espaço para o depoimento 3</blockquote><cite><b>Nome do cliente</b>Escola · cidade</cite></figure>
+    </div>
+  </div>
+<svg class="onda" style="--c:var(--oliva)" aria-hidden="true"><use href="#i-onda"/></svg>
+</section>
+
+<section class="sobre secao" id="sobre" aria-labelledby="t-sobre">
+  <div class="wrap">
+    <div class="sobre-foto revela"><img src="img/cadeira-perto-560.webp" srcset="img/cadeira-perto-560.webp 560w, img/cadeira-perto-1000.webp 1000w" sizes="(max-width:860px) 340px, 440px" alt="Isabelly Pugione apoiada no encosto de uma cadeira de madeira" width="560" height="840" loading="lazy" decoding="async"></div>
+    <div class="sobre-txt revela">
+      <span class="lado">Quem assina</span>
+      <h2 id="t-sobre">Prazer, <em class="s">Isabelly Pugione.</em></h2>
+      <p>Sou <b>estrategista de marketing para escolas de música e professores</b>. Cuido da estratégia, da marca, dos textos e dos vídeos. Não para fazer de tudo, mas para olhar a comunicação inteira: qual é o problema, como as pessoas veem a sua escola hoje e o que precisa ficar claro.</p>
+      <p>Estudo canto há mais de três anos e sou casada com um músico. Já passei por diferentes professores, escolas e formatos, e sei o que faz um aluno escolher, desistir ou indicar. Esse músico é o <b>Nathan Rodrigues</b>, engenheiro de produção e professor em escola de música por 7 anos. É ele quem cuida dos anúncios, do comercial e dos números.</p>
+      <p class="citacao">Penso como estrategista. Sinto como aluna.</p>
+      <div class="tags"><span>Estratégia e posicionamento</span><span>Roteiro e vídeo</span><span>Instagram para escolas</span><span>Anúncios</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="faq secao" id="duvidas" aria-labelledby="t-faq">
+  <div class="wrap">
+    <div class="revela">
+      <span class="lado">Bis · dúvidas</span>
+      <h2 id="t-faq">Perguntas frequentes</h2>
+      <p class="lead">Não achou a sua? Me chama no WhatsApp, eu respondo pessoalmente.</p>
+    </div>
+    <div class="faq-lista revela">
+      <details><summary>Por onde eu começo?</summary><p>Se você quer fazer sozinho e gastar pouco, comece pelo Kit Matrículas Abertas. Se quer entender o que está travando as matrículas antes de investir, a Call de Posicionamento. Se quer o perfil pronto para receber aluno, o PALCO Start.</p></details>
+      <details><summary>Qual a diferença entre o PALCO Start e a gestão?</summary><p>O PALCO Start é um projeto de 15 dias úteis para deixar o perfil pronto: posicionamento, visual e os primeiros conteúdos. A gestão é mensal: eu sigo cuidando da estratégia e da produção mês a mês.</p></details>
+      <details><summary>E a mentoria, no que é diferente?</summary><p>O PALCO Start e a gestão cuidam do Instagram. A mentoria olha a escola inteira: marketing, comercial, serviços, pedagógico, rotina e números. São 3 meses de acompanhamento individual, com reunião a cada 15 dias. Se você também precisar de site, tráfego ou social media, tem desconto.</p></details>
+      <details><summary>Por que os serviços não têm preço no site?</summary><p>Cada escola chega num momento diferente. Na conversa eu entendo o seu caso e te mando a proposta certa, sem pacote que não serve para você.</p></details>
+      <details><summary>Vocês prometem número de matrículas?</summary><p>Não. Matrícula também depende de atendimento, preço e cidade, coisas que eu não controlo. Eu prometo método, entrega e acompanhamento, e mostro os números do seu perfil todo mês.</p></details>
+      <details><summary>Atende só no Vale do Aço?</summary><p>Não. O atendimento é online, para escolas e professores de todo o Brasil.</p></details>
+      <details><summary>Sou professor particular. Serve para mim?</summary><p>Serve. O kit tem legendas em versão para professor particular, e os serviços se adaptam a quem dá aula sozinho.</p></details>
+      <details><summary>A verba dos anúncios está inclusa no tráfego pago?</summary><p>Não. A verba é paga direto ao Instagram ou ao Google e fica separada do serviço. Na conversa a gente define um valor que faça sentido para a sua escola.</p></details>
+      <details><summary>Preciso aparecer nos vídeos?</summary><p>Ajuda muito, porque as pessoas escolhem professor, não logotipo. Mas a gente encontra um formato que funcione para você: bastidores, alunos, mãos no instrumento.</p></details>
+    </div>
+  </div>
+<svg class="onda" style="--c:var(--terra)" aria-hidden="true"><use href="#i-onda"/></svg>
+</section>
+
+<!-- CONTATO · fim forte (regra do pico-fim) -->
+<section class="contato secao" id="contato" aria-labelledby="t-contato">
+  <div class="wrap">
+    <div class="contato-txt revela">
+      <h2 id="t-contato">Vamos olhar para a sua escola <em class="s">com estratégia?</em></h2>
+      <p class="lead">Me conta o momento da sua escola no WhatsApp. Eu respondo pessoalmente e te digo por onde faz sentido começar.</p>
+      <div class="intencoes">
+        <a class="btn b-preto" href="{{wa:Oi, Isabelly! Quero agendar uma Call de Posicionamento.}}" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Agendar a call</a>
+        <a class="btn b-claro" href="{{wa:Oi, Isabelly! Vim pelo site e quero conversar sobre a minha escola.}}" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Falar de outro assunto</a>
+      </div>
+      <p class="alt">Prefere outro canal? WhatsApp (31) 97248-0675 ou direct no Instagram <a href="https://www.instagram.com/isabelly_pugione/" target="_blank" rel="noopener">@isabelly_pugione</a></p>
+    </div>
+    <img class="contato-foto revela" src="img/sorriso-560.webp" srcset="img/sorriso-560.webp 560w, img/sorriso-1000.webp 1000w" sizes="(max-width:860px) 340px, 400px" alt="Isabelly Pugione sorrindo" width="560" height="782" loading="lazy" decoding="async">
+  </div>
+</section>
+
+<aside class="agencia" aria-label="Agência para outros negócios">
+  <div class="wrap">
+    <p>Não tem escola de música? Para outros negócios, conheça a <b>Pugione Mkt</b>, minha agência de marketing e audiovisual.</p>
+    <span class="breve" data-agencia>Site em breve</span>
+  </div>
+</aside>
+
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <div>
+      <img src="img/logo-claro.webp" alt="Isabelly Pugione" width="450" height="67" loading="lazy" decoding="async">
+      <p>Estratégia e marketing para quem vive de música.</p>
+    </div>
+    <div>
+      <p class="rot">Contato</p>
+      <ul>
+        <li><a href="{{wa:Oi, Isabelly! Vim pelo site.}}" target="_blank" rel="noopener">WhatsApp (31) 97248-0675</a></li>
+        <li><a href="https://www.instagram.com/isabelly_pugione/" target="_blank" rel="noopener">@isabelly_pugione</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="rot">Links</p>
+      <ul>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#kit">Kit Matrículas Abertas</a></li>
+        <li><a href="/raio-x">Raio-x grátis da escola</a></li>
+        <li><a href="/conteudos/">Conteúdos</a></li>
+        <li><a href="/marketing-para-escola-de-musica">Marketing para escola de música</a></li>
+        <li><a href="/mentoria-para-escola-de-musica">Mentoria para escola de música</a></li>
+        <li><a href="/politica">Política de privacidade</a></li>
+      </ul>
+    </div>
+    <p class="copy">© 2026 Isabelly Pugione · Vale do Aço, MG · atendimento online para todo o Brasil</p>
+  </div>
+</footer>
+
+<div class="barra-cel" id="barra-cel">
+  <a class="btn b-ambar" href="{{wa:Oi, Isabelly! Vim pelo site e quero conversar sobre a minha escola.}}" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Conversar</a>
+  <a class="btn b-claro" href="#kit">Kit · R$ 37</a>
+</div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
