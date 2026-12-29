@@ -108,11 +108,11 @@ em.s{font-family:var(--serif);font-style:italic;font-weight:600}
   box-shadow:0 30px 60px -20px rgba(0,0,0,.6);animation:gira 14s linear infinite}
 .disco::after{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 30deg,transparent 0 20%,rgba(255,255,255,.1) 25%,transparent 30% 70%,rgba(255,255,255,.08) 75%,transparent 80%)}
 .hero-palco img{position:relative;width:100%;filter:drop-shadow(0 20px 30px rgba(0,0,0,.35))}
-.selo{position:absolute;right:-2%;top:18%;width:clamp(110px,12vw,146px);aspect-ratio:1;border-radius:50%;background:var(--off);color:var(--preto);display:grid;place-items:center;text-decoration:none;border:2px solid var(--preto);box-shadow:4px 4px 0 var(--preto);rotate:12deg;z-index:2}
+.selo{container-type:inline-size;position:absolute;right:-2%;top:18%;width:clamp(116px,12vw,150px);aspect-ratio:1;border-radius:50%;background:var(--off);color:var(--preto);display:grid;place-items:center;text-decoration:none;border:2px solid var(--preto);box-shadow:4px 4px 0 var(--preto);rotate:12deg;z-index:2}
 .selo svg{position:absolute;inset:6px;width:calc(100% - 12px);height:calc(100% - 12px);animation:gira 18s linear infinite}
-.selo text{font:600 11px var(--texto);letter-spacing:.1em;fill:var(--terra)}
-.selo b{font-family:var(--display);font-weight:400;font-size:clamp(24px,2.6vw,30px);line-height:1;text-align:center}
-.selo b small{display:block;font:500 10.5px var(--texto);margin-top:3px}
+.selo text{font:600 9.5px var(--texto);letter-spacing:.08em;fill:var(--terra)}
+.selo b{font-family:var(--display);font-weight:400;font-size:16cqw;line-height:1;text-align:center}
+.selo b small{display:block;font:500 7.5cqw var(--texto);margin-top:3px}
 @keyframes gira{to{rotate:360deg}}
 @media (max-width:860px){
   .hero::before{background:linear-gradient(0deg,var(--terra) 45%,rgba(210,97,37,.45))}
@@ -413,7 +413,7 @@ em.s{font-family:var(--serif);font-style:italic;font-weight:600}
       <div class="disco" aria-hidden="true"></div>
       <img src="img/hero-recorte-560.webp" srcset="img/hero-recorte-560.webp 560w, img/hero-recorte.webp 1100w" sizes="(max-width:860px) 320px, 520px" alt="Isabelly Pugione de blazer preto e cinto vinho, na frente de um disco de vinil" width="1100" height="1647" fetchpriority="high">
       <a class="selo" href="#kit">
-        <svg viewBox="0 0 100 100" aria-hidden="true"><defs><path id="circ" d="M50 50m-38 0a38 38 0 1 1 76 0a38 38 0 1 1-76 0"/></defs><text><textPath href="#circ" textLength="236" lengthAdjust="spacing">KIT MATRÍCULAS ABERTAS ✦ </textPath></text></svg>
+        <svg viewBox="0 0 100 100" aria-hidden="true"><defs><path id="circ" d="M50 50m-41 0a41 41 0 1 1 82 0a41 41 0 1 1-82 0"/></defs><text><textPath href="#circ" textLength="254" lengthAdjust="spacing">KIT MATRÍCULAS ABERTAS ✦ </textPath></text></svg>
         <b>R$ 37<small>o kit</small></b>
       </a>
     </div>
@@ -473,7 +473,7 @@ em.s{font-family:var(--serif);font-style:italic;font-weight:600}
     </div>
     <ol class="pauta">
       <li class="revela"><i class="nota" aria-hidden="true"></i><h3>Entender</h3><p>Olho o seu Instagram, o seu Google e o seu atendimento no WhatsApp, com olhar de quem faz marketing e de quem já foi aluna.</p></li>
-      <li class="revela"><i class="nota" aria-hidden="true"></i><h3>Posicionar</h3><p>Definimos para quem você ensina e o que te diferencia, de um jeito que a pessoa entenda em cinco segundos.</p></li>
+      <li class="revela"><i class="nota" aria-hidden="true"></i><h3>Posicionar</h3><p>Defino para quem você ensina e o que te diferencia, de um jeito que a pessoa entenda em cinco segundos.</p></li>
       <li class="revela"><i class="nota" aria-hidden="true"></i><h3>Criar</h3><p>Roteiros, vídeos e posts com um objetivo claro: fazer a pessoa marcar uma aula experimental ou se matricular.</p></li>
       <li class="revela"><i class="nota" aria-hidden="true"></i><h3>Divulgar e medir</h3><p>Instagram, Google e anúncios, acompanhando quantas pessoas chamaram, quantas fizeram aula e quantas se matricularam.</p></li>
     </ol>
