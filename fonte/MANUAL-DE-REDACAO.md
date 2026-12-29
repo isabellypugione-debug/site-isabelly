@@ -39,7 +39,7 @@ Escolher **1 principal e 1 ou 2 de apoio**. Se a pessoa percebe o gatilho, está
 
 ## 4. Estrutura
 1. **Título (H1)** com a palavra-chave. Title de 45 a 65 caracteres. Meta descrição de 130 a 160.
-2. **Resposta rápida** de 30 a 75 palavras logo no topo, que faça sentido sozinha. É o trecho que Google e IAs mais aproveitam e o que o leitor com pressa precisa.
+2. **Resposta rápida** de 30 a 75 palavras logo no topo, que faça sentido sozinha. Atende o leitor com pressa e deixa clara a resposta para quem for citar o texto.
 3. **Abertura** com uma cena, um número ou um problema real. Nunca "no mundo de hoje" ou "neste artigo vamos".
 4. **Pelo menos 4 subtítulos (H2)**. Usar a pergunta do leitor quando ficar natural. Nenhum trecho passa de 300 palavras sem subtítulo.
 5. **Cada seção termina em algo que dá para usar**: passo, conta, modelo, tabela.
