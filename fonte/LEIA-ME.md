@@ -6,6 +6,7 @@
 A página inicial fica em `fonte/home/`. Não edite o `index.html` direto: ele é gerado.
 
 # Regras dos textos
+**Ler antes de escrever: `fonte/MANUAL-DE-REDACAO.md`.** Antes de enviar, `python3 -I fonte/revisar.py` precisa terminar sem erro.
 - Primeira pessoa da Isabelly, linguagem simples, frases curtas, sem jargão de marketing.
 - Nada inventado: sem casos, números, clientes ou depoimentos que não existam. Dado de fora leva link para a fonte.
 - Cada texto responde uma dúvida real de dono de escola ou professor, com algo para copiar ou fazer no mesmo dia.
@@ -25,6 +26,9 @@ A página inicial fica em `fonte/home/`. Não edite o `index.html` direto: ele �
 - [ ] Como conseguir alunos sendo professor particular
 - [ ] Aula em turma ou individual: qual compensa
 - [ ] Rematrícula do 2º semestre
+- [x] MEI para professor de música em 2027 (rever em janeiro: sanção do orçamento e valor da guia)
+- [ ] Escola de música paga Ecad no recital? (base: REsp 1.575.225/SP do STJ, Lei 9.610/98 e site do Ecad)
+- [ ] Aplicativos de inteligência artificial para professor de música: o que usar e o que evitar
 - [ ] Quanto investir em anúncio para escola de música
 - [ ] Como contratar e organizar professores
 - [ ] Musicalização infantil: como falar com os pais

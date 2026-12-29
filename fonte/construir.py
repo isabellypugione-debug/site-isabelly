@@ -94,18 +94,33 @@ SERVICOS = [
 ]
 def servicos():
     return '<section class="ajudo"><div class="wrap"><h2>Como eu posso ajudar a sua escola</h2><ul>' + "".join(f'<li><a href="{u}"><b>{n}</b><span>{d}</span></a></li>' for n, d, u in SERVICOS) + "</ul></div></section>"
-trata = lambda c: re.sub(r"\{\{wa:(.*?)\}\}", lambda m: wa(m.group(1)), c)
+MEIO = {
+ "raio-x": ("Não sabe por onde começar?", "O raio-x grátis mostra em 10 perguntas o que mais trava a sua escola.", "/raio-x", "Fazer o raio-x"),
+ "mentoria": ("Isso trava na sua escola?", "Na mentoria, a gente organiza essa parte com você, com reunião a cada 15 dias.", "/mentoria-para-escola-de-musica", "Conhecer a mentoria"),
+ "kit": ("Quer o conteúdo pronto?", "O Kit Matrículas Abertas traz 30 dias de posts, roteiros e legendas por R$ 37.", "/#kit", "Ver o kit"),
+}
+def meio(m):
+    t, d, u, b = MEIO[m.group(1)]
+    return f'<aside class="meio"><div><b>{t}</b><span>{d}</span></div><a class="btn b-ambar" href="{u}">{b}</a></aside>'
+def resumo(t):
+    return f'<div class="rapida"><b>Resposta rápida</b><p>{t["resposta"]}</p></div>' if t.get("resposta") else ""
+def extras(t):
+    q = "".join(f"<details><summary>{a}</summary><p>{b}</p></details>" for a, b in t.get("perguntas", []))
+    f = "".join(f"<li>{x}</li>" for x in t.get("fontes", []))
+    return (f'<h2>Perguntas frequentes</h2><div class="faq-lista">{q}</div>' if q else "") + (f'<div class="fontes"><h2>Fontes</h2><ul>{f}</ul></div>' if f else "") + QUEM
+QUEM = '<div class="quem"><img src="/img/perfil-560.webp" alt="Isabelly Pugione" width="560" height="838" loading="lazy" decoding="async"><p><b>Isabelly Pugione</b> é estrategista de marketing para escolas de música e professores. Estuda canto há mais de três anos e trabalha com Nathan Rodrigues, músico, engenheiro de produção e professor em escola de música por 7 anos. <a href="/#sobre">Conheça a gente</a>.</p></div>'
+trata = lambda c: re.sub(r"\{\{cta:(.*?)\}\}", meio, re.sub(r"\{\{wa:(.*?)\}\}", lambda m: wa(m.group(1)), c))
 
 saida, mapa = {}, []
 for t in textos:
     url = "/conteudos/" + t["slug"]
     ld, mig = migalha(url, ("Conteúdos", "/conteudos/"), (t["tema"], None))
-    art = {"@type": "BlogPosting", "headline": t["titulo"], "description": t["desc"], "datePublished": t["data"], "dateModified": t.get("atualizado", t["data"]), "inLanguage": "pt-BR", "author": AUTORA, "publisher": AUTORA, "image": SITE + "/img/compartilhar.jpg", "mainEntityOfPage": SITE + url}
+    art = {"@type": "BlogPosting", "headline": t["titulo"], "description": t["desc"], "datePublished": t["data"], "dateModified": t.get("atualizado", t["data"]), "inLanguage": "pt-BR", "author": AUTORA, "publisher": AUTORA, "image": SITE + "/img/compartilhar.jpg", "mainEntityOfPage": SITE + url, "about": t["tema"], "citation": re.findall(r'href="(https?://[^"]+)"', " ".join(t.get("fontes", [])))}
     outros = [x for x in textos if x is not t]
     outros.sort(key=lambda x: x["tema"] != t["tema"])
     miolo = f"""<article>
 <header class="cab"><div class="wrap">{mig}<h1>{esc(t["titulo"])}</h1><p class="lead">{esc(t["resumo"])}</p><p class="dados">Por Isabelly Pugione · {data(t.get("atualizado", t["data"]))} · {t["minutos"]} min de leitura</p></div></header>
-<div class="wrap corpo">{trata(t["corpo"])}</div>
+<div class="wrap corpo">{resumo(t)}{trata(t["corpo"])}{extras(t)}</div>
 </article>
 {chamada(t.get("cta", "raio-x"), t["wa"])}
 {servicos()}

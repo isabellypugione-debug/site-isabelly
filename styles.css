@@ -555,3 +555,19 @@ h2 em.s{font-size:.7em}
 .ajudo a{display:grid;gap:2px;padding:16px 0;border-bottom:1px solid rgba(100,39,20,.25);text-decoration:none;color:var(--suave)}
 .ajudo b{color:var(--marrom);font-weight:600;font-size:17.5px}
 .ajudo a:hover b{color:var(--terra-esc);text-decoration:underline;text-underline-offset:4px}
+.rapida{background:var(--papel);border-left:6px solid var(--terra);border-radius:0 18px 18px 0;padding:20px 24px;margin-bottom:28px}
+.rapida b{color:var(--terra-esc);font-size:15px}
+.rapida p{font-size:18px;line-height:1.65;margin-top:6px}
+.meio{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 24px;background:var(--marrom);color:var(--off);border-radius:20px;padding:24px 28px;margin:36px 0}
+.meio div{flex:1 1 280px;min-width:0}
+.meio b{display:block;font:400 32px/1 var(--display);text-transform:uppercase}
+.meio span{display:block;margin-top:8px;font-size:16px}
+.corpo .faq-lista{margin-bottom:12px}
+.fontes{margin-top:44px;border-top:2px solid rgba(100,39,20,.2);padding-top:24px}
+.corpo .fontes h2{font-size:32px;margin:0 0 12px}
+.corpo .fontes ul{list-style:none;padding:0;gap:12px;max-width:none}
+.corpo .fontes li{font-size:14.5px;line-height:1.6;color:var(--suave);overflow-wrap:anywhere}
+.quem{display:flex;gap:18px;align-items:center;margin-top:36px;background:var(--papel);border-radius:20px;padding:20px 24px}
+.quem img{width:76px;height:76px;object-fit:cover;object-position:50% 14%;border-radius:50%;flex:none}
+.quem p{font-size:15.5px;min-width:0}
+@media (max-width:560px){.rola table{min-width:0}.corpo .rola td,.rola th{font-size:15.5px;padding-right:10px;line-height:1.5}.rola th{font-size:13.5px}}
