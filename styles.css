@@ -423,7 +423,7 @@ h2 em.s{font-size:.7em}
 .selo{border:0;box-shadow:0 14px 30px -14px rgba(20,20,20,.6);rotate:none}
 .capa{border:0;border-radius:4px;box-shadow:0 26px 50px -24px rgba(20,20,20,.65)}
 .capa .preco-selo{border:0;rotate:none}
-.met-cab img{border:0;box-shadow:none;border-radius:999px 999px 20px 20px;aspect-ratio:4/5;max-width:300px}
+.met-cab img{border:0;box-shadow:none;object-position:50% 50%;border-radius:999px 999px 20px 20px;aspect-ratio:4/5;max-width:300px}
 /* método: etapas numeradas numa linha */
 .pauta{counter-reset:p}
 .pauta::before{display:none}
@@ -592,6 +592,6 @@ h2 em.s{font-size:.7em}
 .v-preco b{font:400 52px/1 var(--display);color:var(--marrom);margin-right:8px;vertical-align:-5px}
 .v-acoes{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;margin-top:18px}
 @media (max-width:640px){.vitrine{grid-template-columns:1fr}.vitrine>img{max-width:300px}.v-mentoria>img{max-width:220px}.v-acoes .btn{width:100%}}
-.foto{margin:32px 0}
+.foto{margin:32px 0;max-width:600px}
 .foto img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:18px}
 .foto figcaption{font-size:14px;line-height:1.5;color:var(--suave);margin-top:10px}
