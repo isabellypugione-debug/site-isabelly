@@ -11,6 +11,8 @@ A página inicial fica em `fonte/home/`. Não edite o `index.html` direto: ele �
 - Cada texto responde uma dúvida real de dono de escola ou professor, com algo para copiar ou fazer no mesmo dia.
 - Não repetir assunto que já tem texto. Se o assunto cresceu, melhorar o texto existente e pôr o campo `atualizado`.
 - Não citar o nome da faculdade onde o Nathan trabalha. Não citar preço de serviço. Kit: R$ 37.
+- Todo texto leva, dentro do assunto, 1 ou 2 links para os serviços que resolvem aquele problema. A lista completa de serviços entra sozinha no fim de cada texto (fica em `SERVICOS`, no construtor).
+- Dois textos não podem responder à mesma pergunta, porque um atrapalha o outro no Google.
 - `cta`: `raio-x`, `mentoria` ou `kit`.
 - Boas-vindas a links para outros textos do site. O construtor avisa se algum link estiver quebrado.
 
@@ -27,3 +29,18 @@ A página inicial fica em `fonte/home/`. Não edite o `index.html` direto: ele �
 - [ ] Como contratar e organizar professores
 - [ ] Musicalização infantil: como falar com os pais
 - [ ] Como montar uma escola de música
+- [ ] Como responder "está caro" sem dar desconto
+- [ ] Bio do Instagram para professor de música: o que escrever
+- [ ] Como gravar vídeo de aula com o celular
+- [ ] Como pedir depoimento de aluno e autorização de imagem
+- [ ] O que fazer quando muita gente chama e ninguém marca aula
+- [ ] Como cobrar aluno atrasado sem perder o aluno
+- [ ] Aula de música online: como organizar e vender
+- [ ] Como atrair alunos adultos
+- [ ] Como atrair alunos de canto
+- [ ] Parcerias locais para escola de música: escolas, igrejas e lojas
+- [ ] Férias e meses fracos: como não perder alunos
+- [ ] Quais números uma escola de música precisa acompanhar
+- [ ] Como montar o plano de ensino que o aluno entende
+- [ ] Posicionamento para escola de música: como se diferenciar
+- [ ] Vale a pena contratar alguém para cuidar do Instagram da escola?

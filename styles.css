@@ -549,3 +549,9 @@ h2 em.s{font-size:.7em}
 .comece .rx-link{display:inline-block;margin-top:14px;font-weight:600;font-size:15px;text-underline-offset:4px;padding-block:6px}
 .rx-extra p{font-size:17px;max-width:66ch}
 .rx-extra p+p{margin-top:14px}
+.ajudo{background:var(--papel);padding-block:clamp(44px,6vw,80px)}
+.ajudo h2{font-size:clamp(38px,5vw,56px);color:var(--marrom);margin-bottom:18px}
+.ajudo ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:0 48px}
+.ajudo a{display:grid;gap:2px;padding:16px 0;border-bottom:1px solid rgba(100,39,20,.25);text-decoration:none;color:var(--suave)}
+.ajudo b{color:var(--marrom);font-weight:600;font-size:17.5px}
+.ajudo a:hover b{color:var(--terra-esc);text-decoration:underline;text-underline-offset:4px}

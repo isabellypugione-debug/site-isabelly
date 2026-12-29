@@ -84,6 +84,16 @@ CHAMADAS = {
 def chamada(tipo, msg):
     t, p, b = CHAMADAS[tipo]
     return f'<section class="chamada"><div class="wrap"><h2>{t}</h2><p class="lead">{p}</p><div class="acoes">{b}<a class="link" href="{wa(msg)}" target="_blank" rel="noopener">Falar comigo no WhatsApp →</a></div></div></section>'
+SERVICOS = [
+ ("Call de Posicionamento", "60 minutos para descobrir o que trava as matrículas.", "/marketing-para-escola-de-musica"),
+ ("PALCO Start", "O seu Instagram pronto para receber aluno em 15 dias úteis.", "/marketing-para-escola-de-musica"),
+ ("Gestão do Instagram", "Estratégia, roteiros, vídeos e posts todo mês.", "/marketing-para-escola-de-musica"),
+ ("Tráfego pago", "Anúncios para quem procura aula de música agora.", "/marketing-para-escola-de-musica"),
+ ("Mentoria para escolas", "A escola inteira organizada em 3 meses.", "/mentoria-para-escola-de-musica"),
+ ("Kit Matrículas Abertas", "30 dias de conteúdo pronto, para fazer sozinho. R$ 37.", "/#kit"),
+]
+def servicos():
+    return '<section class="ajudo"><div class="wrap"><h2>Como eu posso ajudar a sua escola</h2><ul>' + "".join(f'<li><a href="{u}"><b>{n}</b><span>{d}</span></a></li>' for n, d, u in SERVICOS) + "</ul></div></section>"
 trata = lambda c: re.sub(r"\{\{wa:(.*?)\}\}", lambda m: wa(m.group(1)), c)
 
 saida, mapa = {}, []
@@ -98,6 +108,7 @@ for t in textos:
 <div class="wrap corpo">{trata(t["corpo"])}</div>
 </article>
 {chamada(t.get("cta", "raio-x"), t["wa"])}
+{servicos()}
 <section class="leia"><div class="wrap"><h2>Leia também</h2>{cartoes(outros[:3])}</div></section>"""
     saida[f"conteudos/{t['slug']}.html"] = moldura(url, t["title"], t["desc"], "article", [art, ld], miolo, t["wa"], ("calculadora.js",) if "data-calc" in t["corpo"] else ())
     mapa.append((url, t.get("atualizado", t["data"])))
