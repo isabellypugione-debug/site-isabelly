@@ -23,13 +23,13 @@
 <link rel="icon" type="image/svg+xml" href="/img/favicon.svg">
 <link rel="icon" type="image/png" sizes="48x48" href="/img/favicon-48.png">
 <link rel="apple-touch-icon" href="/img/favicon-180.png">
-<link rel="preload" href="fonts/bagel-fat-one.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/league-gothic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/poppins-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/cormorant-600i.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="img/ondas-ambar.svg">
 <link rel="preload" as="image" href="img/hero-recorte-560.webp" imagesrcset="img/hero-recorte-560.webp 560w, img/hero-recorte.webp 1100w" imagesizes="(max-width:860px) 320px, 520px" fetchpriority="high">
 <style>
-@font-face{font-family:"Bagel Fat One";src:url(fonts/bagel-fat-one.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"League Gothic";src:url(fonts/league-gothic.woff2) format("woff2");font-display:swap}
 @font-face{font-family:Poppins;src:url(fonts/poppins-400.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:Poppins;src:url(fonts/poppins-500.woff2) format("woff2");font-weight:500;font-display:swap}
 @font-face{font-family:Poppins;src:url(fonts/poppins-600.woff2) format("woff2");font-weight:600;font-display:swap}
@@ -38,7 +38,7 @@
 :root{
   --off:#fbf4ec; --papel:#f3e2cf; --terra:#d26125; --terra-esc:#a9481a; --marrom:#642714;
   --ambar:#f09509; --oliva:#898635; --preto:#141414; --tinta:#2a1a12; --suave:#6b5144;
-  --display:"Funky Bird","Bagel Fat One","Arial Rounded MT Bold",system-ui,sans-serif;
+  --display:"League Gothic","Oswald","Arial Narrow",Impact,sans-serif;
   --serif:"Cormorant Garamond",Georgia,serif;
   --texto:Poppins,system-ui,-apple-system,"Segoe UI",sans-serif;
   --larg:1240px;
@@ -361,6 +361,40 @@ em.s{font-family:var(--serif);font-style:italic;font-weight:600}
 .escolha button:hover{background:var(--preto);color:var(--off);transform:translateX(3px)}
 .trk.pisca{animation:pisca 1.2s ease}
 @keyframes pisca{0%,100%{box-shadow:none}30%{box-shadow:0 0 0 4px var(--ambar)}}
+h1,h2,h3,.faixa span,.num strong,.trk .n,.preco,.capa .tit,.selo b,.metricas strong,.comece b,.prova b,.capa .preco-selo,.agencia p b{text-transform:uppercase;letter-spacing:.01em}
+h1,h2,h3{line-height:.92}
+h2{font-size:clamp(50px,7.4vw,100px)}
+h3{font-size:clamp(28px,3vw,38px)}
+.hero h1{font-size:clamp(68px,11vw,158px);line-height:.88}
+.hero h1 em.s,.tese h2 em.s,.contato h2 em.s{text-transform:none;font-size:.62em;line-height:1.05;letter-spacing:0}
+em.s{text-transform:none;letter-spacing:0}
+h2 em.s{font-size:.7em}
+.numeros h2{font-size:clamp(42px,4.8vw,62px)}
+.num strong{font-size:clamp(64px,7vw,100px)}
+.tese .gigante{text-transform:uppercase;font-size:clamp(120px,17vw,250px);-webkit-text-stroke-color:rgba(240,149,9,.14)}
+.dores h3{font-size:28px}
+.pauta h3{font-size:34px}
+.trk .n{font-size:36px}
+.trk h3{font-size:clamp(38px,4.8vw,64px)}
+.comece b{font-size:32px}
+.capa .tit{font-size:clamp(40px,5.2vw,66px)}
+.capa .preco-selo{font-size:clamp(30px,3.8vw,46px)}
+.preco{font-size:clamp(64px,7vw,92px)}
+.case-cab h3{font-size:clamp(44px,5vw,66px)}
+.metricas strong{font-size:clamp(30px,2.9vw,40px);white-space:nowrap}
+.faixa span{font-size:clamp(28px,3.4vw,42px)}
+.contato h2{font-size:clamp(56px,8.4vw,118px)}
+.selo b{font-size:24cqw}
+.prova b{font-size:20px}
+.agencia p b{font-size:1.4em}
+.interna h1{font-size:clamp(48px,6vw,72px)}
+.faixa-tag,.preco small,.selo b small,.capa .preco-selo small,.trk .sub{text-transform:none;letter-spacing:0}
+.sobre-foto img{width:100%}
+@media (max-width:860px){
+  .hero-palco img{filter:none;-webkit-mask-image:linear-gradient(#000 62%,transparent 86%);mask-image:linear-gradient(#000 62%,transparent 86%)}
+  .hero-txt{margin-top:-72px;position:relative}
+  .contato .wrap{gap:20px}
+}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
@@ -647,7 +681,7 @@ em.s{font-family:var(--serif);font-style:italic;font-weight:600}
       </div>
       <div class="case-video">
         <figure class="celular">
-          <video controls playsinline preload="none" poster="img/leticia-video-capa.webp" width="360" height="640"><source src="video/leticia-depoimento.mp4" type="video/mp4"></video>
+          <video controls playsinline preload="none" poster="img/leticia-capa-v2.webp" width="360" height="640"><source src="video/leticia-depoimento.mp4" type="video/mp4"></video>
           <figcaption>A Letícia vendo os novos posts · ative o som</figcaption>
         </figure>
         <p class="case-resumo">A reação da Letícia ao ver o perfil novo pela primeira vez.</p>
@@ -683,7 +717,7 @@ em.s{font-family:var(--serif);font-style:italic;font-weight:600}
 
 <section class="sobre secao" id="sobre" aria-labelledby="t-sobre">
   <div class="wrap">
-    <div class="sobre-foto revela"><img src="img/cadeira-recorte-460.webp" srcset="img/cadeira-recorte-460.webp 460w, img/cadeira-recorte.webp 900w" sizes="(max-width:860px) 320px, 440px" alt="Isabelly Pugione sentada ao contrário numa cadeira de madeira" width="900" height="1389" loading="lazy" decoding="async"></div>
+    <div class="sobre-foto revela"><img src="img/cadeira-corte-460.webp" srcset="img/cadeira-corte-460.webp 460w, img/cadeira-corte.webp 900w" sizes="(max-width:860px) 320px, 440px" alt="Isabelly Pugione sentada ao contrário numa cadeira de madeira" width="900" height="958" loading="lazy" decoding="async"></div>
     <div class="sobre-txt revela">
       <span class="lado">Quem assina</span>
       <h2 id="t-sobre">Prazer, <em class="s">Isabelly Pugione.</em></h2>
