@@ -439,3 +439,10 @@ h2 em.s{font-size:.7em}
 .contato{padding-bottom:clamp(80px,11vw,140px)}
 .contato-foto{max-width:400px}
 @media (max-width:860px){.sobre-foto,.contato-foto{max-width:340px;justify-self:start}}
+/* celular: disco atrás da cabeça e dos ombros; o corpo só começa a sumir bem abaixo dele */
+@media (max-width:860px){
+  .disco{width:86%;left:7%;top:-1%}
+  .hero-palco img{-webkit-mask-image:linear-gradient(#000 80%,transparent 99%);mask-image:linear-gradient(#000 80%,transparent 99%)}
+  .hero-txt{margin-top:-34px}
+  .selo{top:6%;right:-5%}
+}
