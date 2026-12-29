@@ -64,7 +64,11 @@ O leitor precisa achar o que é relevante, encontrar fácil, entender e consegui
 - Abrir a fonte e conferir. Se duas fontes discordam, usar a oficial e avisar o leitor.
 - Dizer o limite do estudo (quantas pessoas, onde, quando). Um estudo com uma escola não vira "as escolas brasileiras".
 - Citação direta curta, entre aspas, com autor. No máximo uma por fonte. O resto é dito com as próprias palavras.
-- Lista final no formato da ABNT NBR 6023: AUTOR. Título. Local: Editora ou site, ano. Disponível em: link. Acesso em: dia mês abreviado ano.
+- **No texto (ABNT NBR 10520:2023), sistema autor-data:** `(Mota; Borne, 2020)`, com maiúscula só na inicial; sigla fica em maiúsculas. Escrever `{{f:mota}}`: o construtor monta a citação e liga à referência.
+- **Na lista (ABNT NBR 6023:2025):** ordem alfabética, título em negrito, endereço completo. AUTOR. **Título**. Local: Editora, ano. Disponível em: https://... Acesso em: 29 dez. 2026. Sem local: [S. l.]. Data provável: [2026?]. Mesmo autor e ano: a, b, c.
+- Citação direta tem aspas e página ou localização: (Autor, ano, p. 3). Até 3 linhas, dentro do parágrafo.
+- Toda citação está na lista, e tudo o que está na lista é citado. O revisor confere.
+- Não sabe um dado da referência? Abrir a fonte e procurar. Nunca completar por suposição.
 - Lei e imposto: orientar a confirmar com contador ou advogado, uma vez, sem assustar.
 
 ## 7. Links
@@ -81,7 +85,7 @@ Fazer duas passadas. Na segunda, cortar 10% do texto.
 1. `python3 -I fonte/revisar.py` sem erro. Aviso pode ficar, com motivo.
 2. Contas refeitas na calculadora. Links abertos.
 3. Nada inventado: caso, número, cliente, depoimento, experiência pessoal.
-4. Imagem só quando explica algo; em WebP, com texto alternativo.
+4. Imagens conforme a seção 11.
 5. Aprovação da Isabelly.
 
 ## 10. Aparecer no Google e nas IAs: o que funciona
@@ -91,3 +95,19 @@ Fazer duas passadas. Na segunda, cortar 10% do texto.
 - **Fora do site:** ser citada em outros sites, ter Perfil da Empresa no Google, usar sempre o mesmo nome e a mesma descrição ("estrategista de marketing para escolas de música") em todos os perfis.
 - Pedir para uma IA "recomendar" o site numa conversa não muda a resposta para outras pessoas. Não perder tempo com isso.
 - **Teste mensal:** fazer 10 perguntas de dono de escola no Google, ChatGPT, Gemini e Perplexity, em janela anônima, e anotar quem aparece.
+
+## 11. Imagens
+Todo texto tem pelo menos três: foto de abertura, 1 infográfico próprio e 1 foto ilustrativa.
+- **Abertura:** `img/textos/<endereco>.webp` (800x1000) e `-480.webp`. Alternar Isabelly, Nathan (quando houver foto) e banco de imagens. Com `"foto_lista": ["nome", "descrição"]`, o cartão da lista usa uma foto de `img/banco/`.
+- **Infográfico:** `fonte/artes/<endereco>-1.html`, usando `_base.css`. Mostra uma ideia só, com barra na proporção certa e a fonte escrita dentro. No texto: `{{arte:1|descrição para quem não vê|legenda. Fonte: ...}}`. Serve também como post do Instagram (1080x1350).
+- **Foto ilustrativa:** `img/banco/`, com `{{foto:nome|descrição|legenda}}`. Fotos do Canva Pro da Isabelly. Clima adulto, luz quente, gente e instrumento de verdade. Nada de imagem que pareça infantil ou pose de comercial.
+- Gerar com `NODE_PATH=/opt/npm-tools/node_modules node fonte/imagens.js <endereco>`, que cria também a capa de compartilhamento.
+- **Direitos:** só foto da Isabelly, de cliente que autorizou ou de banco com licença. Nunca do Google, de artista ou de outra escola. Nunca apresentar pessoa de banco de imagens como aluno, cliente ou professor da casa.
+
+## 12. O texto também vende
+Primeiro ajuda, depois oferece. Em cada texto:
+1. convite curto no meio (raio-x, quase sempre);
+2. **vitrine** antes das perguntas, com 1 produto (`produto`) e 1 frase que liga o problema à oferta (`venda`);
+3. convite final e lista de serviços, automáticos.
+O produto resolve o problema do texto: captação e conteúdo levam ao **Kit** (R$ 37); preço, atendimento, permanência e gestão levam à **mentoria**. Não oferecer produto que ainda não existe. Quando os guias de Precificação e de Gravação (R$ 19) estiverem prontos, entram na vitrine dos textos desses assuntos.
+Quando o link da Kiwify existir, colocar em `fonte/config.json`: todos os botões do kit passam a vender na hora.

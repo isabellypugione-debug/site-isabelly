@@ -7,6 +7,7 @@ import re, json, sys, html, hashlib, shutil, urllib.parse, pathlib
 R = pathlib.Path(__file__).resolve().parent.parent
 F = R / "fonte"
 SITE = "https://isabellypugione.com.br"
+CFG = json.loads((F / "config.json").read_text(encoding="utf-8"))
 MESES = "janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro".split()
 wa = lambda m: "https://wa.me/5531972480675?text=" + urllib.parse.quote(m)
 esc = lambda t: html.escape(t, quote=True)
@@ -27,7 +28,7 @@ ICONES = re.search(r"<svg width=\"0\".*?</svg>\s*\n", corpo_home, re.S).group(0)
 textos = sorted((ler(p) for p in (F / "conteudos").glob("*.html")), key=lambda d: (d["data"], d["slug"]), reverse=True)
 paginas = [ler(p) for p in (F / "paginas").glob("*.html")]
 
-def moldura(url, title, desc, tipo, ld, miolo, msg, js=()):
+def moldura(url, title, desc, tipo, ld, miolo, msg, js=(), capa="/img/compartilhar.jpg"):
     scripts = "".join(f'<script src="/{j}" defer></script>\n' for j in ("script.js", *js))
     return f"""<!DOCTYPE html>
 <html lang="pt-BR">
@@ -45,7 +46,9 @@ def moldura(url, title, desc, tipo, ld, miolo, msg, js=()):
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{SITE}{url}">
-<meta property="og:image" content="{SITE}/img/compartilhar.jpg">
+<meta property="og:image" content="{SITE}{capa}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/svg+xml" href="/img/favicon.svg">
@@ -74,8 +77,11 @@ def migalha(url, *itens):
     h = ' <span aria-hidden="true">/</span> '.join(f'<a href="{u}">{n}</a>' if u else f"<span>{n}</span>" for n, u in (("Início", "/"), *itens))
     return ld, f'<nav class="migalha" aria-label="Você está em">{h}</nav>'
 AUTORA = {"@type": "Person", "@id": SITE + "/#isabelly", "name": "Isabelly Pugione", "url": SITE + "/", "jobTitle": "Estrategista de marketing para escolas de música", "sameAs": ["https://www.instagram.com/isabelly_pugione/"]}
+def foto_lista(t):
+    b = t.get("foto_lista")
+    return f'<img src="/img/banco/{b[0]}.webp" alt="{esc(b[1])}" width="1600" height="900" loading="lazy" decoding="async">' if b else foto(t, "(max-width:760px) 92vw, 400px")
 def cartoes(ts):
-    return '<div class="lista-txt">' + "".join(f'<a href="/conteudos/{t["slug"]}"><small>{esc(t["tema"])} · {t["minutos"]} min</small><h3>{esc(t["titulo"])}</h3><span>{esc(t["resumo"])}</span></a>' for t in ts) + "</div>"
+    return '<div class="lista-txt">' + "".join(f'<a href="/conteudos/{t["slug"]}">{foto_lista(t)}<small>{esc(t["tema"])} · {t["minutos"]} min</small><h3>{esc(t["titulo"])}</h3><span>{esc(t["resumo"])}</span></a>' for t in ts) + "</div>"
 CHAMADAS = {
  "raio-x": ("O que está travando a sua escola?", "Responda 10 perguntas rápidas e veja na hora por onde começar. É grátis.", '<a class="btn b-preto" href="/raio-x">Fazer o raio-x grátis</a>'),
  "mentoria": ("Quer organizar isso com ajuda?", "Na mentoria, estruturamos a escola inteira com você em 3 meses, com reunião a cada 15 dias.", '<a class="btn b-preto" href="/mentoria-para-escola-de-musica">Conhecer a mentoria</a>'),
@@ -99,6 +105,32 @@ MEIO = {
  "mentoria": ("Isso trava na sua escola?", "Na mentoria, a gente organiza essa parte com você, com reunião a cada 15 dias.", "/mentoria-para-escola-de-musica", "Conhecer a mentoria"),
  "kit": ("Quer o conteúdo pronto?", "O Kit Matrículas Abertas traz 30 dias de posts, roteiros e legendas por R$ 37.", "/#kit", "Ver o kit"),
 }
+PRODUTOS = {
+ "kit": {"nome": "Kit Matrículas Abertas", "img": "/img/kit-capa.webp", "dim": (760, 640), "alt": "Capa do Kit Matrículas Abertas, em forma de disco, com o preço de R$ 37", "itens": ["Calendário com o que postar em 30 dias", "Roteiros de vídeo e legendas prontas", "Modelos no Canva para editar"], "preco": "R$ 37", "nota": "pagamento único", "url": "/#kit", "botao": "Ver tudo o que vem"},
+ "mentoria": {"nome": "Mentoria para escolas", "img": "/img/sorriso-560.webp", "dim": (560, 782), "alt": "Isabelly Pugione sorrindo", "itens": ["Diagnóstico e auditoria do processo da escola", "Roteiro de atendimento e tabela de planos", "Reunião a cada 15 dias, por 3 meses"], "preco": "", "nota": "Atendimento individual, com Isabelly e Nathan", "url": "/mentoria-para-escola-de-musica", "botao": "Ver como funciona"},
+}
+def vitrine(t):
+    p = PRODUTOS.get(t.get("produto", ""))
+    if not p: return ""
+    k = t["produto"]
+    if k == "kit" and CFG["checkout_kit"]: acao, rot, nota = CFG["checkout_kit"], "Comprar o kit", p["nota"] + ", acesso na hora"
+    elif k == "kit": acao, rot, nota = wa(f'Oi, Isabelly! Li o texto "{t["titulo"]}" e quero entrar na lista de espera do Kit Matrículas Abertas.'), "Entrar na lista de espera", p["nota"] + ", abre em breve"
+    else: acao, rot, nota = wa(f'Oi, Isabelly! Li o texto "{t["titulo"]}" e quero conversar sobre a mentoria.'), "Falar sobre a mentoria", p["nota"]
+    preco = f'<p class="v-preco"><b>{p["preco"]}</b> {nota}</p>' if p["preco"] else f'<p class="v-preco">{nota}</p>'
+    return f'<aside class="vitrine v-{k}"><img src="{p["img"]}" alt="{esc(p["alt"])}" width="{p["dim"][0]}" height="{p["dim"][1]}" loading="lazy" decoding="async"><div><p class="v-gancho">{t["venda"]}</p><h2>{p["nome"]}</h2><ul>' + "".join(f"<li>{i}</li>" for i in p["itens"]) + f'</ul>{preco}<div class="v-acoes"><a class="btn b-terra" href="{acao}" target="_blank" rel="noopener">{rot}</a><a class="link" href="{p["url"]}">{p["botao"]}</a></div></div></aside>'
+def cita(h, t):
+    fs = {x["id"]: x["cita"] for x in t.get("fontes", [])}
+    return re.sub(r"\{\{f:(.*?)\}\}", lambda m: f'<a class="cita" href="#f-{m.group(1)}">({fs[m.group(1)]})</a>', h)
+def arte(h, t):
+    def ft(m):
+        arq_ = R / f"img/banco/{m.group(1)}.webp"
+        if not arq_.exists(): print("aviso: foto que não existe:", m.group(1)); return ""
+        return f'<figure class="foto"><img src="/img/banco/{m.group(1)}.webp" alt="{esc(m.group(2))}" width="1600" height="900" loading="lazy" decoding="async"><figcaption>{m.group(3)} Foto: Canva.</figcaption></figure>'
+    h = re.sub(r"\{\{foto:(.*?)\|(.*?)\|(.*?)\}\}", ft, h)
+    return re.sub(r"\{\{arte:(\d)\|(.*?)\|(.*?)\}\}", lambda m: f'<figure class="arte"><img src="/img/textos/{t["slug"]}-{m.group(1)}.webp" alt="{esc(m.group(2))}" width="1080" height="1350" loading="lazy" decoding="async"><figcaption>{m.group(3)}</figcaption></figure>', h)
+def foto(t, tam, pre=False):
+    a, pos = t["foto"]; s_ = t["slug"]
+    return f'<img src="/img/textos/{s_}-480.webp" srcset="/img/textos/{s_}-480.webp 480w, /img/textos/{s_}.webp 800w" sizes="{tam}" alt="{esc(a)}" width="800" height="1000" style="object-position:{pos}"' + (' fetchpriority="high">' if pre else ' loading="lazy" decoding="async">')
 def meio(m):
     t, d, u, b = MEIO[m.group(1)]
     return f'<aside class="meio"><div><b>{t}</b><span>{d}</span></div><a class="btn b-ambar" href="{u}">{b}</a></aside>'
@@ -106,26 +138,26 @@ def resumo(t):
     return f'<div class="rapida"><b>Resposta rápida</b><p>{t["resposta"]}</p></div>' if t.get("resposta") else ""
 def extras(t):
     q = "".join(f"<details><summary>{a}</summary><p>{b}</p></details>" for a, b in t.get("perguntas", []))
-    f = "".join(f"<li>{x}</li>" for x in t.get("fontes", []))
-    return (f'<h2>Perguntas frequentes</h2><div class="faq-lista">{q}</div>' if q else "") + (f'<div class="fontes"><h2>Fontes</h2><ul>{f}</ul></div>' if f else "") + QUEM
-QUEM = '<div class="quem"><img src="/img/perfil-560.webp" alt="Isabelly Pugione" width="560" height="838" loading="lazy" decoding="async"><p><b>Isabelly Pugione</b> é estrategista de marketing para escolas de música e professores. Estuda canto há mais de três anos e trabalha com Nathan Rodrigues, músico, engenheiro de produção e professor em escola de música por 7 anos. <a href="/#sobre">Conheça a gente</a>.</p></div>'
+    f = "".join(f'<li id="f-{x["id"]}">{x["ref"]}</li>' for x in sorted(t.get("fontes", []), key=lambda x: re.sub("<.*?>", "", x["ref"]).lower()))
+    return vitrine(t) + (f'<h2>Perguntas frequentes</h2><div class="faq-lista">{q}</div>' if q else "") + (f'<div class="fontes"><h2>Referências</h2><ul>{f}</ul></div>' if f else "") + QUEM
+QUEM = '<div class="quem"><img src="/img/sorriso-560.webp" alt="Isabelly Pugione" width="560" height="782" loading="lazy" decoding="async"><p><b>Isabelly Pugione</b> é estrategista de marketing para escolas de música e professores. Estuda canto há mais de três anos e trabalha com Nathan Rodrigues, músico, engenheiro de produção e professor em escola de música por 7 anos. <a href="/#sobre">Conheça a gente</a>.</p></div>'
 trata = lambda c: re.sub(r"\{\{cta:(.*?)\}\}", meio, re.sub(r"\{\{wa:(.*?)\}\}", lambda m: wa(m.group(1)), c))
 
 saida, mapa = {}, []
 for t in textos:
     url = "/conteudos/" + t["slug"]
     ld, mig = migalha(url, ("Conteúdos", "/conteudos/"), (t["tema"], None))
-    art = {"@type": "BlogPosting", "headline": t["titulo"], "description": t["desc"], "datePublished": t["data"], "dateModified": t.get("atualizado", t["data"]), "inLanguage": "pt-BR", "author": AUTORA, "publisher": AUTORA, "image": SITE + "/img/compartilhar.jpg", "mainEntityOfPage": SITE + url, "about": t["tema"], "citation": re.findall(r'href="(https?://[^"]+)"', " ".join(t.get("fontes", [])))}
+    art = {"@type": "BlogPosting", "headline": t["titulo"], "description": t["desc"], "datePublished": t["data"], "dateModified": t.get("atualizado", t["data"]), "inLanguage": "pt-BR", "author": AUTORA, "publisher": AUTORA, "image": [SITE + f"/img/textos/{t['slug']}-capa.jpg", SITE + f"/img/textos/{t['slug']}.webp"], "mainEntityOfPage": SITE + url, "about": t["tema"], "citation": re.findall(r'href="(https?://[^"]+)"', " ".join(x["ref"] for x in t.get("fontes", [])))}
     outros = [x for x in textos if x is not t]
     outros.sort(key=lambda x: x["tema"] != t["tema"])
     miolo = f"""<article>
-<header class="cab"><div class="wrap">{mig}<h1>{esc(t["titulo"])}</h1><p class="lead">{esc(t["resumo"])}</p><p class="dados">Por Isabelly Pugione · {data(t.get("atualizado", t["data"]))} · {t["minutos"]} min de leitura</p></div></header>
-<div class="wrap corpo">{resumo(t)}{trata(t["corpo"])}{extras(t)}</div>
+<header class="cab com-foto"><div class="wrap"><div>{mig}<h1>{esc(t["titulo"])}</h1><p class="lead">{esc(t["resumo"])}</p><p class="dados">Por Isabelly Pugione · {data(t.get("atualizado", t["data"]))} · {t["minutos"]} min de leitura</p></div>{foto(t, "(max-width:760px) 92vw, 340px", True)}</div></header>
+<div class="wrap corpo">{arte(cita(resumo(t) + trata(t["corpo"]) + extras(t), t), t)}</div>
 </article>
-{chamada(t.get("cta", "raio-x"), t["wa"])}
+{chamada("raio-x" if t.get("cta") == t.get("produto") else t.get("cta", "raio-x"), t["wa"])}
 {servicos()}
 <section class="leia"><div class="wrap"><h2>Leia também</h2>{cartoes(outros[:3])}</div></section>"""
-    saida[f"conteudos/{t['slug']}.html"] = moldura(url, t["title"], t["desc"], "article", [art, ld], miolo, t["wa"], ("calculadora.js",) if "data-calc" in t["corpo"] else ())
+    saida[f"conteudos/{t['slug']}.html"] = moldura(url, t["title"], t["desc"], "article", [art, ld], miolo, t["wa"], ("calculadora.js",) if "data-calc" in t["corpo"] else (), f"/img/textos/{t['slug']}-capa.jpg")
     mapa.append((url, t.get("atualizado", t["data"])))
 for p in paginas:
     url = "/" + p["slug"]
@@ -149,7 +181,7 @@ saida["conteudos/index.html"] = moldura(url, "Conteúdos para escolas de música
 mapa.append((url, max(t["data"] for t in textos)))
 
 home = (F / "home/head.part").read_text(encoding="utf-8") + corpo_home
-home = trata(home)
+home = trata(home).replace('data-checkout=""', f'data-checkout="{CFG["checkout_kit"]}"')
 c = re.sub(r"\n\s*\n", "\n", re.sub(r"/\*.*?\*/", "", css, flags=re.S))
 saida["index.html"] = home.replace('<link rel="stylesheet" href="styles.css">', "<style>\n" + c.strip() + "\n</style>")
 mapa.insert(0, ("/", max(d for _, d in mapa)))
@@ -175,6 +207,7 @@ if len(sys.argv) > 2 and sys.argv[1] == "--previa":
                 f = cam.strip("/") if "." in cam.rsplit("/", 1)[-1] else arq(cam)
                 return f'{a}="{pre}{f}{"#" + anc if anc else ""}"'
             h = re.sub(r'(href|src)="(/[^"]*)"', rel, h)
+            h = re.sub(r'srcset="([^"]*)"', lambda m: 'srcset="' + re.sub(r"(^|, )/", lambda k: k.group(1) + pre, m.group(1)) + '"', h)
             if n == "raio-x.html": h = h.replace('<script src="raio-x.js"', '<script>window.LINKS=(u)=>u.slice(1)+".html"</script><script src="raio-x.js"')
         (D / n).parent.mkdir(parents=True, exist_ok=True); (D / n).write_text(h, encoding="utf-8")
 else:

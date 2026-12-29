@@ -4,7 +4,7 @@ ERRO impede a publicação. AVISO pede uma decisão."""
 import re, json, sys, html, pathlib
 P = pathlib.Path(__file__).resolve().parent / "conteudos"
 CLICHES = ["desvende", "potencialize", "alavanc", "eleve ", "no mundo de hoje", "nos dias de hoje", "neste artigo", "jornada", "descubra o segredo", "vale ressaltar", "é importante destacar", "revolucion", "imperdível", "garantido"]
-limpa = lambda h: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>|\{\{.*?\}\}", " ", h))).strip()
+limpa = lambda h: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>|\{\{.*?\}\}", "", re.sub(r"</(p|li|h\d|tr|td|th|div)>", " ", h)))).strip()
 n = lambda t: len(re.findall(r"\w+", t))
 ruim = 0
 for p in sorted(P.glob("*.html")):
@@ -19,8 +19,27 @@ for p in sorted(P.glob("*.html")):
     if k and k not in d["title"].lower() and k not in d["titulo"].lower(): E.append("palavra-chave fora do título")
     if not 3 <= len(perg) <= 5: E.append(f"{len(perg)} perguntas frequentes (3 a 5)")
     if len(fontes) < 2: E.append(f"{len(fontes)} fontes (mínimo 2)")
+    usadas = set(re.findall(r"\{\{f:(.*?)\}\}", corpo + d.get("resposta", "") + json.dumps(perg, ensure_ascii=False))); ids = {f["id"] for f in fontes}
+    for i in usadas - ids: E.append(f"citação sem referência: {i}")
+    for i in ids - usadas: E.append(f"referência que não é citada no texto: {i}")
     for f in fontes:
-        if "Acesso em:" not in f or "href=" not in f: E.append("fonte sem link ou sem 'Acesso em'")
+        ref = f["ref"]
+        if not re.search(r"Disponível em: <a href=.*?</a>\. Acesso em: \d{1,2} \w+\.? \d{4}\.$", ref): E.append(f"referência fora do padrão (Disponível em / Acesso em): {f['id']}")
+        if "<b>" not in ref: E.append(f"referência sem título em destaque: {f['id']}")
+        if not re.search(r", (\d{4}|\[\d{4}\?\])[a-z]?$", f["cita"]): E.append(f"citação sem ano: {f['cita']}")
+        nome = re.split(r"[,;]", f["cita"])[0]
+        if nome.isupper() and len(nome) > 6: E.append(f"autor em maiúsculas dentro dos parênteses (NBR 10520:2023): {f['cita']}")
+        if not limpa(ref).upper().startswith(nome.upper()): E.append(f"autor da citação não bate com a referência: {f['cita']}")
+    R = P.parent.parent / "img/textos"
+    if not d.get("foto") or not (R / f"{p.stem}.webp").exists(): E.append("falta a foto de abertura")
+    if not (R / f"{p.stem}-capa.jpg").exists(): E.append("falta a capa de compartilhamento (rode fonte/imagens.js)")
+    artes = re.findall(r"\{\{arte:(\d)\|(.*?)\|(.*?)\}\}", corpo)
+    if not artes: E.append("falta pelo menos 1 infográfico: {{arte:1|descrição|legenda}}")
+    for a, alt, leg in artes:
+        if not (R / f"{p.stem}-{a}.webp").exists(): E.append(f"imagem {a} não existe")
+        if len(alt) < 40: E.append(f"descrição da imagem {a} muito curta")
+        if "Fonte:" not in leg: E.append(f"legenda da imagem {a} sem fonte")
+    if d.get("produto") not in ("kit", "mentoria") or not d.get("venda"): E.append("falta o produto em destaque: 'produto' e 'venda'")
     links = re.findall(r'href="([^"]+)"', corpo); inter = {l for l in links if l.startswith("/")}
     if not any(l.startswith("http") for l in links): E.append("nenhum link externo no corpo")
     cta = re.findall(r"\{\{cta:(.*?)\}\}", corpo)

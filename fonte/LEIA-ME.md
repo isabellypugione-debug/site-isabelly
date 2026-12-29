@@ -1,6 +1,6 @@
 # Como publicar um texto novo
 1. Crie `fonte/conteudos/endereco-do-texto.html`, no mesmo formato dos outros (primeira linha em JSON, depois `---`, depois o texto).
-2. Rode `python3 -I fonte/construir.py`. A lista de conteúdos, o "leia também" e o sitemap se atualizam sozinhos.
+2. Faça as imagens (seção 11 do manual). Rode `python3 -I fonte/revisar.py` e depois `python3 -I fonte/construir.py`. A lista de conteúdos, o "leia também" e o sitemap se atualizam sozinhos.
 3. Envie para `main`. O Cloudflare publica em cerca de 1 minuto.
 
 A página inicial fica em `fonte/home/`. Não edite o `index.html` direto: ele é gerado.
