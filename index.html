@@ -427,6 +427,32 @@ h2 em.s{font-size:.7em}
   .hero-txt{margin-top:-34px}
   .selo{top:6%;right:-5%}
 }
+.mentoria{background:var(--papel)}
+.mentoria h2{color:var(--marrom);margin-top:16px}
+.mentoria h2 em.s{color:var(--terra-esc);display:block}
+.mentoria .lado{color:var(--terra-esc)}
+.men-cab{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:24px 56px;align-items:end;margin-bottom:clamp(36px,5vw,60px)}
+.men-cab .lead{color:var(--suave)}
+.frentes{list-style:none;margin:0;padding:0;border-top:2px solid var(--marrom)}
+.frentes li{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:8px 56px;align-items:center;padding:20px 0;border-bottom:1px solid rgba(100,39,20,.28)}
+.frentes h3{color:var(--marrom);font-size:clamp(38px,4.6vw,60px)}
+.frentes p{color:var(--suave);font-size:17px;max-width:54ch}
+.conduz{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 40px;margin-top:clamp(36px,5vw,56px);align-items:start}
+.conduz h3{color:var(--marrom);font-size:34px}
+.conduz p{color:var(--suave);font-size:15.5px}
+.conduz .papel{color:var(--terra-esc);font-weight:600;margin:6px 0 10px}
+.men-acao{background:var(--off);border-radius:20px;padding:24px}
+.men-acao .btn{margin-top:16px;width:100%}
+@media (max-width:860px){.men-cab,.conduz{grid-template-columns:1fr}.frentes li{grid-template-columns:1fr}}
+.recebe{background:var(--marrom);color:var(--off);border-radius:22px;padding:clamp(26px,4vw,48px);margin-top:clamp(36px,5vw,56px)}
+.recebe-cab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px 48px;align-items:end;margin-bottom:28px}
+.recebe h3{font-size:clamp(38px,4.6vw,60px)}
+.recebe-cab p{color:#ecdccf}
+.recebe ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 36px}
+.recebe li{border-top:1px solid rgba(251,244,236,.3);padding-top:14px;font-size:15.5px;color:#ecdccf}
+.recebe li b{display:block;color:var(--ambar);font-weight:600;font-size:17px;margin-bottom:2px}
+.bonus{margin-top:28px;background:var(--ambar);color:var(--preto);border-radius:14px;padding:14px 18px}
+@media (max-width:860px){.recebe-cab{grid-template-columns:1fr}.recebe ul{grid-template-columns:1fr;gap:16px}}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
@@ -436,6 +462,7 @@ h2 em.s{font-size:.7em}
 {"@type":"Offer","itemOffered":{"@type":"Service","name":"Call de Posicionamento","description":"Diagnóstico do perfil e plano de ação escrito em 60 minutos."}},
 {"@type":"Offer","itemOffered":{"@type":"Service","name":"PALCO Start","description":"Implementação de perfil do Instagram para escolas de música em 15 dias úteis."}},
 {"@type":"Offer","itemOffered":{"@type":"Service","name":"Gestão mensal do Instagram","description":"Estratégia, roteiros, vídeos, design, legendas e relatório mensal."}},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mentoria para escolas de música","description":"Estruturação da escola de música inteira: marketing, comercial, serviços, pedagógico, rotina e números."}},
 {"@type":"Offer","itemOffered":{"@type":"Service","name":"Tráfego pago para escolas de música","description":"Anúncios para levar a escola a quem procura aula de música."}}]}},
 {"@type":"Product","name":"Kit Matrículas Abertas","description":"30 dias de conteúdo pronto para escolas e professores de música atraírem alunos pelo Instagram.","brand":{"@type":"Brand","name":"Isabelly Pugione"},"image":"https://isabellypugione.com.br/img/chao-recorte.webp","offers":{"@type":"Offer","price":"37.00","priceCurrency":"BRL","availability":"https://schema.org/PreOrder","url":"https://isabellypugione.com.br/#kit"}}
 ]}
@@ -562,6 +589,7 @@ h2 em.s{font-size:.7em}
         <div class="escolha" role="group" aria-label="Escolha o seu momento">
           <button type="button" data-abre="trk-call">Quero entender o que trava as matrículas</button>
           <button type="button" data-abre="trk-palco">Quero o perfil pronto para receber aluno</button>
+          <button type="button" data-vai="mentoria">Quero organizar a escola inteira</button>
           <button type="button" data-vai="kit">Quero fazer sozinho, gastando pouco</button>
         </div>
       </div>
@@ -600,13 +628,65 @@ h2 em.s{font-size:.7em}
         </div>
       </details>
 
-      <details class="trk revela">
-        <summary><span class="n">05</span><span><h3>Mentoria para escolas</h3><span class="sub">Encontros em grupo para donos de escola. Em breve.</span></span><span class="dur">lista de espera</span><span class="mais" aria-hidden="true">+</span></summary>
+      <details class="trk revela" id="trk-mentoria">
+        <summary><span class="n">05</span><span><h3>Mentoria para escolas</h3><span class="sub">A escola inteira organizada, do marketing ao pedagógico.</span></span><span class="dur">3 meses · uma escola por vez</span><span class="mais" aria-hidden="true">+</span></summary>
         <div class="trk-corpo">
-          <ul><li>Para quem quer fazer o próprio marketing com método</li><li>Abre quando os próximos casos estiverem documentados</li></ul>
-          <a class="btn b-ambar" href="https://wa.me/5531972480675?text=Oi%2C%20Isabelly%21%20Quero%20entrar%20na%20lista%20de%20espera%20da%20mentoria%20para%20escolas%20de%20m%C3%BAsica." target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Entrar na lista de espera</a>
+          <ul><li>Diagnóstico e auditoria do processo</li><li>Marketing, comercial e serviços</li><li>Pedagógico, rotina e números</li><li>Reunião a cada 15 dias por 3 meses</li></ul>
+          <a class="btn b-ambar" href="#mentoria">Ver a mentoria</a>
         </div>
       </details>
+    </div>
+  </div>
+<svg class="onda" style="--c:var(--papel)" aria-hidden="true"><use href="#i-onda"/></svg>
+</section>
+
+<!-- MENTORIA -->
+<section class="mentoria secao" id="mentoria" aria-labelledby="t-mentoria">
+  <div class="wrap">
+    <div class="men-cab revela">
+      <div>
+        <span class="lado">Álbum completo · mentoria para escolas</span>
+        <h2 id="t-mentoria">A escola inteira no mesmo tom, <em class="s">não só o Instagram.</em></h2>
+      </div>
+      <p class="lead">Post bom traz gente até a porta. Se o atendimento demora, o plano confunde ou a aula não segura o aluno, a matrícula se perde depois. Na mentoria, estruturamos com você todas as partes da escola.</p>
+    </div>
+    <ul class="frentes">
+      <li class="revela"><h3>Marketing</h3><p>Para quem a escola fala, o que ela publica e por onde o aluno novo chega.</p></li>
+      <li class="revela"><h3>Comercial</h3><p>Do primeiro “oi” no WhatsApp à aula experimental e à matrícula, com roteiro e retorno para quem sumiu.</p></li>
+      <li class="revela"><h3>Serviços</h3><p>Quais aulas, planos e turmas oferecer, com regras claras e preço que fecha a conta.</p></li>
+      <li class="revela"><h3>Pedagógico</h3><p>O caminho do aluno dentro da escola, para ele perceber que evolui e querer continuar.</p></li>
+      <li class="revela"><h3>Rotina e números</h3><p>Quem faz o quê e o que acompanhar todo mês, para decidir olhando dados.</p></li>
+    </ul>
+    <div class="recebe revela">
+      <div class="recebe-cab">
+        <h3>O que a sua escola recebe</h3>
+        <p>Atendemos uma escola por vez, com reunião a cada 15 dias durante 3 meses.</p>
+      </div>
+      <ul>
+        <li><b>Diagnóstico da escola</b> O que funciona, o que trava e por onde começar.</li>
+        <li><b>Auditoria de todo o processo</b> Do primeiro contato até o aluno em aula.</li>
+        <li><b>Análise da concorrência</b> O que as outras escolas oferecem e onde a sua se diferencia.</li>
+        <li><b>Canais de captação</b> De onde vêm os alunos novos, com cada canal estruturado.</li>
+        <li><b>Roteiro de atendimento</b> O que responder, quando e como convidar para a aula.</li>
+        <li><b>Tabela de planos</b> Aulas, preços e condições fáceis de entender.</li>
+      </ul>
+      <p class="bonus"><b>Desconto para quem é da mentoria:</b> condição especial em site, tráfego pago e social media.</p>
+    </div>
+    <div class="conduz revela">
+      <div>
+        <h3>Nathan Rodrigues</h3>
+        <p class="papel">Processos, comercial e números</p>
+        <p>Músico e engenheiro de produção. Foi professor em uma escola de música por 7 anos. Hoje mede dados e otimiza os times comercial e de tráfego de uma das maiores faculdades de pós-graduação do Brasil.</p>
+      </div>
+      <div>
+        <h3>Isabelly Pugione</h3>
+        <p class="papel">Posicionamento, conteúdo e marca</p>
+        <p>Estrategista de marketing para escolas de música e aluna de canto há mais de três anos. Traz o olhar de quem escolhe onde estudar.</p>
+      </div>
+      <div class="men-acao">
+        <p>Conta como a sua escola está hoje. A gente te diz se a mentoria faz sentido agora.</p>
+        <a class="btn b-terra" href="https://wa.me/5531972480675?text=Oi%2C%20Isabelly%21%20Quero%20conversar%20sobre%20a%20mentoria%20para%20a%20minha%20escola." target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Falar sobre a mentoria</a>
+      </div>
     </div>
   </div>
 <svg class="onda" style="--c:var(--off)" aria-hidden="true"><use href="#i-onda"/></svg>
@@ -753,7 +833,7 @@ h2 em.s{font-size:.7em}
       <span class="lado">Quem assina</span>
       <h2 id="t-sobre">Prazer, <em class="s">Isabelly Pugione.</em></h2>
       <p>Sou <b>estrategista de marketing para escolas de música e professores</b>. Cuido da estratégia, da marca, dos textos e dos vídeos. Não para fazer de tudo, mas para olhar a comunicação inteira: qual é o problema, como as pessoas veem a sua escola hoje e o que precisa ficar claro.</p>
-      <p>Estudo canto há mais de três anos e sou esposa de músico. Já passei por diferentes professores, escolas e formatos, e sei o que faz um aluno escolher, desistir ou indicar. Os anúncios ficam com o <b>Nathan Rodrigues</b>, que cuida do tráfego pago e dos números.</p>
+      <p>Estudo canto há mais de três anos e sou casada com um músico. Já passei por diferentes professores, escolas e formatos, e sei o que faz um aluno escolher, desistir ou indicar. Esse músico é o <b>Nathan Rodrigues</b>, engenheiro de produção e professor em escola de música por 7 anos. É ele quem cuida dos anúncios, do comercial e dos números.</p>
       <p class="citacao">Penso como estrategista. Sinto como aluna.</p>
       <div class="tags"><span>Estratégia e posicionamento</span><span>Roteiro e vídeo</span><span>Instagram para escolas</span><span>Anúncios</span></div>
     </div>
@@ -770,6 +850,7 @@ h2 em.s{font-size:.7em}
     <div class="faq-lista revela">
       <details><summary>Por onde eu começo?</summary><p>Se você quer fazer sozinho e gastar pouco, comece pelo Kit Matrículas Abertas. Se quer entender o que está travando as matrículas antes de investir, a Call de Posicionamento. Se quer o perfil pronto para receber aluno, o PALCO Start.</p></details>
       <details><summary>Qual a diferença entre o PALCO Start e a gestão?</summary><p>O PALCO Start é um projeto de 15 dias úteis para deixar o perfil pronto: posicionamento, visual e os primeiros conteúdos. A gestão é mensal: eu sigo cuidando da estratégia e da produção mês a mês.</p></details>
+      <details><summary>E a mentoria, no que é diferente?</summary><p>O PALCO Start e a gestão cuidam do Instagram. A mentoria olha a escola inteira: marketing, comercial, serviços, pedagógico, rotina e números. São 3 meses de acompanhamento, uma escola por vez, com reunião a cada 15 dias. Se você também precisar de site, tráfego ou social media, tem desconto.</p></details>
       <details><summary>Por que os serviços não têm preço no site?</summary><p>Cada escola chega num momento diferente. Na conversa eu entendo o seu caso e te mando a proposta certa, sem pacote que não serve para você.</p></details>
       <details><summary>Vocês prometem número de matrículas?</summary><p>Não. Matrícula também depende de atendimento, preço e cidade, coisas que eu não controlo. Eu prometo método, entrega e acompanhamento, e mostro os números do seu perfil todo mês.</p></details>
       <details><summary>Atende só no Vale do Aço?</summary><p>Não. O atendimento é online, para escolas e professores de todo o Brasil.</p></details>

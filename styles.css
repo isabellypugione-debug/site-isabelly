@@ -446,3 +446,32 @@ h2 em.s{font-size:.7em}
   .hero-txt{margin-top:-34px}
   .selo{top:6%;right:-5%}
 }
+
+/* ---------- mentoria ---------- */
+.mentoria{background:var(--papel)}
+.mentoria h2{color:var(--marrom);margin-top:16px}
+.mentoria h2 em.s{color:var(--terra-esc);display:block}
+.mentoria .lado{color:var(--terra-esc)}
+.men-cab{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:24px 56px;align-items:end;margin-bottom:clamp(36px,5vw,60px)}
+.men-cab .lead{color:var(--suave)}
+.frentes{list-style:none;margin:0;padding:0;border-top:2px solid var(--marrom)}
+.frentes li{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:8px 56px;align-items:center;padding:20px 0;border-bottom:1px solid rgba(100,39,20,.28)}
+.frentes h3{color:var(--marrom);font-size:clamp(38px,4.6vw,60px)}
+.frentes p{color:var(--suave);font-size:17px;max-width:54ch}
+.conduz{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 40px;margin-top:clamp(36px,5vw,56px);align-items:start}
+.conduz h3{color:var(--marrom);font-size:34px}
+.conduz p{color:var(--suave);font-size:15.5px}
+.conduz .papel{color:var(--terra-esc);font-weight:600;margin:6px 0 10px}
+.men-acao{background:var(--off);border-radius:20px;padding:24px}
+.men-acao .btn{margin-top:16px;width:100%}
+@media (max-width:860px){.men-cab,.conduz{grid-template-columns:1fr}.frentes li{grid-template-columns:1fr}}
+
+.recebe{background:var(--marrom);color:var(--off);border-radius:22px;padding:clamp(26px,4vw,48px);margin-top:clamp(36px,5vw,56px)}
+.recebe-cab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px 48px;align-items:end;margin-bottom:28px}
+.recebe h3{font-size:clamp(38px,4.6vw,60px)}
+.recebe-cab p{color:#ecdccf}
+.recebe ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 36px}
+.recebe li{border-top:1px solid rgba(251,244,236,.3);padding-top:14px;font-size:15.5px;color:#ecdccf}
+.recebe li b{display:block;color:var(--ambar);font-weight:600;font-size:17px;margin-bottom:2px}
+.bonus{margin-top:28px;background:var(--ambar);color:var(--preto);border-radius:14px;padding:14px 18px}
+@media (max-width:860px){.recebe-cab{grid-template-columns:1fr}.recebe ul{grid-template-columns:1fr;gap:16px}}
