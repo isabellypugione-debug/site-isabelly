@@ -966,8 +966,15 @@ html:has(.men-dlg[open]){overflow:hidden}
   .tese .pe-foto{--fw:min(41vw,585px);width:var(--fw);justify-self:center;margin-inline:-120px;margin-bottom:calc(var(--fw)*-.13)}
   .tese .pe-foto .r-perfil{width:100%}
 }
-.kit.secao{padding-bottom:var(--oh)}
-.kit+.faq.secao{padding-top:calc(var(--oh) + 24px)}
+.kit.secao{padding-bottom:calc(var(--oh) + clamp(48px,5vw,76px))}
+.contato.secao{padding-top:calc(var(--oh) + clamp(20px,3vw,44px));padding-bottom:clamp(72px,8vw,120px)}
+.contato .wrap{gap:0}
+.contato .pe-foto{order:-1;align-self:start}
+.contato .pe-foto .r-claquete{width:min(100vw,560px);-webkit-mask-image:linear-gradient(#000 72%,transparent 95%);mask-image:linear-gradient(#000 72%,transparent 95%)}
+.contato .contato-txt{position:relative;z-index:1;margin-top:-84px}
+@media (max-width:860px){.contato .pe-foto .r-claquete{width:min(96vw,440px)}.contato .contato-txt{margin-top:-64px}}
+.contato .lead,.contato .alt{text-wrap:balance}
+@media (max-width:640px){.contato h2{font-size:min(14.2vw,72px)}.contato h2 em.s{white-space:nowrap}}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
@@ -1381,21 +1388,6 @@ html:has(.men-dlg[open]){overflow:hidden}
 <svg class="onda" style="--c:var(--oliva)" aria-hidden="true"><use href="#i-onda"/></svg>
 </section>
 
-<section class="sobre secao" id="sobre" aria-labelledby="t-sobre">
-  <div class="wrap">
-    <div class="sobre-txt revela">
-      <span class="lado">Quem assina</span>
-      <h2 id="t-sobre">Prazer, <em class="s">Isabelly Pugione.</em></h2>
-      <p>Sou <b>estrategista de marketing para escolas de música e professores</b>. Cuido da estratégia, da marca, dos textos e dos vídeos. Não para fazer de tudo, mas para olhar a comunicação inteira: qual é o problema, como as pessoas veem a sua escola hoje e o que precisa ficar claro.</p>
-      <p>Estudo canto há mais de três anos e sou casada com um músico. Já passei por diferentes professores, escolas e formatos, e sei o que faz um aluno escolher, desistir ou indicar. Esse músico é o <b>Nathan Rodrigues</b>, engenheiro de produção e professor em escola de música por 7 anos. É ele quem cuida dos anúncios, do comercial e dos números.</p>
-      <p class="citacao">Penso como estrategista. Sinto como aluna.</p>
-      <div class="tags"><span>Estratégia e posicionamento</span><span>Roteiro e vídeo</span><span>Instagram para escolas</span><span>Anúncios</span></div>
-    </div>
-    <div class="pe-foto revela"><img class="recorte r-apresentacao" src="img/recorte/apresentacao-m.webp" srcset="img/recorte/apresentacao-m.webp 374w, img/recorte/apresentacao.webp 749w" sizes="(max-width:860px) 88vw, 480px" alt="Isabelly Pugione de blazer e gravata, olhando para a câmera" width="749" height="1260" loading="lazy" decoding="async"></div>
-  </div>
-<svg class="onda" style="--c:var(--off)" aria-hidden="true"><use href="#i-onda"/></svg>
-</section>
-
 <!-- KIT · o single -->
 <section class="kit secao" id="kit" aria-labelledby="t-kit">
   <div class="wrap">
@@ -1427,6 +1419,21 @@ html:has(.men-dlg[open]){overflow:hidden}
     </div>
   </div>
 <svg class="onda" style="--c:var(--preto)" aria-hidden="true"><use href="#i-onda"/></svg>
+</section>
+
+<section class="sobre secao" id="sobre" aria-labelledby="t-sobre">
+  <div class="wrap">
+    <div class="sobre-txt revela">
+      <span class="lado">Quem assina</span>
+      <h2 id="t-sobre">Prazer, <em class="s">Isabelly Pugione.</em></h2>
+      <p>Sou <b>estrategista de marketing para escolas de música e professores</b>. Cuido da estratégia, da marca, dos textos e dos vídeos. Não para fazer de tudo, mas para olhar a comunicação inteira: qual é o problema, como as pessoas veem a sua escola hoje e o que precisa ficar claro.</p>
+      <p>Estudo canto há mais de três anos e sou casada com um músico. Já passei por diferentes professores, escolas e formatos, e sei o que faz um aluno escolher, desistir ou indicar. Esse músico é o <b>Nathan Rodrigues</b>, engenheiro de produção e professor em escola de música por 7 anos. É ele quem cuida dos anúncios, do comercial e dos números.</p>
+      <p class="citacao">Penso como estrategista. Sinto como aluna.</p>
+      <div class="tags"><span>Estratégia e posicionamento</span><span>Roteiro e vídeo</span><span>Instagram para escolas</span><span>Anúncios</span></div>
+    </div>
+    <div class="pe-foto revela"><img class="recorte r-apresentacao" src="img/recorte/apresentacao-m.webp" srcset="img/recorte/apresentacao-m.webp 374w, img/recorte/apresentacao.webp 749w" sizes="(max-width:860px) 88vw, 480px" alt="Isabelly Pugione de blazer e gravata, olhando para a câmera" width="749" height="1260" loading="lazy" decoding="async"></div>
+  </div>
+<svg class="onda" style="--c:var(--off)" aria-hidden="true"><use href="#i-onda"/></svg>
 </section>
 
 <section class="faq secao" id="duvidas" aria-labelledby="t-faq">

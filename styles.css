@@ -1040,9 +1040,8 @@ html:has(.men-dlg[open]){overflow:hidden}
   .tese .pe-foto{--fw:min(41vw,585px);width:var(--fw);justify-self:center;margin-inline:-120px;margin-bottom:calc(var(--fw)*-.13)}
   .tese .pe-foto .r-perfil{width:100%}
 }
-/* kit logo antes das perguntas: mesmo fundo, menos vazio entre os dois */
-.kit.secao{padding-bottom:var(--oh)}
-.kit+.faq.secao{padding-top:calc(var(--oh) + 24px)}
+/* kit antes da apresentacao: espaco para a onda da secao seguinte */
+.kit.secao{padding-bottom:calc(var(--oh) + clamp(48px,5vw,76px))}
 /* contato: foto em cima, texto embaixo, como na capa */
 .contato.secao{padding-top:calc(var(--oh) + clamp(20px,3vw,44px));padding-bottom:clamp(72px,8vw,120px)}
 .contato .wrap{gap:0}

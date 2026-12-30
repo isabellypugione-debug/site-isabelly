@@ -396,21 +396,6 @@
 <svg class="onda" style="--c:var(--oliva)" aria-hidden="true"><use href="#i-onda"/></svg>
 </section>
 
-<section class="sobre secao" id="sobre" aria-labelledby="t-sobre">
-  <div class="wrap">
-    <div class="sobre-txt revela">
-      <span class="lado">Quem assina</span>
-      <h2 id="t-sobre">Prazer, <em class="s">Isabelly Pugione.</em></h2>
-      <p>Sou <b>estrategista de marketing para escolas de música e professores</b>. Cuido da estratégia, da marca, dos textos e dos vídeos. Não para fazer de tudo, mas para olhar a comunicação inteira: qual é o problema, como as pessoas veem a sua escola hoje e o que precisa ficar claro.</p>
-      <p>Estudo canto há mais de três anos e sou casada com um músico. Já passei por diferentes professores, escolas e formatos, e sei o que faz um aluno escolher, desistir ou indicar. Esse músico é o <b>Nathan Rodrigues</b>, engenheiro de produção e professor em escola de música por 7 anos. É ele quem cuida dos anúncios, do comercial e dos números.</p>
-      <p class="citacao">Penso como estrategista. Sinto como aluna.</p>
-      <div class="tags"><span>Estratégia e posicionamento</span><span>Roteiro e vídeo</span><span>Instagram para escolas</span><span>Anúncios</span></div>
-    </div>
-    <div class="pe-foto revela"><img class="recorte r-apresentacao" src="img/recorte/apresentacao-m.webp" srcset="img/recorte/apresentacao-m.webp 374w, img/recorte/apresentacao.webp 749w" sizes="(max-width:860px) 88vw, 480px" alt="Isabelly Pugione de blazer e gravata, olhando para a câmera" width="749" height="1260" loading="lazy" decoding="async"></div>
-  </div>
-<svg class="onda" style="--c:var(--off)" aria-hidden="true"><use href="#i-onda"/></svg>
-</section>
-
 <!-- KIT · o single -->
 <section class="kit secao" id="kit" aria-labelledby="t-kit">
   <div class="wrap">
@@ -442,6 +427,21 @@
     </div>
   </div>
 <svg class="onda" style="--c:var(--preto)" aria-hidden="true"><use href="#i-onda"/></svg>
+</section>
+
+<section class="sobre secao" id="sobre" aria-labelledby="t-sobre">
+  <div class="wrap">
+    <div class="sobre-txt revela">
+      <span class="lado">Quem assina</span>
+      <h2 id="t-sobre">Prazer, <em class="s">Isabelly Pugione.</em></h2>
+      <p>Sou <b>estrategista de marketing para escolas de música e professores</b>. Cuido da estratégia, da marca, dos textos e dos vídeos. Não para fazer de tudo, mas para olhar a comunicação inteira: qual é o problema, como as pessoas veem a sua escola hoje e o que precisa ficar claro.</p>
+      <p>Estudo canto há mais de três anos e sou casada com um músico. Já passei por diferentes professores, escolas e formatos, e sei o que faz um aluno escolher, desistir ou indicar. Esse músico é o <b>Nathan Rodrigues</b>, engenheiro de produção e professor em escola de música por 7 anos. É ele quem cuida dos anúncios, do comercial e dos números.</p>
+      <p class="citacao">Penso como estrategista. Sinto como aluna.</p>
+      <div class="tags"><span>Estratégia e posicionamento</span><span>Roteiro e vídeo</span><span>Instagram para escolas</span><span>Anúncios</span></div>
+    </div>
+    <div class="pe-foto revela"><img class="recorte r-apresentacao" src="img/recorte/apresentacao-m.webp" srcset="img/recorte/apresentacao-m.webp 374w, img/recorte/apresentacao.webp 749w" sizes="(max-width:860px) 88vw, 480px" alt="Isabelly Pugione de blazer e gravata, olhando para a câmera" width="749" height="1260" loading="lazy" decoding="async"></div>
+  </div>
+<svg class="onda" style="--c:var(--off)" aria-hidden="true"><use href="#i-onda"/></svg>
 </section>
 
 <section class="faq secao" id="duvidas" aria-labelledby="t-faq">
