@@ -988,7 +988,7 @@ h2 em.s,.tese h2 em.s,.contato h2 em.s{font-size:.82em}
 .zap-onda input{position:absolute;inset:-4px 0;width:100%;height:calc(100% + 8px);margin:0;opacity:0;cursor:pointer}
 .zap-play:focus-visible{outline:3px solid var(--terra);outline-offset:-2px}
 .zap-onda:has(input:focus-visible){outline:3px solid var(--terra);outline-offset:3px;border-radius:12px}
-.depo-audio blockquote{font-size:21px;text-wrap:pretty}
+.depo-audio blockquote{font-size:24px;text-wrap:pretty}
 .zap-tempo{display:block;font-size:13px;line-height:1;color:#6B625A;margin-top:5px;font-variant-numeric:tabular-nums}
 .zap-foto{position:relative;width:64px;height:64px}
 .zap-foto img{width:64px;height:64px;border-radius:50%;display:block}
