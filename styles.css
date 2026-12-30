@@ -994,3 +994,5 @@ h2 em.s,.tese h2 em.s,.contato h2 em.s{font-size:.82em}
 .zap-foto img{width:64px;height:64px;border-radius:50%;display:block}
 .zap-foto span{position:absolute;left:-3px;bottom:-3px;width:27px;height:27px;border-radius:50%;background:#fff;display:grid;place-items:center;color:var(--terra)}
 .zap-foto span svg{width:19px;height:19px;fill:currentColor}
+/* capa: sem contorno na foto, luz so no disco */
+.hero .hero-palco img{filter:none}
