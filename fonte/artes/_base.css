@@ -1,10 +1,10 @@
-@font-face{font-family:LG;src:url(../../fonts/league-gothic.woff2)}
+@font-face{font-family:LG;src:url(../../fonts/teste-titulo.woff2)}
 @font-face{font-family:PP;src:url(../../fonts/poppins-400.woff2);font-weight:400}
 @font-face{font-family:PP;src:url(../../fonts/poppins-600.woff2);font-weight:600}
 *{box-sizing:border-box;margin:0;padding:0}
-body{width:1080px;height:1350px;background:#fbf4ec;color:#2a1a12;font:400 36px/1.4 PP;padding:80px 76px 0;position:relative;overflow:hidden}
-h1{font:400 118px/.94 LG;text-transform:uppercase;color:#642714;margin-bottom:22px;text-wrap:balance}
-.sub{font-size:36px;color:#6b5144;margin-bottom:46px}
-footer{position:absolute;left:76px;right:76px;bottom:46px;border-top:2px solid rgba(100,39,20,.25);padding-top:22px;display:flex;justify-content:space-between;gap:30px;font-size:25px;line-height:1.4;color:#6b5144}
-footer b{color:#a9481a;white-space:nowrap;font-weight:600}
+body{width:1080px;height:1350px;background:#FFF7EA;color:#3B145F;font:400 36px/1.4 PP;padding:80px 76px 0;position:relative;overflow:hidden}
+h1{font:400 92px/1 LG;color:#3B145F;margin-bottom:22px;text-wrap:balance}
+.sub{font-size:36px;color:#6B3A22;margin-bottom:46px}
+footer{position:absolute;left:76px;right:76px;bottom:46px;border-top:2px solid rgba(59,20,95,.25);padding-top:22px;display:flex;justify-content:space-between;gap:30px;font-size:25px;line-height:1.4;color:#6B3A22}
+footer b{color:#6B3A22;white-space:nowrap;font-weight:600}
 .n{font-family:LG;font-weight:400}

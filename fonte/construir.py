@@ -39,7 +39,7 @@ def moldura(url, title, desc, tipo, ld, miolo, msg, js=(), capa="/img/compartilh
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{SITE}{url}">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#642714">
+<meta name="theme-color" content="#3B145F">
 <meta property="og:type" content="{tipo}">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="Isabelly Pugione">
@@ -53,7 +53,7 @@ def moldura(url, title, desc, tipo, ld, miolo, msg, js=(), capa="/img/compartilh
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/svg+xml" href="/img/favicon.svg">
 <link rel="apple-touch-icon" href="/img/favicon-180.png">
-<link rel="preload" href="/fonts/league-gothic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/teste-titulo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/styles.css?v={V}">
 <script type="application/ld+json">{json.dumps({"@context":"https://schema.org","@graph":ld}, ensure_ascii=False)}</script>
 </head>
