@@ -863,3 +863,8 @@ h2+.lead,.hero h1+.lead,.lado+h2+.lead{margin-top:18px}
 .metodo .pe-foto{padding-bottom:calc(var(--oh)*.3)}
 .texto .cab.com-foto>.wrap>img.r-chao,.texto .cab.com-foto>.wrap>img.r-notebook{margin-bottom:0}
 @media (max-width:860px){.metodo .pe-foto{padding-bottom:calc(var(--oh)*.35)}}
+/* wordmark em Epilogue */
+.marca{display:inline-flex;align-items:center}
+.marca img{height:29px}.rodape img{height:32px}
+@media (max-width:420px){.marca img{height:22px}}
+@media (max-width:375px){.marca img{height:20px}}

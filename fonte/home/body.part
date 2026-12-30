@@ -6,7 +6,7 @@
 
 <header class="topo">
   <div class="wrap">
-    <a class="marca" href="#inicio" aria-label="Isabelly Pugione, início"><img src="img/logo.webp" alt="Isabelly Pugione" width="450" height="67"></a>
+    <a class="marca" href="#inicio" aria-label="Isabelly Pugione, início"><img src="img/logo.svg" alt="Isabelly Pugione" width="824" height="102"></a>
     <nav class="menu" aria-label="Menu principal">
       <a href="#servicos">Serviços</a>
       <a href="#resultados">Resultados</a>
@@ -419,7 +419,7 @@
 <footer class="rodape">
   <div class="wrap">
     <div>
-      <img src="img/logo-claro.webp" alt="Isabelly Pugione" width="450" height="67" loading="lazy" decoding="async">
+      <img src="img/logo-claro.svg" alt="Isabelly Pugione" width="824" height="102" loading="lazy" decoding="async">
       <p>Estratégia e marketing para quem vive de música.</p>
     </div>
     <div>

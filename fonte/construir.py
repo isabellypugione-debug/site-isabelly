@@ -58,7 +58,7 @@ def moldura(url, title, desc, tipo, ld, miolo, msg, js=(), capa="/img/compartilh
 <script type="application/ld+json">{json.dumps({"@context":"https://schema.org","@graph":ld}, ensure_ascii=False)}</script>
 </head>
 <body>
-{ICONES}<header class="topo"><div class="wrap"><a class="marca" href="/" aria-label="Isabelly Pugione, início"><img src="/img/logo.webp" alt="Isabelly Pugione" width="450" height="67"></a>
+{ICONES}<header class="topo"><div class="wrap"><a class="marca" href="/" aria-label="Isabelly Pugione, início"><img src="/img/logo.svg" alt="Isabelly Pugione" width="824" height="102"></a>
 <nav class="menu" aria-label="Menu principal"><a href="/#servicos">Serviços</a><a href="/#resultados">Resultados</a><a href="/conteudos/">Conteúdos</a><a href="/raio-x">Raio-x grátis</a><a href="/#kit">Kit</a></nav>
 <a class="btn b-ambar" href="{wa(msg)}" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Conversar</a></div><div class="tocando" aria-hidden="true"><i id="progresso"></i></div></header>
 <main class="texto">
