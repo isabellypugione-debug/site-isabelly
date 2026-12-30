@@ -878,3 +878,13 @@ h2+.lead,.hero h1+.lead,.lado+h2+.lead{margin-top:18px}
 .hero .hero-palco img{filter:drop-shadow(0 18px 26px rgba(0,0,0,.3))}
 .faixa{background:var(--preto);color:var(--ambar)}
 .faixa span::after{color:#D26125}
+/* teste: capa preta com ondas #D26125 */
+.hero{background:var(--preto) url(img/ondas/terracota-forte.svg) 50% 0/var(--tam)}
+.hero,.hero h1,.hero h1 em.s,.hero .lead,.hero .lead b,.hero .link,.hero .lado{color:var(--off)}
+.hero .lead,.hero .lado,.hero .link{text-shadow:0 0 2px rgba(20,20,20,.55),0 1px 10px rgba(20,20,20,.55)}
+.hero .b-preto{background:var(--ambar);color:var(--preto)}
+.hero .prova{background:var(--off);color:var(--preto)}
+.hero .disco{background:repeating-radial-gradient(circle,#1b1b1b 0,#303030 2px,#1b1b1b 4px);box-shadow:0 24px 60px -10px rgba(0,0,0,.7)}
+.hero .hero-palco img{filter:drop-shadow(0 0 1px rgba(255,190,140,.7)) drop-shadow(0 0 16px rgba(210,97,37,.45))}
+.faixa{background:var(--ambar);color:var(--preto)}
+.faixa span::after{color:#D26125}

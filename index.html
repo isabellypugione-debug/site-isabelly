@@ -27,7 +27,7 @@
 <link rel="preload" href="fonts/epilogue-900.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/poppins-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/cormorant-600i.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="img/ondas/terracota.svg">
+<link rel="preload" as="image" href="img/ondas/terracota-forte.svg">
 <link rel="preload" as="image" href="img/hero-recorte-560.webp" imagesrcset="img/hero-recorte-560.webp 560w, img/hero-recorte.webp 1100w" imagesizes="(max-width:860px) 320px, 520px" fetchpriority="high">
 <style>
 @font-face{font-family:Epilogue;src:url(fonts/epilogue-900.woff2) format("woff2");size-adjust:74%;font-display:swap}
@@ -827,6 +827,15 @@ h2+.lead,.hero h1+.lead,.lado+h2+.lead{margin-top:18px}
 .hero .disco{background:repeating-radial-gradient(circle,#161616 0 2px,#262626 2.5px 4px);box-shadow:0 30px 60px -20px rgba(0,0,0,.55)}
 .hero .hero-palco img{filter:drop-shadow(0 18px 26px rgba(0,0,0,.3))}
 .faixa{background:var(--preto);color:var(--ambar)}
+.faixa span::after{color:#D26125}
+.hero{background:var(--preto) url(img/ondas/terracota-forte.svg) 50% 0/var(--tam)}
+.hero,.hero h1,.hero h1 em.s,.hero .lead,.hero .lead b,.hero .link,.hero .lado{color:var(--off)}
+.hero .lead,.hero .lado,.hero .link{text-shadow:0 0 2px rgba(20,20,20,.55),0 1px 10px rgba(20,20,20,.55)}
+.hero .b-preto{background:var(--ambar);color:var(--preto)}
+.hero .prova{background:var(--off);color:var(--preto)}
+.hero .disco{background:repeating-radial-gradient(circle,#1b1b1b 0,#303030 2px,#1b1b1b 4px);box-shadow:0 24px 60px -10px rgba(0,0,0,.7)}
+.hero .hero-palco img{filter:drop-shadow(0 0 1px rgba(255,190,140,.7)) drop-shadow(0 0 16px rgba(210,97,37,.45))}
+.faixa{background:var(--ambar);color:var(--preto)}
 .faixa span::after{color:#D26125}
 </style>
 <script type="application/ld+json">
