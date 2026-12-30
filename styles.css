@@ -847,4 +847,14 @@ h2+.lead,.hero h1+.lead,.lado+h2+.lead{margin-top:18px}
   .hero h1+.lead{margin-top:clamp(6px,1.4vh,16px)}
   .hero-palco{max-width:min(500px,calc((min(100vh,876px) - 100px)*.655))}
 }
-.hero{background:#F09509 url(img/ondas/ambar.svg) 50% 0/var(--tam)}
+/* abertura com as cores de "Talento nao enche turma" */
+.hero{background:var(--preto) url(img/ondas/noite.svg) 50% 0/var(--tam)}
+.hero,.hero h1,.hero .lead b,.hero .link{color:var(--off)}
+.hero .lead{color:#F1E2CF}
+.hero h1 em.s,.hero .lado{color:var(--ambar)}
+.hero .prova{color:var(--off);background:rgba(255,247,234,.13)}
+.hero .b-preto{background:var(--terra);color:var(--preto)}
+.hero .disco{background:repeating-radial-gradient(circle,#0b0b0b 0 2px,#2e2e2e 2.5px 4px);box-shadow:0 0 0 4px var(--terra)}
+.hero .hero-palco img{filter:drop-shadow(0 0 1px rgba(255,150,70,.75)) drop-shadow(0 0 14px rgba(255,122,26,.28))}
+.faixa{background:var(--terra);color:var(--preto)}
+.faixa span::after{color:var(--preto)}
