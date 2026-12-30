@@ -8,7 +8,7 @@
 <meta name="claude:search" content="Site da Isabelly Pugione, estrategista de marketing para escolas de música e professores. Mostra serviços, o Kit Matrículas Abertas, resultados de clientes, perguntas frequentes e contato pelo WhatsApp. Visual de capa de disco, com títulos condensados em caixa alta, vinil girando e tons de terracota e âmbar.">
 <meta name="description" content="Estratégia, conteúdo e anúncios para escolas de música e professores encherem as turmas pelo Instagram. Conheça os serviços, o Kit Matrículas Abertas e resultados reais de clientes.">
 <link rel="canonical" href="https://isabellypugione.com.br/">
-<meta name="theme-color" content="#3B145F">
+<meta name="theme-color" content="#6B3A22">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
@@ -24,7 +24,7 @@
 <link rel="icon" type="image/svg+xml" href="/img/favicon.svg">
 <link rel="icon" type="image/png" sizes="48x48" href="/img/favicon-48.png">
 <link rel="apple-touch-icon" href="/img/favicon-180.png">
-<link rel="preload" href="fonts/teste-titulo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/roamilla.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/poppins-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/cormorant-600i.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="img/ondas-ambar.svg">

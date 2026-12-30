@@ -169,7 +169,7 @@
       </details>
     </div>
   </div>
-<svg class="onda" style="--c:var(--papel)" aria-hidden="true"><use href="#i-onda"/></svg>
+<svg class="onda" style="--c:var(--off)" aria-hidden="true"><use href="#i-onda"/></svg>
 </section>
 
 <!-- MENTORIA -->
@@ -254,7 +254,7 @@
       <p class="garantia" id="kit-nota">O kit abre em breve. Na compra: acesso na hora pela Kiwify, Pix ou cartão e 7 dias de garantia.</p>
     </div>
   </div>
-<svg class="onda" style="--c:var(--papel)" aria-hidden="true"><use href="#i-onda"/></svg>
+<svg class="onda" style="--c:var(--preto)" aria-hidden="true"><use href="#i-onda"/></svg>
 </section>
 
 <section class="resultados secao" id="resultados" aria-labelledby="t-resultados">
