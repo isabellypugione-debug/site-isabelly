@@ -888,3 +888,13 @@ h2+.lead,.hero h1+.lead,.lado+h2+.lead{margin-top:18px}
 .hero .hero-palco img{filter:drop-shadow(0 0 1px rgba(255,190,140,.7)) drop-shadow(0 0 16px rgba(210,97,37,.45))}
 .faixa{background:var(--ambar);color:var(--preto)}
 .faixa span::after{color:#D26125}
+/* teste: capa lisa em #6B3A22, sem textura */
+.hero{background:#6B3A22}
+.hero h1 em.s,.hero .lado{color:var(--ambar)}
+.hero .lead,.hero .lado,.hero .link{text-shadow:none}
+.hero .b-preto{background:var(--terra);color:var(--preto)}
+.hero .prova{background:rgba(255,247,234,.14);color:var(--off)}
+.hero .disco{background:repeating-radial-gradient(circle,#161616 0 2px,#262626 2.5px 4px);box-shadow:0 30px 60px -20px rgba(0,0,0,.6)}
+.hero .hero-palco img{filter:drop-shadow(0 18px 26px rgba(0,0,0,.35))}
+.faixa{background:var(--preto);color:var(--ambar)}
+.faixa span::after{color:var(--terra)}
