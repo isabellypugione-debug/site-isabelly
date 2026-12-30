@@ -93,7 +93,7 @@ def chamada(tipo, msg):
 SERVICOS = [
  ("Call de Posicionamento", "60 minutos para descobrir o que trava as matrículas.", "/marketing-para-escola-de-musica"),
  ("Palco Start", "O seu Instagram pronto para receber aluno em 15 dias úteis.", "/marketing-para-escola-de-musica"),
- ("Gestão do Instagram", "Estratégia, roteiros, vídeos e posts todo mês.", "/marketing-para-escola-de-musica"),
+ ("Gestão do Instagram", "Estratégia, roteiros, edição de vídeos e posts todo mês.", "/marketing-para-escola-de-musica"),
  ("Tráfego pago", "Anúncios para quem procura aula de música agora.", "/marketing-para-escola-de-musica"),
  ("Mentoria para escolas", "A escola inteira organizada em 3 meses.", "/mentoria-para-escola-de-musica"),
  ("Kit Matrículas Abertas", "30 dias de conteúdo pronto, para fazer sozinho. R$ 47.", "/#kit"),
