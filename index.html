@@ -850,6 +850,21 @@ h2+.lead,.hero h1+.lead,.lado+h2+.lead{margin-top:18px}
 .hero .hero-palco img{filter:drop-shadow(0 0 1px rgba(240,170,125,.75)) drop-shadow(0 0 16px rgba(210,97,37,.32))}
 .faixa{background:var(--terra);color:var(--preto)}
 .faixa span::after{color:var(--preto)}
+.posts[hidden]{display:none}
+.carrosseis .tit4{margin-bottom:12px}
+.car-abas{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.car-abas button{min-height:44px;padding:9px 16px;border-radius:999px;border:1.5px solid var(--marrom);background:transparent;color:var(--marrom);font:600 14.5px/1.2 var(--texto);cursor:pointer}
+.car-abas button[aria-pressed=true]{background:var(--marrom);color:var(--off)}
+.car-abas button:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.posts.seq{gap:10px;padding:4px 2px 14px}
+.posts.seq img,.posts.seq img:nth-child(n){rotate:none;width:min(230px,66vw);border:0;border-radius:12px}
+.car-conta{color:var(--marrom)}
+@media (max-width:640px){
+  .carrosseis .tit4{font-size:15.5px;font-weight:600;line-height:1.35}
+  .car-abas{flex-wrap:nowrap;overflow-x:auto;margin-inline:-22px;padding:2px 22px 6px;scrollbar-width:none}
+  .car-abas::-webkit-scrollbar{display:none}
+  .car-abas button{flex:none}
+}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
@@ -1192,16 +1207,56 @@ h2+.lead,.hero h1+.lead,.lado+h2+.lead{margin-top:18px}
         </figure>
         <p class="case-resumo">A reação da Letícia ao ver o perfil novo pela primeira vez.</p>
       </div>
-      <div class="posts-wrap">
-        <div class="posts" id="posts-leti" tabindex="0" aria-label="Posts criados para o Studio Letícia Bertoldi">
-          <img src="img/port/leticia-1-320.webp" srcset="img/port/leticia-1-320.webp 320w, img/port/leticia-1.webp 640w" sizes="210px" alt="Carrossel do Studio Letícia Bertoldi: seu mundo musical começa aqui" width="640" height="800" loading="lazy" decoding="async">
-          <img src="img/port/leticia-2-320.webp" srcset="img/port/leticia-2-320.webp 320w, img/port/leticia-2.webp 640w" sizes="210px" alt="Post com cachorro de jaqueta tocando guitarra: escolha seu instrumento" width="640" height="800" loading="lazy" decoding="async">
-          <img src="img/port/leticia-3-320.webp" srcset="img/port/leticia-3-320.webp 320w, img/port/leticia-3.webp 640w" sizes="210px" alt="Post: não tenho fôrma de voz, com alunas cantando no recital" width="640" height="800" loading="lazy" decoding="async">
-          <img src="img/port/leticia-4-320.webp" srcset="img/port/leticia-4-320.webp 320w, img/port/leticia-4.webp 640w" sizes="210px" alt="Post: rolou o match, com o perfil do studio" width="640" height="800" loading="lazy" decoding="async">
-          <img src="img/port/leticia-5-320.webp" srcset="img/port/leticia-5-320.webp 320w, img/port/leticia-5.webp 640w" sizes="210px" alt="Carrossel: bora começar no studio" width="640" height="800" loading="lazy" decoding="async">
-          <img src="img/port/leticia-6-320.webp" srcset="img/port/leticia-6-320.webp 320w, img/port/leticia-6.webp 640w" sizes="210px" alt="Post sobre matrículas 2027 com a turma do recital" width="640" height="800" loading="lazy" decoding="async">
+      <div class="posts-wrap carrosseis">
+        <p class="tit4">Escolha um carrossel e passe as artes na ordem</p>
+        <div class="car-abas">
+          <button type="button" aria-pressed="true" data-carrossel="leti-1">Bora começar</button>
+          <button type="button" aria-pressed="false" data-carrossel="leti-2">Sua playlist</button>
+          <button type="button" aria-pressed="false" data-carrossel="leti-3">Só podia ser músico</button>
+          <button type="button" aria-pressed="false" data-carrossel="leti-4">Aprendendo a tocar</button>
+          <button type="button" aria-pressed="false" data-carrossel="leti-5">Meus “nãos”</button>
         </div>
-        <div class="posts-nav"><p>Alguns dos posts criados para o Studio Letícia Bertoldi.</p><div><button type="button" data-alvo="posts-leti" data-dir="-1" aria-label="Posts anteriores">←</button><button type="button" data-alvo="posts-leti" data-dir="1" aria-label="Próximos posts">→</button></div></div>
+        <div class="posts seq" id="leti-1" tabindex="0" role="group" aria-label="Carrossel Bora começar, 6 artes na ordem">
+          <img src="img/port/leti/1-1-320.webp" srcset="img/port/leti/1-1-320.webp 320w, img/port/leti/1-1.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="Bora começar no studio? Capa com a aluna deitada tocando violão" width="640" height="800" loading="lazy" decoding="async">
+          <img src="img/port/leti/1-2-320.webp" srcset="img/port/leti/1-2-320.webp 320w, img/port/leti/1-2.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="Tudo começa com um oi no WhatsApp" width="640" height="800" loading="lazy" decoding="async">
+          <img src="img/port/leti/1-3-320.webp" srcset="img/port/leti/1-3-320.webp 320w, img/port/leti/1-3.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="Escolha o seu ritmo" width="640" height="800" loading="lazy" decoding="async">
+          <img src="img/port/leti/1-4-320.webp" srcset="img/port/leti/1-4-320.webp 320w, img/port/leti/1-4.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="Primeiro, um test drive" width="640" height="800" loading="lazy" decoding="async">
+          <img src="img/port/leti/1-5-320.webp" srcset="img/port/leti/1-5-320.webp 320w, img/port/leti/1-5.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="Rolou o match, com o perfil do studio" width="640" height="800" loading="lazy" decoding="async">
+          <img src="img/port/leti/1-6-320.webp" srcset="img/port/leti/1-6-320.webp 320w, img/port/leti/1-6.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="Seu mundo musical começa aqui" width="640" height="800" loading="lazy" decoding="async">
+        </div>
+        <div class="posts seq" id="leti-2" tabindex="0" role="group" aria-label="Carrossel Sua playlist, 5 artes na ordem" hidden>
+          <img src="img/port/leti/2-1-320.webp" srcset="img/port/leti/2-1-320.webp 320w, img/port/leti/2-1.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="Pode confessar sua playlist. Capa com cachorro de fone de ouvido" width="640" height="800" loading="lazy" decoding="async">
+          <img src="img/port/leti/2-2-320.webp" srcset="img/port/leti/2-2-320.webp 320w, img/port/leti/2-2.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="Escolha seu instrumento" width="640" height="800" loading="lazy" decoding="async">
+          <img src="img/port/leti/2-3-320.webp" srcset="img/port/leti/2-3-320.webp 320w, img/port/leti/2-3.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="Seu gosto é o ponto de partida" width="640" height="800" loading="lazy" decoding="async">
+          <img src="img/port/leti/2-4-320.webp" srcset="img/port/leti/2-4-320.webp 320w, img/port/leti/2-4.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="De pijama ou de tênis: aulas presenciais e on-line" width="640" height="800" loading="lazy" decoding="async">
+          <img src="img/port/leti/2-5-320.webp" srcset="img/port/leti/2-5-320.webp 320w, img/port/leti/2-5.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="Qual sua música favorita?" width="640" height="800" loading="lazy" decoding="async">
+        </div>
+        <div class="posts seq" id="leti-3" tabindex="0" role="group" aria-label="Carrossel Só podia ser músico, 6 artes na ordem" hidden>
+          <img src="img/port/leti/3-1-320.webp" srcset="img/port/leti/3-1-320.webp 320w, img/port/leti/3-1.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="Só podia ser músico. Capa com criança segurando microfone" width="640" height="800" loading="lazy" decoding="async">
+          <img src="img/port/leti/3-2-320.webp" srcset="img/port/leti/3-2-320.webp 320w, img/port/leti/3-2.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="Analisa tudo" width="640" height="800" loading="lazy" decoding="async">
+          <img src="img/port/leti/3-3-320.webp" srcset="img/port/leti/3-3-320.webp 320w, img/port/leti/3-3.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="Começa a cantar do nada" width="640" height="800" loading="lazy" decoding="async">
+          <img src="img/port/leti/3-4-320.webp" srcset="img/port/leti/3-4-320.webp 320w, img/port/leti/3-4.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="Erra uma nota que ninguém percebeu" width="640" height="800" loading="lazy" decoding="async">
+          <img src="img/port/leti/3-5-320.webp" srcset="img/port/leti/3-5-320.webp 320w, img/port/leti/3-5.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="Escuta a música uma vez e já quer tirar de ouvido" width="640" height="800" loading="lazy" decoding="async">
+          <img src="img/port/leti/3-6-320.webp" srcset="img/port/leti/3-6-320.webp 320w, img/port/leti/3-6.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="Só podia ser músico mesmo" width="640" height="800" loading="lazy" decoding="async">
+        </div>
+        <div class="posts seq" id="leti-4" tabindex="0" role="group" aria-label="Carrossel Aprendendo a tocar, 7 artes na ordem" hidden>
+          <img src="img/port/leti/4-1-320.webp" srcset="img/port/leti/4-1-320.webp 320w, img/port/leti/4-1.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="Eu aprendendo a tocar: acorde de mi maior" width="640" height="800" loading="lazy" decoding="async">
+          <img src="img/port/leti/4-2-320.webp" srcset="img/port/leti/4-2-320.webp 320w, img/port/leti/4-2.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="Eu aprendendo a tocar: acorde de fá maior" width="640" height="800" loading="lazy" decoding="async">
+          <img src="img/port/leti/4-3-320.webp" srcset="img/port/leti/4-3-320.webp 320w, img/port/leti/4-3.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="Repetindo o exercício: eu não aguento mais" width="640" height="800" loading="lazy" decoding="async">
+          <img src="img/port/leti/4-4-320.webp" srcset="img/port/leti/4-4-320.webp 320w, img/port/leti/4-4.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="Repetindo o exercício: respira" width="640" height="800" loading="lazy" decoding="async">
+          <img src="img/port/leti/4-5-320.webp" srcset="img/port/leti/4-5-320.webp 320w, img/port/leti/4-5.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="Repetindo o exercício: eu vou conseguir" width="640" height="800" loading="lazy" decoding="async">
+          <img src="img/port/leti/4-6-320.webp" srcset="img/port/leti/4-6-320.webp 320w, img/port/leti/4-6.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="Repetindo o exercício: será que eu vou conseguir?" width="640" height="800" loading="lazy" decoding="async">
+          <img src="img/port/leti/4-7-320.webp" srcset="img/port/leti/4-7-320.webp 320w, img/port/leti/4-7.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="Descobrindo que no studio eu tenho acompanhamento" width="640" height="800" loading="lazy" decoding="async">
+        </div>
+        <div class="posts seq" id="leti-5" tabindex="0" role="group" aria-label="Carrossel Meus “nãos”, 6 artes na ordem" hidden>
+          <img src="img/port/leti/5-1-320.webp" srcset="img/port/leti/5-1-320.webp 320w, img/port/leti/5-1.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="Meus nãos como professora de canto. Capa com a Letícia cantando" width="640" height="800" loading="lazy" decoding="async">
+          <img src="img/port/leti/5-2-320.webp" srcset="img/port/leti/5-2-320.webp 320w, img/port/leti/5-2.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="Não tenho fôrma de voz" width="640" height="800" loading="lazy" decoding="async">
+          <img src="img/port/leti/5-3-320.webp" srcset="img/port/leti/5-3-320.webp 320w, img/port/leti/5-3.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="Não acredito em técnica decorada" width="640" height="800" loading="lazy" decoding="async">
+          <img src="img/port/leti/5-4-320.webp" srcset="img/port/leti/5-4-320.webp 320w, img/port/leti/5-4.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="Não faço milagres" width="640" height="800" loading="lazy" decoding="async">
+          <img src="img/port/leti/5-5-320.webp" srcset="img/port/leti/5-5-320.webp 320w, img/port/leti/5-5.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="Não vou te ensinar a imitar a voz de ninguém" width="640" height="800" loading="lazy" decoding="async">
+          <img src="img/port/leti/5-6-320.webp" srcset="img/port/leti/5-6-320.webp 320w, img/port/leti/5-6.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="Não acredito que você ainda não garantiu sua vaga para 2027" width="640" height="800" loading="lazy" decoding="async">
+        </div>
+        <div class="posts-nav"><p><b class="car-conta" aria-live="polite">Arte 1 de 6</b> · Carrosséis criados para o Studio Letícia Bertoldi.</p><div><button type="button" data-passo="-1" aria-label="Arte anterior">←</button><button type="button" data-passo="1" aria-label="Próxima arte">→</button></div></div>
       </div>
     </article>
   </div>

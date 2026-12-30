@@ -55,6 +55,31 @@
     });
   });
 
+  // Carrosséis em sequência: escolhe um e passa arte por arte
+  document.querySelectorAll('.carrosseis').forEach((c) => {
+    const conta = c.querySelector('.car-conta');
+    const ativa = () => c.querySelector('.seq:not([hidden])');
+    const passo = (f) => f.children.length > 1 ? f.children[1].offsetLeft - f.children[0].offsetLeft : 1;
+    const mostra = () => {
+      const f = ativa(); const n = f.children.length; const q = f.getBoundingClientRect();
+      const v = [...f.children].map((el, i) => [el.getBoundingClientRect(), i + 1]).filter(([r]) => r.left > q.left - 24 && r.right < q.right + 24).map(([, i]) => i);
+      if (!v.length) return;
+      const x = v[0]; const y = v[v.length - 1];
+      conta.textContent = x === y ? `Arte ${x} de ${n}` : `Artes ${x} a ${y} de ${n}`;
+    };
+    c.querySelectorAll('.seq').forEach((f) => f.addEventListener('scroll', mostra, { passive: true }));
+    c.querySelectorAll('[data-carrossel]').forEach((b) => b.addEventListener('click', () => {
+      c.querySelectorAll('[data-carrossel]').forEach((o) => o.setAttribute('aria-pressed', String(o === b)));
+      c.querySelectorAll('.seq').forEach((f) => { f.hidden = f.id !== b.dataset.carrossel; });
+      ativa().scrollLeft = 0; mostra(); b.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
+    }));
+    c.querySelectorAll('[data-passo]').forEach((b) => b.addEventListener('click', () => {
+      const f = ativa(); f.scrollBy({ left: Number(b.dataset.passo) * passo(f), behavior: 'smooth' });
+    }));
+    addEventListener('resize', mostra, { passive: true });
+    mostra();
+  });
+
   // Kit: quando o link da Kiwify existir, coloque em data-checkout do botão #btn-kit
   const kit = document.getElementById('btn-kit');
   if (kit && kit.dataset.checkout) {
