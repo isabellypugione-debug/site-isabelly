@@ -27,7 +27,7 @@
 <link rel="preload" href="fonts/epilogue-900.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/poppins-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/cormorant-600i.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="img/ondas-ambar.svg">
+<link rel="preload" as="image" href="img/ondas/laranja.svg">
 <link rel="preload" as="image" href="img/hero-recorte-560.webp" imagesrcset="img/hero-recorte-560.webp 560w, img/hero-recorte.webp 1100w" imagesizes="(max-width:860px) 320px, 520px" fetchpriority="high">
 <style>
 @font-face{font-family:Epilogue;src:url(fonts/epilogue-900.woff2) format("woff2");size-adjust:74%;font-display:swap}
@@ -41,7 +41,7 @@
   --display:Epilogue,Poppins,system-ui,sans-serif;
   --serif:Baskervville,Baskerville,Georgia,serif;
   --texto:Poppins,system-ui,-apple-system,"Segoe UI",sans-serif;
-  --larg:1240px;
+  --larg:1240px; --tam:clamp(620px,72vw,1100px);
   color-scheme:light;
 }
 *{box-sizing:border-box}
@@ -90,7 +90,7 @@ em.s{font-family:var(--serif);font-style:italic;font-weight:600}
   .barra-cel.on{transform:none}
   .barra-cel .btn{flex:1;min-height:50px;padding:10px 12px;font-size:15px;box-shadow:none}
 }
-.hero{position:relative;background:var(--terra) url(img/ondas-ambar.svg) center/cover;color:var(--off);overflow:hidden}
+.hero{position:relative;background:var(--terra) url(img/ondas/laranja.svg) 50% 0/var(--tam);color:var(--off);overflow:hidden}
 .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--terra) 32%,rgba(255,122,26,.3) 72%)}
 .hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:24px;align-items:end;min-height:min(86vh,820px);padding-top:clamp(40px,6vw,72px)}
 .hero-txt{display:grid;gap:24px;justify-items:start;padding-bottom:clamp(48px,7vw,96px)}
@@ -219,7 +219,7 @@ em.s{font-family:var(--serif);font-style:italic;font-weight:600}
 .single{position:relative;max-width:480px;width:82%;justify-self:start}
 .single .vinil{position:absolute;top:4%;left:30%;width:92%;aspect-ratio:1;border-radius:50%;
   background:radial-gradient(circle,var(--off) 0 3%,var(--terra) 3.2% 15%,var(--preto) 15.4% 17%,transparent 17.2%),repeating-radial-gradient(circle,#161616 0 2px,#262626 2.5px 4px);animation:gira 20s linear infinite}
-.capa{position:relative;aspect-ratio:1;border-radius:10px;overflow:hidden;background:var(--terra) url(img/ondas-ambar.svg) center/cover;border:2px solid var(--preto);box-shadow:8px 8px 0 var(--preto)}
+.capa{position:relative;aspect-ratio:1;border-radius:10px;overflow:hidden;background:var(--terra) url(img/ondas/laranja.svg) 50% 0/var(--tam);border:2px solid var(--preto);box-shadow:8px 8px 0 var(--preto)}
 .capa::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,122,26,.92) 22%,rgba(255,122,26,.05) 62%)}
 .capa .tit{position:absolute;left:7%;top:6%;right:7%;font-family:var(--display);color:var(--off);font-size:clamp(28px,3.6vw,46px);line-height:.92;z-index:1}
 .capa .tit small{display:block;font:600 12.5px var(--texto);color:var(--preto);margin-bottom:10px;letter-spacing:.04em}
@@ -320,7 +320,7 @@ em.s{font-family:var(--serif);font-style:italic;font-weight:600}
 .faq-lista details[open] summary::after{rotate:45deg;background:var(--terra);color:var(--off)}
 .faq-lista p{padding:0 0 22px;color:var(--suave);max-width:62ch}
 @media (max-width:860px){.faq .wrap{grid-template-columns:1fr}}
-.contato{background:var(--terra) url(img/ondas-ambar.svg) center/cover;color:var(--off);position:relative;overflow:hidden;padding-bottom:0}
+.contato{background:var(--terra) url(img/ondas/laranja.svg) 50% 0/var(--tam);color:var(--off);position:relative;overflow:hidden;padding-bottom:0}
 .contato::before{content:"";position:absolute;inset:0;background:rgba(255,122,26,.8)}
 .contato .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:32px;align-items:end}
 .contato-txt{padding-bottom:clamp(80px,11vw,140px)}
@@ -606,6 +606,150 @@ h3,.comece b,.faixa span,#rx legend,.meio b{letter-spacing:-.015em}
 .metricas strong{font-size:clamp(23px,2vw,28px)}
 .selo b{font-size:19cqw}
 #rx legend *{letter-spacing:0}
+.hero::before{display:none}
+.contato{background:var(--terra) url(img/ondas/cta.svg) 50% 0/var(--tam)}
+.chamada{background:var(--terra) url(img/ondas/laranja.svg) 50% 0/var(--tam)}
+.tese{background:var(--preto) url(img/ondas/noite.svg) 50% 0/var(--tam)}
+.servicos,.sobre,.texto .cab{background:var(--marrom) url(img/ondas/cafe.svg) 50% 0/var(--tam)}
+.sobre{background-position:20% 30%}
+.metodo{background:var(--off) url(img/ondas/creme.svg) 50% 0/var(--tam)}
+.recebe{background:var(--roxo) url(img/ondas/roxo.svg) 50% 0/620px}
+.tese .gigante{display:none}
+.onda{height:clamp(64px,8.5vw,130px);z-index:3}
+.recorte{display:block;height:auto;max-width:none}
+.pe-foto{align-self:end;justify-self:center;width:100%;display:grid;justify-items:center}
+.pe-foto .recorte{width:min(100%,460px)}
+.pe-foto .r-gimbal{width:min(108%,540px)}
+.pe-foto.larga .recorte{width:min(100%,780px)}
+.tese,.sobre,.contato,.metodo,.sobre.secao,.contato.secao{padding-bottom:0}
+.tese .wrap{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);align-items:end}
+.sobre .wrap{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:end}
+.contato .wrap{align-items:end}
+.tese .wrap>:first-child,.sobre-txt,.contato-txt{padding-bottom:clamp(110px,12vw,180px)}
+.metodo .pe-foto{margin-top:clamp(36px,5vw,64px);padding-bottom:clamp(46px,6vw,92px)}
+.met-cab{grid-template-columns:minmax(0,820px)}
+.texto .cab.com-foto{padding-bottom:0;overflow:hidden}
+.texto .cab.com-foto .wrap{grid-template-columns:minmax(0,1fr) minmax(0,420px);align-items:end}
+.texto .cab.com-foto .wrap>div{padding-bottom:clamp(36px,6vw,72px)}
+.cab.com-foto>.wrap>img.recorte{aspect-ratio:auto;border-radius:0;object-fit:contain;width:100%;max-height:none}
+.v-mentoria>img{border-radius:18px}
+h1,h2,h3,.num strong,.preco,.capa .tit,.metricas strong,.comece b,.meio b,.trk .n,.faixa span,.capa .preco-selo,.selo b,#rx legend{letter-spacing:-.008em;word-spacing:.03em}
+h1,h2,.capa .tit{line-height:.86}
+h3,.comece b,.meio b,#rx legend{line-height:.92}
+.hero h1,.contato h2{line-height:.83}
+em.s,h1 em.s,h2 em.s{letter-spacing:.002em;word-spacing:.04em}
+h1 em.s,h2 em.s,.sobre h2 em.s,.resultados h2 em.s{line-height:1.12;margin-top:.16em}
+.lead{line-height:1.62}
+.citacao{line-height:1.25!important}
+.secao{padding-block:clamp(72px,9.5vw,132px) clamp(120px,14vw,210px)}
+.numeros.secao,.servicos.secao,.kit.secao{padding-bottom:clamp(130px,15vw,220px)}
+.mentoria.secao{padding-bottom:0}.mentoria .onda{display:none}
+.resultados.secao{padding-bottom:0}
+.faq.secao{padding-top:clamp(56px,7vw,96px)}
+.lado+h2{margin-top:18px!important}
+h2+.lead,.hero h1+.lead{margin-top:22px}
+.sobre h2{margin-bottom:24px!important}
+.sobre-txt p+p{margin-top:16px}
+.dores{margin-top:32px}.dores li{padding:22px 0}
+.dores h3,.pauta h3,.trk h3{margin-bottom:8px}
+.trk .sub{margin-top:0}
+.case-cab{display:grid;gap:10px;justify-items:start}
+.case-cab h3{margin:0}
+.case-cab .quem{margin:0;padding:0;background:none;color:var(--suave)}
+.case .case-resumo{margin-top:18px}
+.etapas{margin-top:22px}
+@media (max-width:860px){
+  :root{--tam:620px}
+  body{font-size:17px}
+  .wrap{padding-left:max(22px,env(safe-area-inset-left,0px));padding-right:max(22px,env(safe-area-inset-right,0px))}
+  .hero .wrap{padding-top:36px;gap:0}
+  .hero-palco{order:0;max-width:min(94vw,400px);margin-top:34px}
+  .hero-palco img{-webkit-mask-image:none;mask-image:none;width:88%;margin-inline:auto}
+  .hero-txt{margin-top:0;padding-bottom:0;gap:0;width:100%}
+  .hero h1{font-size:clamp(66px,19.6vw,92px);margin-top:18px}
+  .hero .acoes{margin-top:26px;width:100%;gap:12px;justify-content:center}
+  .hero .acoes .btn{width:100%;min-height:58px}
+  .hero .prova{display:none}
+  .disco{width:86%;left:7%;top:2%}
+  .selo{top:4%;right:0;width:112px}
+  h2{font-size:clamp(50px,13.6vw,66px)}
+  .contato h2{font-size:clamp(54px,14.6vw,72px)}
+  .numeros h2{font-size:clamp(46px,12.6vw,60px)}
+  .lead{font-size:17.5px}
+  .tese .wrap,.sobre .wrap,.contato .wrap,.metodo .wrap{gap:0}
+  .tese .wrap,.sobre .wrap,.contato .wrap{grid-template-columns:1fr}
+  .tese .wrap>:first-child,.sobre-txt,.contato-txt{padding-bottom:40px}
+  .pe-foto .recorte{width:min(86vw,400px)}
+  .pe-foto .r-gimbal{width:min(98vw,460px)}
+  .pe-foto .r-sorriso{width:min(82vw,380px)}
+  .pe-foto.larga{width:100vw;margin-inline:calc(50% - 50vw)}
+  .pe-foto.larga .recorte{width:100vw}
+  .metodo .pe-foto{padding-bottom:40px}
+  .dores p,.pauta p,.trk .sub,.conduz p,.recebe li,.etapas div,.kit-itens li,.num span,.metricas span{font-size:16px;line-height:1.55}
+  .lado,.trk .dur,.numeros .fonte,.kit .garantia,.contato .alt,.preco small{font-size:15px}
+  .dores h3{font-size:30px}.pauta h3{font-size:34px}
+  .num-grade{gap:12px}.num{padding:22px 22px 24px}
+  .pauta{gap:0!important}.pauta li,.pauta li:nth-child(n){padding:24px 0!important}
+  .trk summary{padding:24px 0;grid-template-columns:44px minmax(0,1fr) 44px;gap:12px;align-items:start}
+  .trk .n{font-size:32px;line-height:1.1}
+  .trk h3{font-size:32px}
+  .trk.principal{padding-inline:20px}
+  .trk.principal .faixa-tag{display:table;margin:8px 0 2px}
+  .frentes li{padding:24px 0;gap:8px}
+  .recebe{padding:32px 24px;margin-inline:-6px}
+  .conduz{gap:36px}
+  .case{padding:28px 22px;border-radius:24px}
+  .etapas div{grid-template-columns:1fr;gap:4px}
+  .etapas{gap:18px!important}
+  .intencoes{display:grid!important;gap:12px}.intencoes .btn{width:100%}
+  .kit-compra .btn{width:100%}
+  .depo-card.vazio{min-height:0;padding:24px}
+  .depo-card.vazio blockquote{font-size:21px}
+  .texto .cab.com-foto .wrap{gap:0}
+  .texto .cab.com-foto .wrap>div{padding-bottom:28px}
+  .texto .cab h1{font-size:clamp(50px,13.4vw,66px)}
+  .cab.com-foto>.wrap>img.recorte{width:min(84vw,380px);justify-self:center}
+  .cab.com-foto>.wrap>img.r-notebook{width:min(100vw,520px);max-width:100vw;margin-bottom:26px}
+  .cab.com-foto>.wrap>img.r-chao{margin-bottom:18px}
+  .chamada .btn{width:100%}
+}
+html{--oh:clamp(64px,8.5vw,130px)}
+.onda{display:none}
+.tese,.metodo,.servicos,.mentoria,.resultados,.sobre,.faq,.contato{position:relative;margin-top:calc(-1*var(--oh));
+  -webkit-mask:url(img/ondas/borda.svg) 0 0/100% var(--oh) no-repeat,linear-gradient(#000 0 0) 0 calc(var(--oh) - 1px)/100% 100% no-repeat;
+  mask:url(img/ondas/borda.svg) 0 0/100% var(--oh) no-repeat,linear-gradient(#000 0 0) 0 calc(var(--oh) - 1px)/100% 100% no-repeat}
+.secao{padding-top:calc(var(--oh) + clamp(48px,6vw,84px))}
+.numeros.secao{padding-top:clamp(64px,8vw,110px)}
+.faq.secao{padding-top:calc(var(--oh) + clamp(44px,5vw,70px))}
+.kit.secao{padding-top:clamp(72px,8vw,120px)}
+.depo.secao{padding-top:clamp(64px,7vw,100px)}
+.tese.secao,.sobre.secao,.contato.secao,.metodo.secao{padding-bottom:0}
+.resultados.secao{padding-bottom:12px}
+.contato::before,.contato::after{display:none}
+.metodo .pe-foto{padding-bottom:calc(var(--oh)*.42)}
+.pe-foto{grid-template-columns:minmax(0,1fr);min-width:0}
+.pe-foto .recorte{justify-self:center}
+.numeros .wrap{grid-template-columns:minmax(0,1.15fr) minmax(0,1.85fr)}
+.preco small,.selo b small,.capa .preco-selo small,.capa .tit small,.faixa-tag{word-spacing:0;letter-spacing:0}
+.capa{background-size:560px;background-position:30% 20%}
+@media (min-width:861px){
+  .pe-foto.larga{justify-items:end;margin-right:calc(50% - 50vw);width:auto}
+  .pe-foto.larga .recorte{justify-self:end}
+}
+@media (max-width:860px){
+  .numeros .wrap,.tese .wrap,.sobre .wrap,.contato .wrap{grid-template-columns:minmax(0,1fr)}
+  .hero .lado{font-size:13px;gap:8px}
+  .metodo .pe-foto{padding-bottom:calc(var(--oh)*.5)}
+  .pe-foto .r-gimbal{justify-self:center;width:min(112%,460px);margin-inline:-6%}
+}
+.faq{background:var(--off)}
+.contato .lead,.contato .alt{font-weight:500}
+.hero .lado{text-wrap:balance}
+@media (min-width:861px){.metodo .pe-foto.larga{display:block;width:min(64vw,860px);margin:-20px calc(50% - 50vw) 0 auto}.metodo .pe-foto.larga .recorte{width:100%}}
+@media (max-width:860px){.texto .cab.com-foto .wrap{grid-template-columns:minmax(0,1fr)}}
+@media (min-width:861px){.metodo .pe-foto.larga{margin-top:24px}}
+.cab.com-foto>.wrap>img.r-celular{justify-self:end;margin-right:-22px}
+@media (min-width:861px){.cab.com-foto>.wrap>img.r-celular{-webkit-mask:linear-gradient(90deg,#000 99%,transparent);mask:linear-gradient(90deg,#000 99%,transparent);margin-right:0}}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
@@ -613,7 +757,7 @@ h3,.comece b,.faixa span,#rx legend,.meio b{letter-spacing:-.015em}
 {"@type":"ProfessionalService","@id":"https://isabellypugione.com.br/#servico","name":"Isabelly Pugione · Marketing para escolas de música","description":"Estratégia, conteúdo, vídeo e anúncios para escolas de música e professores atraírem alunos.","url":"https://isabellypugione.com.br/","image":"https://isabellypugione.com.br/img/compartilhar.jpg","telephone":"+55 31 97248-0675","address":{"@type":"PostalAddress","addressRegion":"MG","addressCountry":"BR"},"areaServed":{"@type":"Country","name":"Brasil"},"founder":{"@id":"https://isabellypugione.com.br/#isabelly"},
 "hasOfferCatalog":{"@type":"OfferCatalog","name":"Serviços","itemListElement":[
 {"@type":"Offer","itemOffered":{"@type":"Service","name":"Call de Posicionamento","description":"Diagnóstico do perfil e plano de ação escrito em 60 minutos."}},
-{"@type":"Offer","itemOffered":{"@type":"Service","name":"PALCO Start","description":"Implementação de perfil do Instagram para escolas de música em 15 dias úteis."}},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Palco Start","description":"Implementação de perfil do Instagram para escolas de música em 15 dias úteis."}},
 {"@type":"Offer","itemOffered":{"@type":"Service","name":"Gestão mensal do Instagram","description":"Estratégia, roteiros, vídeos, design, legendas e relatório mensal."}},
 {"@type":"Offer","itemOffered":{"@type":"Service","name":"Mentoria para escolas de música","description":"Estruturação da escola de música inteira: marketing, comercial, serviços, pedagógico, rotina e números."}},
 {"@type":"Offer","itemOffered":{"@type":"Service","name":"Tráfego pago para escolas de música","description":"Anúncios para levar a escola a quem procura aula de música."}}]}},
@@ -624,7 +768,7 @@ h3,.comece b,.faixa span,#rx legend,.meio b{letter-spacing:-.015em}
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3 1 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2 .7 2.8.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.2-.1z"/></symbol>
-  <symbol id="i-onda" viewBox="0 0 1440 60" preserveAspectRatio="none"><path fill="currentColor" d="M0 34C160 6 320 6 480 30s320 30 480 6 320-30 480-6V60H0z"/></symbol>
+  <symbol id="i-onda" viewBox="0 0 1440 150" preserveAspectRatio="none"><path fill="currentColor" d="M0 92C120 30 236 6 384 34s214 98 372 92S1010 28 1150 26s210 52 290 62v62H0z"/></symbol>
 </svg>
 
 <header class="topo">
@@ -695,7 +839,6 @@ h3,.comece b,.faixa span,#rx legend,.meio b{letter-spacing:-.015em}
 <section class="tese secao" aria-labelledby="t-tese">
   <span class="gigante" aria-hidden="true">clareza</span>
   <div class="wrap">
-    <div class="tese-foto revela"><img src="img/perfil-560.webp" srcset="img/perfil-560.webp 560w, img/perfil.webp 1100w" sizes="(max-width:860px) 360px, 440px" alt="Isabelly Pugione de perfil, com luz quente no cabelo ruivo" width="1100" height="1647" loading="lazy" decoding="async"></div>
     <div class="revela">
       <h2 id="t-tese">Talento não enche turma. <em class="s">Clareza enche.</em></h2>
       <p class="lead">A maioria das escolas e professores que eu conheço ensina muito bem e comunica mal. O problema raramente é falta de post. É não deixar claro para quem você ensina, por que escolher você e o que o aluno ganha com isso.</p>
@@ -705,6 +848,7 @@ h3,.comece b,.faixa span,#rx legend,.meio b{letter-spacing:-.015em}
         <li><div><h3>O Instagram existe, mas não traz aluno</h3><p>Post bonito, sem mensagem e sem convite. O seguidor curte, mas não chama no WhatsApp.</p></div></li>
       </ul>
     </div>
+    <div class="pe-foto revela"><img class="recorte r-perfil" src="img/recorte/perfil-m.webp" srcset="img/recorte/perfil-m.webp 500w, img/recorte/perfil.webp 1000w" sizes="(max-width:860px) 84vw, 460px" alt="Isabelly Pugione de perfil, com luz quente no cabelo ruivo" width="1000" height="1716" loading="lazy" decoding="async"></div>
   </div>
 <svg class="onda" style="--c:var(--off)" aria-hidden="true"><use href="#i-onda"/></svg>
 </section>
@@ -717,7 +861,6 @@ h3,.comece b,.faixa span,#rx legend,.meio b{letter-spacing:-.015em}
         <h2 id="t-metodo" style="margin-top:16px">Como eu faço marketing para escolas de música</h2>
         <p class="lead">Eu não começo pelo post. Começo entendendo o que trava as matrículas, e só depois decido o que postar, onde divulgar e como saber se funcionou.</p>
       </div>
-      <img class="revela" src="img/notebook-retrato-400.webp" srcset="img/notebook-retrato-400.webp 400w, img/notebook-retrato.webp 648w" sizes="(max-width:900px) 220px, 300px" alt="Isabelly sorrindo, com o rosto apoiado na mão, deitada no chão do estúdio" width="648" height="810" loading="lazy" decoding="async">
     </div>
     <ol class="pauta">
       <li class="revela"><h3>Entender</h3><p>Olho o seu Instagram, o seu Google e o seu atendimento no WhatsApp, com olhar de quem faz marketing e de quem já foi aluna.</p></li>
@@ -725,6 +868,7 @@ h3,.comece b,.faixa span,#rx legend,.meio b{letter-spacing:-.015em}
       <li class="revela"><h3>Criar</h3><p>Roteiros, vídeos e posts com um objetivo claro: fazer a pessoa marcar uma aula experimental ou se matricular.</p></li>
       <li class="revela"><h3>Divulgar e medir</h3><p>Instagram, Google e anúncios, acompanhando quantas pessoas chamaram, quantas fizeram aula e quantas se matricularam.</p></li>
     </ol>
+    <div class="pe-foto larga revela"><img class="recorte r-notebook" src="img/recorte/notebook-m.webp" srcset="img/recorte/notebook-m.webp 700w, img/recorte/notebook.webp 1400w" sizes="(max-width:860px) 100vw, 760px" alt="Isabelly Pugione deitada no estúdio, com o notebook aberto e uma pilha de livros ao lado" width="1400" height="860" loading="lazy" decoding="async"></div>
   </div>
 <svg class="onda" style="--c:var(--marrom)" aria-hidden="true"><use href="#i-onda"/></svg>
 </section>
@@ -760,10 +904,10 @@ h3,.comece b,.faixa span,#rx legend,.meio b{letter-spacing:-.015em}
       </details>
 
       <details class="trk principal revela" id="trk-palco" open>
-        <summary><span class="n">02</span><span><h3>PALCO Start <span class="faixa-tag">faixa principal</span></h3><span class="sub">Seu Instagram pronto para receber aluno, do diagnóstico ao conteúdo.</span></span><span class="dur">15 dias úteis</span><span class="mais" aria-hidden="true">+</span></summary>
+        <summary><span class="n">02</span><span><h3>Palco Start <span class="faixa-tag">faixa principal</span></h3><span class="sub">Seu Instagram pronto para receber aluno, do diagnóstico ao conteúdo.</span></span><span class="dur">15 dias úteis</span><span class="mais" aria-hidden="true">+</span></summary>
         <div class="trk-corpo">
-          <ul><li>Diagnóstico e posicionamento</li><li>Bio, destaques e posts fixados</li><li>Linha visual do perfil</li><li>6 carrosséis e 6 vídeos</li><li>Guia PALCO para continuar sozinho</li><li>30 dias de acompanhamento</li></ul>
-          <a class="btn b-terra" href="https://wa.me/5531972480675?text=Oi%2C%20Isabelly%21%20Quero%20saber%20mais%20sobre%20o%20PALCO%20Start%20para%20a%20minha%20escola." target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Quero o PALCO Start</a>
+          <ul><li>Diagnóstico e posicionamento</li><li>Bio, destaques e posts fixados</li><li>Linha visual do perfil</li><li>6 carrosséis e 6 vídeos</li><li>Guia Palco para continuar sozinho</li><li>30 dias de acompanhamento</li></ul>
+          <a class="btn b-terra" href="https://wa.me/5531972480675?text=Oi%2C%20Isabelly%21%20Quero%20saber%20mais%20sobre%20o%20Palco%20Start%20para%20a%20minha%20escola." target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Quero o Palco Start</a>
         </div>
       </details>
 
@@ -983,7 +1127,6 @@ h3,.comece b,.faixa span,#rx legend,.meio b{letter-spacing:-.015em}
 
 <section class="sobre secao" id="sobre" aria-labelledby="t-sobre">
   <div class="wrap">
-    <div class="sobre-foto revela"><img src="img/cadeira-perto-560.webp" srcset="img/cadeira-perto-560.webp 560w, img/cadeira-perto-1000.webp 1000w" sizes="(max-width:860px) 340px, 440px" alt="Isabelly Pugione apoiada no encosto de uma cadeira de madeira" width="560" height="840" loading="lazy" decoding="async"></div>
     <div class="sobre-txt revela">
       <span class="lado">Quem assina</span>
       <h2 id="t-sobre">Prazer, <em class="s">Isabelly Pugione.</em></h2>
@@ -992,7 +1135,9 @@ h3,.comece b,.faixa span,#rx legend,.meio b{letter-spacing:-.015em}
       <p class="citacao">Penso como estrategista. Sinto como aluna.</p>
       <div class="tags"><span>Estratégia e posicionamento</span><span>Roteiro e vídeo</span><span>Instagram para escolas</span><span>Anúncios</span></div>
     </div>
+    <div class="pe-foto revela"><img class="recorte r-gimbal" src="img/recorte/gimbal-m.webp" srcset="img/recorte/gimbal-m.webp 500w, img/recorte/gimbal.webp 1000w" sizes="(max-width:860px) 90vw, 520px" alt="Isabelly Pugione segurando um celular em um estabilizador de vídeo" width="1000" height="1432" loading="lazy" decoding="async"></div>
   </div>
+<svg class="onda" style="--c:var(--off)" aria-hidden="true"><use href="#i-onda"/></svg>
 </section>
 
 <section class="faq secao" id="duvidas" aria-labelledby="t-faq">
@@ -1003,9 +1148,9 @@ h3,.comece b,.faixa span,#rx legend,.meio b{letter-spacing:-.015em}
       <p class="lead">Não achou a sua? Me chama no WhatsApp, eu respondo pessoalmente.</p>
     </div>
     <div class="faq-lista revela">
-      <details><summary>Por onde eu começo?</summary><p>Se você quer fazer sozinho e gastar pouco, comece pelo Kit Matrículas Abertas. Se quer entender o que está travando as matrículas antes de investir, a Call de Posicionamento. Se quer o perfil pronto para receber aluno, o PALCO Start.</p></details>
-      <details><summary>Qual a diferença entre o PALCO Start e a gestão?</summary><p>O PALCO Start é um projeto de 15 dias úteis para deixar o perfil pronto: posicionamento, visual e os primeiros conteúdos. A gestão é mensal: eu sigo cuidando da estratégia e da produção mês a mês.</p></details>
-      <details><summary>E a mentoria, no que é diferente?</summary><p>O PALCO Start e a gestão cuidam do Instagram. A mentoria olha a escola inteira: marketing, comercial, serviços, pedagógico, rotina e números. São 3 meses de acompanhamento individual, com reunião a cada 15 dias. Se você também precisar de site, tráfego ou social media, tem desconto.</p></details>
+      <details><summary>Por onde eu começo?</summary><p>Se você quer fazer sozinho e gastar pouco, comece pelo Kit Matrículas Abertas. Se quer entender o que está travando as matrículas antes de investir, a Call de Posicionamento. Se quer o perfil pronto para receber aluno, o Palco Start.</p></details>
+      <details><summary>Qual a diferença entre o Palco Start e a gestão?</summary><p>O Palco Start é um projeto de 15 dias úteis para deixar o perfil pronto: posicionamento, visual e os primeiros conteúdos. A gestão é mensal: eu sigo cuidando da estratégia e da produção mês a mês.</p></details>
+      <details><summary>E a mentoria, no que é diferente?</summary><p>O Palco Start e a gestão cuidam do Instagram. A mentoria olha a escola inteira: marketing, comercial, serviços, pedagógico, rotina e números. São 3 meses de acompanhamento individual, com reunião a cada 15 dias. Se você também precisar de site, tráfego ou social media, tem desconto.</p></details>
       <details><summary>Por que os serviços não têm preço no site?</summary><p>Cada escola chega num momento diferente. Na conversa eu entendo o seu caso e te mando a proposta certa, sem pacote que não serve para você.</p></details>
       <details><summary>Vocês prometem número de matrículas?</summary><p>Não. Matrícula também depende de atendimento, preço e cidade, coisas que eu não controlo. Eu prometo método, entrega e acompanhamento, e mostro os números do seu perfil todo mês.</p></details>
       <details><summary>Atende só no Vale do Aço?</summary><p>Não. O atendimento é online, para escolas e professores de todo o Brasil.</p></details>
@@ -1029,7 +1174,7 @@ h3,.comece b,.faixa span,#rx legend,.meio b{letter-spacing:-.015em}
       </div>
       <p class="alt">Prefere outro canal? WhatsApp (31) 97248-0675 ou direct no Instagram <a href="https://www.instagram.com/isabelly_pugione/" target="_blank" rel="noopener">@isabelly_pugione</a></p>
     </div>
-    <img class="contato-foto revela" src="img/sorriso-560.webp" srcset="img/sorriso-560.webp 560w, img/sorriso-1000.webp 1000w" sizes="(max-width:860px) 340px, 400px" alt="Isabelly Pugione sorrindo" width="560" height="782" loading="lazy" decoding="async">
+    <div class="pe-foto revela"><img class="recorte r-sorriso" src="img/recorte/sorriso-m.webp" srcset="img/recorte/sorriso-m.webp 500w, img/recorte/sorriso.webp 1000w" sizes="(max-width:860px) 80vw, 440px" alt="Isabelly Pugione sorrindo" width="1000" height="1697" loading="lazy" decoding="async"></div>
   </div>
 </section>
 

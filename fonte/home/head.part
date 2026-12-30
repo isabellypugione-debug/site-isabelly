@@ -27,7 +27,7 @@
 <link rel="preload" href="fonts/epilogue-900.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/poppins-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/cormorant-600i.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="img/ondas-ambar.svg">
+<link rel="preload" as="image" href="img/ondas/laranja.svg">
 <link rel="preload" as="image" href="img/hero-recorte-560.webp" imagesrcset="img/hero-recorte-560.webp 560w, img/hero-recorte.webp 1100w" imagesizes="(max-width:860px) 320px, 520px" fetchpriority="high">
 <link rel="stylesheet" href="styles.css">
 <script type="application/ld+json">
@@ -36,7 +36,7 @@
 {"@type":"ProfessionalService","@id":"https://isabellypugione.com.br/#servico","name":"Isabelly Pugione · Marketing para escolas de música","description":"Estratégia, conteúdo, vídeo e anúncios para escolas de música e professores atraírem alunos.","url":"https://isabellypugione.com.br/","image":"https://isabellypugione.com.br/img/compartilhar.jpg","telephone":"+55 31 97248-0675","address":{"@type":"PostalAddress","addressRegion":"MG","addressCountry":"BR"},"areaServed":{"@type":"Country","name":"Brasil"},"founder":{"@id":"https://isabellypugione.com.br/#isabelly"},
 "hasOfferCatalog":{"@type":"OfferCatalog","name":"Serviços","itemListElement":[
 {"@type":"Offer","itemOffered":{"@type":"Service","name":"Call de Posicionamento","description":"Diagnóstico do perfil e plano de ação escrito em 60 minutos."}},
-{"@type":"Offer","itemOffered":{"@type":"Service","name":"PALCO Start","description":"Implementação de perfil do Instagram para escolas de música em 15 dias úteis."}},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Palco Start","description":"Implementação de perfil do Instagram para escolas de música em 15 dias úteis."}},
 {"@type":"Offer","itemOffered":{"@type":"Service","name":"Gestão mensal do Instagram","description":"Estratégia, roteiros, vídeos, design, legendas e relatório mensal."}},
 {"@type":"Offer","itemOffered":{"@type":"Service","name":"Mentoria para escolas de música","description":"Estruturação da escola de música inteira: marketing, comercial, serviços, pedagógico, rotina e números."}},
 {"@type":"Offer","itemOffered":{"@type":"Service","name":"Tráfego pago para escolas de música","description":"Anúncios para levar a escola a quem procura aula de música."}}]}},

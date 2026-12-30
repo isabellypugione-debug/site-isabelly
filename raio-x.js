@@ -1,6 +1,6 @@
 {
   const AREAS = {
-    mkt: { nome: 'Marketing', servico: 'PALCO Start', link: '/marketing-para-escola-de-musica', ler: ['/conteudos/como-atrair-alunos-para-escola-de-musica', 'Como atrair alunos para a sua escola'],
+    mkt: { nome: 'Marketing', servico: 'Palco Start', link: '/marketing-para-escola-de-musica', ler: ['/conteudos/como-atrair-alunos-para-escola-de-musica', 'Como atrair alunos para a sua escola'],
       fazer: ['Escreva em uma frase para quem é a sua aula e coloque na bio do Instagram.', 'Preencha o seu Perfil da Empresa no Google e peça avaliação a cinco alunos.', 'Grave um vídeo mostrando o que acontece na primeira aula.'] },
     com: { nome: 'Atendimento', servico: 'Mentoria para escolas', link: '/mentoria-para-escola-de-musica', ler: ['/conteudos/roteiro-de-whatsapp-para-escola-de-musica', 'Roteiro de WhatsApp para copiar'],
       fazer: ['Faça duas perguntas antes de passar o preço.', 'Convide para a aula experimental oferecendo dois horários.', 'Mande um retorno depois de 2 dias e outro depois de 7 para quem sumiu.'] },

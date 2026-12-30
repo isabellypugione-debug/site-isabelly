@@ -92,7 +92,7 @@ def chamada(tipo, msg):
     return f'<section class="chamada"><div class="wrap"><h2>{t}</h2><p class="lead">{p}</p><div class="acoes">{b}<a class="link" href="{wa(msg)}" target="_blank" rel="noopener">Falar comigo no WhatsApp →</a></div></div></section>'
 SERVICOS = [
  ("Call de Posicionamento", "60 minutos para descobrir o que trava as matrículas.", "/marketing-para-escola-de-musica"),
- ("PALCO Start", "O seu Instagram pronto para receber aluno em 15 dias úteis.", "/marketing-para-escola-de-musica"),
+ ("Palco Start", "O seu Instagram pronto para receber aluno em 15 dias úteis.", "/marketing-para-escola-de-musica"),
  ("Gestão do Instagram", "Estratégia, roteiros, vídeos e posts todo mês.", "/marketing-para-escola-de-musica"),
  ("Tráfego pago", "Anúncios para quem procura aula de música agora.", "/marketing-para-escola-de-musica"),
  ("Mentoria para escolas", "A escola inteira organizada em 3 meses.", "/mentoria-para-escola-de-musica"),
@@ -131,6 +131,11 @@ def arte(h, t):
 def foto(t, tam, pre=False):
     a, pos = t["foto"]; s_ = t["slug"]
     return f'<img src="/img/textos/{s_}-480.webp" srcset="/img/textos/{s_}-480.webp 480w, /img/textos/{s_}.webp 800w" sizes="{tam}" alt="{esc(a)}" width="800" height="1000" style="object-position:{pos}"' + (' fetchpriority="high">' if pre else ' loading="lazy" decoding="async">')
+RECORTE = {"como-atrair-alunos-para-escola-de-musica": "gimbal", "como-evitar-que-alunos-de-musica-desistam": "chao", "mei-para-professor-de-musica-2027": "blazer", "quanto-cobrar-por-aula-de-musica": "notebook", "roteiro-de-whatsapp-para-escola-de-musica": "celular"}
+def abertura(t):
+    n = t.get("recorte") or RECORTE.get(t["slug"])
+    if not n: return foto(t, "(max-width:760px) 92vw, 340px", True)
+    return f'<img class="recorte r-{n}" src="/img/recorte/{n}-m.webp" srcset="/img/recorte/{n}-m.webp {700 if n == "notebook" else 500}w, /img/recorte/{n}.webp {1400 if n == "notebook" else 1000}w" sizes="(max-width:760px) 84vw, 420px" alt="{esc(t["foto"][0])}" fetchpriority="high">'
 def meio(m):
     t, d, u, b = MEIO[m.group(1)]
     return f'<aside class="meio"><div><b>{t}</b><span>{d}</span></div><a class="btn b-ambar" href="{u}">{b}</a></aside>'
@@ -151,7 +156,7 @@ for t in textos:
     outros = [x for x in textos if x is not t]
     outros.sort(key=lambda x: x["tema"] != t["tema"])
     miolo = f"""<article>
-<header class="cab com-foto"><div class="wrap"><div>{mig}<h1>{esc(t["titulo"])}</h1><p class="lead">{esc(t["resumo"])}</p><p class="dados">Por Isabelly Pugione · {data(t.get("atualizado", t["data"]))} · {t["minutos"]} min de leitura</p></div>{foto(t, "(max-width:760px) 92vw, 340px", True)}</div></header>
+<header class="cab com-foto"><div class="wrap"><div>{mig}<h1>{esc(t["titulo"])}</h1><p class="lead">{esc(t["resumo"])}</p><p class="dados">Por Isabelly Pugione · {data(t.get("atualizado", t["data"]))} · {t["minutos"]} min de leitura</p></div>{abertura(t)}</div></header>
 <div class="wrap corpo">{arte(cita(resumo(t) + trata(t["corpo"]) + extras(t), t), t)}</div>
 </article>
 {chamada("raio-x" if t.get("cta") == t.get("produto") else t.get("cta", "raio-x"), t["wa"])}
