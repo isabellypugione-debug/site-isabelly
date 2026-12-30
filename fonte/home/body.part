@@ -77,7 +77,7 @@
         <li><div><h3>O Instagram existe, mas não traz aluno</h3><p>Post bonito, sem mensagem e sem convite. O seguidor curte, mas não chama no WhatsApp.</p></div></li>
       </ul>
     </div>
-    <div class="pe-foto revela"><img class="recorte r-perfil" src="img/recorte/perfil-m.webp" srcset="img/recorte/perfil-m.webp 500w, img/recorte/perfil.webp 1000w" sizes="(max-width:860px) 84vw, 460px" alt="Isabelly Pugione de perfil, com luz quente no cabelo ruivo" width="1000" height="1716" loading="lazy" decoding="async"></div>
+    <div class="pe-foto revela"><img class="recorte r-perfil" src="img/recorte/perfil-m.webp" srcset="img/recorte/perfil-m.webp 500w, img/recorte/perfil.webp 1000w" sizes="(max-width:860px) 84vw, 620px" alt="Isabelly Pugione de perfil, com luz quente no cabelo ruivo" width="1000" height="1716" loading="lazy" decoding="async"></div>
   </div>
 <svg class="onda" style="--c:var(--off)" aria-hidden="true"><use href="#i-onda"/></svg>
 </section>

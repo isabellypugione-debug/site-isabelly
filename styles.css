@@ -1035,3 +1035,8 @@ html:has(.men-dlg[open]){overflow:hidden}
   .men-fim{flex-direction:column;align-items:stretch;text-align:center}.men-fim p{max-width:none}
 }
 .kit{background:var(--off)}
+/* "Talento nao enche turma": foto maior no computador */
+@media (min-width:861px){
+  .tese .pe-foto{--fw:min(41vw,585px);width:var(--fw);justify-self:center;margin-inline:-120px;margin-bottom:calc(var(--fw)*-.13)}
+  .tese .pe-foto .r-perfil{width:100%}
+}
