@@ -981,6 +981,39 @@ html:has(.men-dlg[open]){overflow:hidden}
 .res-cab{gap:0}
 .res-cab .lado{margin-bottom:7px}
 .resultados h2 em.s,.sobre h2 em.s,.tese h2 em.s{margin-top:.02em}
+.posts{scrollbar-width:none}
+.posts::-webkit-scrollbar{display:none}
+.cases{position:relative;scroll-margin-top:96px}
+.cases-nav,.cases-seta,.cases-fim{display:none}
+.cases.pronto .cases-nav{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:18px}
+.cases-abas{display:flex;gap:8px}
+.cases-abas button{min-height:46px;padding:10px 20px;border-radius:999px;border:1.5px solid rgba(255,247,234,.55);background:transparent;color:var(--off);font:600 16px/1.2 var(--texto);cursor:pointer}
+.cases-abas button[aria-pressed=true]{background:var(--ambar);border-color:var(--ambar);color:var(--preto)}
+.cases-conta{color:#F1E2CF;font-size:15px;white-space:nowrap}
+.cases svg{fill:none}
+.cases-seta svg,.cases-fim svg{width:26px;height:26px;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.case[hidden],.cases.pronto .cases-seta[hidden]{display:none}
+.cases-pista{overflow-x:clip;padding-right:14px;margin-right:-14px}
+.cases .case+.case{margin-top:0}
+.cases:not(.pronto) .case+.case{margin-top:28px}
+.vem-dir{animation:vemdir .42s cubic-bezier(.2,.7,.2,1)}
+.vem-esq{animation:vemesq .42s cubic-bezier(.2,.7,.2,1)}
+@keyframes vemdir{from{translate:90px 0;opacity:0}}
+@keyframes vemesq{from{translate:-90px 0;opacity:0}}
+@media (prefers-reduced-motion:reduce){.vem-dir,.vem-esq{animation:none}}
+.cases.pronto .cases-seta{display:grid;place-items:center;position:absolute;z-index:3;top:330px;width:60px;height:60px;border:0;border-radius:50%;background:var(--terra);color:var(--preto);cursor:pointer;box-shadow:0 6px 22px rgba(0,0,0,.35);transition:scale .2s}
+.cases-seta:hover{scale:1.08}
+.cases-seta.ant{left:-34px}.cases-seta.prox{right:-40px}
+.cases.pronto .cases-fim{display:flex;align-items:center;justify-content:center;gap:12px;min-height:58px;margin:30px auto 0;padding:12px 28px;border:0;border-radius:999px;background:var(--ambar);color:var(--preto);font:500 17px/1.25 var(--texto);cursor:pointer}
+.cases-seta:focus-visible,.cases-fim:focus-visible,.cases-abas button:focus-visible{outline:3px solid var(--off);outline-offset:3px}
+@media (max-width:1300px) and (min-width:861px){.cases.pronto .cases-seta{top:-3px;width:52px;height:52px;box-shadow:none}.cases-seta.ant,.cases-seta.prox{left:auto;right:0}.cases-conta{margin-right:66px}}
+@media (max-width:860px){
+  .cases.pronto .cases-seta{display:none}
+  .cases-abas{flex:1}.cases-abas button{flex:1;padding-inline:8px;font-size:15px}
+  .cases-conta{display:none}
+  .cases.pronto .cases-fim{width:100%;margin-top:26px}
+}
+.cases-fim.volta svg{order:-1;rotate:180deg}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
@@ -1214,7 +1247,15 @@ html:has(.men-dlg[open]){overflow:hidden}
       <p class="lead">De onde o perfil partiu, o que eu vi, o que mudamos e o que aconteceu depois. Os números são do próprio Instagram dos clientes.</p>
     </div>
 
-    <article class="case revela">
+    <div class="cases" data-cases>
+      <div class="cases-nav">
+        <div class="cases-abas"><button type="button" aria-pressed="true" data-case="0">Mayra Freire</button><button type="button" aria-pressed="false" data-case="1">Letícia Bertoldi</button></div>
+        <span class="cases-conta" aria-live="polite">Case 1 de 2</span>
+      </div>
+      <button type="button" class="cases-seta ant" data-vira="-1" aria-label="Case anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+      <button type="button" class="cases-seta prox" data-vira="1" aria-label="Próximo case"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <div class="cases-pista">
+    <article class="case" id="case-mayra" aria-label="Case Mayra Freire, FonoStart">
       <div>
         <div class="case-cab">
           <span class="quando">Maio a julho de 2026</span>
@@ -1287,7 +1328,7 @@ html:has(.men-dlg[open]){overflow:hidden}
       </div>
     </article>
 
-    <article class="case revela">
+    <article class="case" id="case-leticia" aria-label="Case Studio Letícia Bertoldi">
       <div>
         <div class="case-cab">
           <span class="quando">Em andamento</span>
@@ -1360,6 +1401,9 @@ html:has(.men-dlg[open]){overflow:hidden}
         <div class="posts-nav"><p><b class="car-conta" aria-live="polite">Arte 1 de 6</b> · Carrosséis criados para o Studio Letícia Bertoldi.</p><div><button type="button" data-passo="-1" aria-label="Arte anterior">←</button><button type="button" data-passo="1" aria-label="Próxima arte">→</button></div></div>
       </div>
     </article>
+      </div>
+      <button type="button" class="cases-fim" data-vira="1" data-fim><span>Próximo case: <b>Letícia Bertoldi</b></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </div>
   </div>
 </section>
 

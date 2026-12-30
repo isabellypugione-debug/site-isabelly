@@ -216,7 +216,15 @@
       <p class="lead">De onde o perfil partiu, o que eu vi, o que mudamos e o que aconteceu depois. Os números são do próprio Instagram dos clientes.</p>
     </div>
 
-    <article class="case revela">
+    <div class="cases" data-cases>
+      <div class="cases-nav">
+        <div class="cases-abas"><button type="button" aria-pressed="true" data-case="0">Mayra Freire</button><button type="button" aria-pressed="false" data-case="1">Letícia Bertoldi</button></div>
+        <span class="cases-conta" aria-live="polite">Case 1 de 2</span>
+      </div>
+      <button type="button" class="cases-seta ant" data-vira="-1" aria-label="Case anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+      <button type="button" class="cases-seta prox" data-vira="1" aria-label="Próximo case"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <div class="cases-pista">
+    <article class="case" id="case-mayra" aria-label="Case Mayra Freire, FonoStart">
       <div>
         <div class="case-cab">
           <span class="quando">Maio a julho de 2026</span>
@@ -289,7 +297,7 @@
       </div>
     </article>
 
-    <article class="case revela">
+    <article class="case" id="case-leticia" aria-label="Case Studio Letícia Bertoldi">
       <div>
         <div class="case-cab">
           <span class="quando">Em andamento</span>
@@ -362,6 +370,9 @@
         <div class="posts-nav"><p><b class="car-conta" aria-live="polite">Arte 1 de 6</b> · Carrosséis criados para o Studio Letícia Bertoldi.</p><div><button type="button" data-passo="-1" aria-label="Arte anterior">←</button><button type="button" data-passo="1" aria-label="Próxima arte">→</button></div></div>
       </div>
     </article>
+      </div>
+      <button type="button" class="cases-fim" data-vira="1" data-fim><span>Próximo case: <b>Letícia Bertoldi</b></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </div>
   </div>
 </section>
 

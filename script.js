@@ -98,6 +98,27 @@
     mostra();
   });
 
+  // Cases: um por vez, com setas
+  document.querySelectorAll('[data-cases]').forEach((c) => {
+    const L = [...c.querySelectorAll('.case')]; const abas = [...c.querySelectorAll('[data-case]')]; const nomes = abas.map((b) => b.textContent);
+    const conta = c.querySelector('.cases-conta'); const fim = c.querySelector('[data-fim] b'); let i = 0;
+    const mostra = (n, topo) => {
+      const de = i; i = (n + L.length) % L.length;
+      L.forEach((e, k) => { e.hidden = k !== i; e.classList.remove('vem-dir', 'vem-esq'); });
+      c.querySelectorAll('video').forEach((v) => v.pause());
+      if (de !== i) L[i].classList.add(n > de ? 'vem-dir' : 'vem-esq');
+      abas.forEach((b, k) => b.setAttribute('aria-pressed', String(k === i)));
+      conta.textContent = `Case ${i + 1} de ${L.length}`; fim.textContent = nomes[(i + 1) % L.length];
+      fim.previousSibling.textContent = i === L.length - 1 ? 'Voltar ao case: ' : 'Próximo case: ';
+      fim.closest('button').classList.toggle('volta', i === L.length - 1); c.querySelector('.ant').hidden = i === 0; c.querySelector('.prox').hidden = i === L.length - 1;
+      dispatchEvent(new Event('resize'));
+      if (topo || c.getBoundingClientRect().top < -40) c.scrollIntoView({ block: 'start', behavior: topo ? 'auto' : 'smooth' });
+    };
+    abas.forEach((b, k) => b.addEventListener('click', () => { if (k !== i) mostra(k); }));
+    c.querySelectorAll('[data-vira]').forEach((b) => b.addEventListener('click', () => mostra(i + Number(b.dataset.vira), 'fim' in b.dataset)));
+    c.classList.add('pronto'); mostra(0);
+  });
+
   // Depoimento em áudio, com botão, onda e tempo
   document.querySelectorAll('[data-audio]').forEach((z) => {
     const a = z.querySelector('audio'); const b = z.querySelector('.zap-play'); const r = z.querySelector('input'); const t = z.querySelector('.zap-tempo');
