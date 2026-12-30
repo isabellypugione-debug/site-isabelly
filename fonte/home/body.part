@@ -38,10 +38,6 @@
     <div class="hero-palco">
       <div class="disco" aria-hidden="true"></div>
       <img src="img/hero-recorte-560.webp" srcset="img/hero-recorte-560.webp 560w, img/hero-recorte.webp 1100w" sizes="(max-width:860px) 320px, 520px" alt="Isabelly Pugione de blazer preto e cinto vinho, na frente de um disco de vinil" width="1100" height="1647" fetchpriority="high">
-      <a class="selo" href="#kit">
-        <svg viewBox="0 0 100 100" aria-hidden="true"><defs><path id="circ" d="M50 50m-41 0a41 41 0 1 1 82 0a41 41 0 1 1-82 0"/></defs><text><textPath href="#circ" textLength="254" lengthAdjust="spacing">KIT MATRÍCULAS ABERTAS ✦ </textPath></text></svg>
-        <b>R$ 37<small>o kit</small></b>
-      </a>
     </div>
   </div>
 </section>

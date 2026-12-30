@@ -843,6 +843,6 @@ h2+.lead,.hero h1+.lead,.lado+h2+.lead{margin-top:18px}
 .hero,.hero h1,.hero .lead,.hero .lead b,.hero .link{color:var(--off)}
 .hero h1 em.s,.hero .lado{color:var(--ambar)}
 .hero .prova{color:var(--off);background:rgba(255,247,234,.12)}
-.hero .disco{background:radial-gradient(circle,var(--preto) 0 2.2%,var(--off) 2.4% 13%,transparent 13.3%),repeating-radial-gradient(circle,#FF7A1A 0 3px,#EC6A0C 3px 5px);box-shadow:none}
+.hero .disco{background:radial-gradient(circle,var(--off) 0 3%,var(--ambar) 3.2% 16%,#0b0b0b 16.4% 18%,transparent 18.2%),repeating-radial-gradient(circle,#0c0c0c 0 2px,#2b2b2b 2.5px 4px);box-shadow:0 0 0 3px var(--terra),0 30px 60px -20px rgba(0,0,0,.7)}
 .faixa{background:var(--terra);color:var(--preto)}
 .faixa span::after{color:var(--marrom)}
