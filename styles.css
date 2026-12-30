@@ -831,3 +831,10 @@ h2+.lead,.hero h1+.lead,.lado+h2+.lead{margin-top:18px}
 .capa .tit{line-height:.8}
 .nq{white-space:nowrap}
 .agencia p{line-height:1.45}
+
+.hero h1{line-height:.65}
+.hero h1 em.s{line-height:.95;margin-top:.13em}
+.contato h2{line-height:.7}h1,h2{line-height:.74}.texto .cab h1{line-height:.72}
+.hero h1{line-height:.65}
+.pe-foto .r-claquete{width:min(100%,620px)}
+@media (max-width:860px){.contato .pe-foto{width:100vw;margin-inline:calc(50% - 50vw)}.pe-foto .r-claquete{width:min(100vw,460px)}}
