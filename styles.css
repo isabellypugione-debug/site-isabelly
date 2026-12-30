@@ -936,3 +936,7 @@ h2+.lead,.hero h1+.lead,.lado+h2+.lead{margin-top:18px}
 .hero .lado{padding-left:0;gap:0;margin-left:3px}
 .hero .lado::before{display:none}
 @media (max-width:860px){.hero .lado{margin-left:1px}}
+
+/* prova da capa com numero inteiro */
+.prova b{width:auto;padding:0 15px;border-radius:999px;font-size:18px;white-space:nowrap}
+.prova{padding-right:22px}
