@@ -96,17 +96,17 @@ SERVICOS = [
  ("Gestão do Instagram", "Estratégia, roteiros, vídeos e posts todo mês.", "/marketing-para-escola-de-musica"),
  ("Tráfego pago", "Anúncios para quem procura aula de música agora.", "/marketing-para-escola-de-musica"),
  ("Mentoria para escolas", "A escola inteira organizada em 3 meses.", "/mentoria-para-escola-de-musica"),
- ("Kit Matrículas Abertas", "30 dias de conteúdo pronto, para fazer sozinho. R$ 37.", "/#kit"),
+ ("Kit Matrículas Abertas", "30 dias de conteúdo pronto, para fazer sozinho. R$ 47.", "/#kit"),
 ]
 def servicos():
     return '<section class="ajudo"><div class="wrap"><h2>Como eu posso ajudar a sua escola</h2><ul>' + "".join(f'<li><a href="{u}"><b>{n}</b><span>{d}</span></a></li>' for n, d, u in SERVICOS) + "</ul></div></section>"
 MEIO = {
  "raio-x": ("Não sabe por onde começar?", "O raio-x grátis mostra em 10 perguntas o que mais trava a sua escola.", "/raio-x", "Fazer o raio-x"),
  "mentoria": ("Isso trava na sua escola?", "Na mentoria, a gente organiza essa parte com você, com reunião a cada 15 dias.", "/mentoria-para-escola-de-musica", "Conhecer a mentoria"),
- "kit": ("Quer o conteúdo pronto?", "O Kit Matrículas Abertas traz 30 dias de posts, roteiros e legendas por R$ 37.", "/#kit", "Ver o kit"),
+ "kit": ("Quer o conteúdo pronto?", "O Kit Matrículas Abertas traz 30 dias de posts, roteiros e legendas por R$ 47.", "/#kit", "Ver o kit"),
 }
 PRODUTOS = {
- "kit": {"nome": "Kit Matrículas Abertas", "img": "/img/kit-capa.webp", "dim": (760, 640), "alt": "Capa do Kit Matrículas Abertas, em forma de disco, com o preço de R$ 37", "itens": ["Calendário com o que postar em 30 dias", "Roteiros de vídeo e legendas prontas", "Modelos no Canva para editar"], "preco": "R$ 37", "nota": "pagamento único", "url": "/#kit", "botao": "Ver tudo o que vem"},
+ "kit": {"nome": "Kit Matrículas Abertas", "img": "/img/kit-capa.webp", "dim": (760, 640), "alt": "Capa do Kit Matrículas Abertas, em forma de disco, com o preço de R$ 47", "itens": ["Calendário com o que postar em 30 dias", "Roteiros de vídeo e legendas prontas", "Modelos no Canva para editar"], "preco": "R$ 47", "nota": "pagamento único", "url": "/#kit", "botao": "Ver tudo o que vem"},
  "mentoria": {"nome": "Mentoria para escolas", "img": "/img/sorriso-560.webp", "dim": (560, 782), "alt": "Isabelly Pugione sorrindo", "itens": ["Diagnóstico e auditoria do processo da escola", "Roteiro de atendimento e tabela de planos", "Reunião a cada 15 dias, por 3 meses"], "preco": "", "nota": "Atendimento individual, com Isabelly e Nathan", "url": "/mentoria-para-escola-de-musica", "botao": "Ver como funciona"},
 }
 def vitrine(t):

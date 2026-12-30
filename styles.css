@@ -932,3 +932,7 @@ h2+.lead,.hero h1+.lead,.lado+h2+.lead{margin-top:18px}
   .avulso{width:min(230px,66vw)}
   .avulso figcaption{min-height:0}
 }
+/* capa: sem bolinha, texto alinhado com o titulo */
+.hero .lado{padding-left:0;gap:0;margin-left:3px}
+.hero .lado::before{display:none}
+@media (max-width:860px){.hero .lado{margin-left:1px}}

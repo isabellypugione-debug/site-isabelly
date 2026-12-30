@@ -109,5 +109,5 @@ Primeiro ajuda, depois oferece. Em cada texto:
 1. convite curto no meio (raio-x, quase sempre);
 2. **vitrine** antes das perguntas, com 1 produto (`produto`) e 1 frase que liga o problema à oferta (`venda`);
 3. convite final e lista de serviços, automáticos.
-O produto resolve o problema do texto: captação e conteúdo levam ao **Kit** (R$ 37); preço, atendimento, permanência e gestão levam à **mentoria**. Não oferecer produto que ainda não existe. Quando os guias de Precificação e de Gravação (R$ 19) estiverem prontos, entram na vitrine dos textos desses assuntos.
+O produto resolve o problema do texto: captação e conteúdo levam ao **Kit** (R$ 47); preço, atendimento, permanência e gestão levam à **mentoria**. Não oferecer produto que ainda não existe. Quando os guias de Precificação e de Gravação (R$ 19) estiverem prontos, entram na vitrine dos textos desses assuntos.
 Quando o link da Kiwify existir, colocar em `fonte/config.json`: todos os botões do kit passam a vender na hora.

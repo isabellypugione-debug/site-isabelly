@@ -11,7 +11,7 @@ A página inicial fica em `fonte/home/`. Não edite o `index.html` direto: ele �
 - Nada inventado: sem casos, números, clientes ou depoimentos que não existam. Dado de fora leva link para a fonte.
 - Cada texto responde uma dúvida real de dono de escola ou professor, com algo para copiar ou fazer no mesmo dia.
 - Não repetir assunto que já tem texto. Se o assunto cresceu, melhorar o texto existente e pôr o campo `atualizado`.
-- Não citar o nome da faculdade onde o Nathan trabalha. Não citar preço de serviço. Kit: R$ 37.
+- Não citar o nome da faculdade onde o Nathan trabalha. Não citar preço de serviço. Kit: R$ 47.
 - Todo texto leva, dentro do assunto, 1 ou 2 links para os serviços que resolvem aquele problema. A lista completa de serviços entra sozinha no fim de cada texto (fica em `SERVICOS`, no construtor).
 - Dois textos não podem responder à mesma pergunta, porque um atrapalha o outro no Google.
 - `cta`: `raio-x`, `mentoria` ou `kit`.

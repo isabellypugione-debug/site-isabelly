@@ -228,7 +228,7 @@
       <div class="capa">
         <p class="tit"><small>O SINGLE · 30 DIAS</small>Kit Matrículas Abertas</p>
         <img src="img/recorte/gravata-m.webp" srcset="img/recorte/gravata-m.webp 550w, img/recorte/gravata.webp 1100w" sizes="(max-width:900px) 300px, 420px" alt="" width="1100" height="1147" loading="lazy" decoding="async">
-        <p class="preco-selo">R$ 37<small>uma vez só</small></p>
+        <p class="preco-selo">R$ 47<small>uma vez só</small></p>
       </div>
     </div>
     <div class="revela">
@@ -244,7 +244,7 @@
         <li><div><b>Checklist diário</b><span>Uma página para imprimir.</span></div></li>
       </ul>
       <div class="kit-compra">
-        <p class="preco">R$ 37<small>pagamento único, sem mensalidade</small></p>
+        <p class="preco">R$ 47<small>pagamento único, sem mensalidade</small></p>
         <a class="btn b-terra" id="btn-kit" data-checkout="" href="{{wa:Oi, Isabelly! Quero entrar na lista de espera do Kit Matrículas Abertas.}}" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg><span>Entrar na lista de espera</span></a>
       </div>
       <p class="garantia" id="kit-nota">O kit abre em breve. Na compra: acesso na hora pela Kiwify, Pix ou cartão e 7 dias de garantia.</p>
@@ -517,7 +517,7 @@
 
 <div class="barra-cel" id="barra-cel">
   <a class="btn b-ambar" href="{{wa:Oi, Isabelly! Vim pelo site e quero conversar sobre a minha escola.}}" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Conversar</a>
-  <a class="btn b-claro" href="#kit">Kit · R$ 37</a>
+  <a class="btn b-claro" href="#kit">Kit · R$ 47</a>
 </div>
 
 <script src="script.js" defer></script>
