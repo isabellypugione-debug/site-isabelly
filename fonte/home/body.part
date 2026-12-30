@@ -231,7 +231,7 @@
       <div class="vinil"></div>
       <div class="capa">
         <p class="tit"><small>O SINGLE · 30 DIAS</small>Kit Matrículas Abertas</p>
-        <img src="img/chao-recorte-480.webp" srcset="img/chao-recorte-480.webp 480w, img/chao-recorte.webp 1000w" sizes="(max-width:900px) 200px, 300px" alt="" width="480" height="521" loading="lazy" decoding="async">
+        <img src="img/recorte/gravata-m.webp" srcset="img/recorte/gravata-m.webp 550w, img/recorte/gravata.webp 1100w" sizes="(max-width:900px) 300px, 420px" alt="" width="1100" height="1147" loading="lazy" decoding="async">
         <p class="preco-selo">R$ 37<small>uma vez só</small></p>
       </div>
     </div>
@@ -368,7 +368,7 @@
       <p class="citacao">Penso como estrategista. Sinto como aluna.</p>
       <div class="tags"><span>Estratégia e posicionamento</span><span>Roteiro e vídeo</span><span>Instagram para escolas</span><span>Anúncios</span></div>
     </div>
-    <div class="pe-foto revela"><img class="recorte r-gimbal" src="img/recorte/gimbal-m.webp" srcset="img/recorte/gimbal-m.webp 500w, img/recorte/gimbal.webp 1000w" sizes="(max-width:860px) 90vw, 520px" alt="Isabelly Pugione segurando um celular em um estabilizador de vídeo" width="1000" height="1432" loading="lazy" decoding="async"></div>
+    <div class="pe-foto revela"><img class="recorte r-apresentacao" src="img/recorte/apresentacao-m.webp" srcset="img/recorte/apresentacao-m.webp 500w, img/recorte/apresentacao.webp 1000w" sizes="(max-width:860px) 88vw, 480px" alt="Isabelly Pugione de blazer e gravata, olhando para a câmera" width="1000" height="1897" loading="lazy" decoding="async"></div>
   </div>
 <svg class="onda" style="--c:var(--off)" aria-hidden="true"><use href="#i-onda"/></svg>
 </section>
@@ -402,12 +402,12 @@
       <h2 id="t-contato">Vamos olhar para a sua escola <em class="s">com estratégia?</em></h2>
       <p class="lead">Me conta o momento da sua escola no WhatsApp. Eu respondo pessoalmente e te digo por onde faz sentido começar.</p>
       <div class="intencoes">
-        <a class="btn b-preto" href="{{wa:Oi, Isabelly! Quero agendar uma Call de Posicionamento.}}" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Agendar a call</a>
+        <a class="btn b-terra" href="{{wa:Oi, Isabelly! Quero agendar uma Call de Posicionamento.}}" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Agendar a call</a>
         <a class="btn b-claro" href="{{wa:Oi, Isabelly! Vim pelo site e quero conversar sobre a minha escola.}}" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Falar de outro assunto</a>
       </div>
-      <p class="alt">Prefere outro canal? WhatsApp (31) 97248-0675 ou direct no Instagram <a href="https://www.instagram.com/isabelly_pugione/" target="_blank" rel="noopener">@isabelly_pugione</a></p>
+      <p class="alt">Prefere outro canal? WhatsApp <span class="nq">(31) 97248-0675</span> ou direct no Instagram <a href="https://www.instagram.com/isabelly_pugione/" target="_blank" rel="noopener">@isabelly_pugione</a></p>
     </div>
-    <div class="pe-foto revela"><img class="recorte r-sorriso" src="img/recorte/sorriso-m.webp" srcset="img/recorte/sorriso-m.webp 500w, img/recorte/sorriso.webp 1000w" sizes="(max-width:860px) 80vw, 440px" alt="Isabelly Pugione sorrindo" width="1000" height="1697" loading="lazy" decoding="async"></div>
+    <div class="pe-foto revela"><img class="recorte r-claquete" src="img/recorte/claquete-m.webp" srcset="img/recorte/claquete-m.webp 450w, img/recorte/claquete.webp 900w" sizes="(max-width:860px) 76vw, 380px" alt="Isabelly Pugione sorrindo de corpo inteiro, com uma claquete de cinema nas mãos" width="900" height="2213" loading="lazy" decoding="async"></div>
   </div>
 </section>
 
