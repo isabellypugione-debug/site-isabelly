@@ -99,7 +99,7 @@ SERVICOS = [
  ("Kit Matrículas Abertas", "30 dias de conteúdo pronto, para fazer sozinho. R$ 47.", "/#kit"),
 ]
 def servicos():
-    return '<section class="ajudo"><div class="wrap"><h2>Como eu posso ajudar a sua escola</h2><ul>' + "".join(f'<li><a href="{u}"><b>{n}</b><span>{d}</span></a></li>' for n, d, u in SERVICOS) + "</ul></div></section>"
+    return '<section class="ajudo"><div class="wrap"><h2>O que eu faço pela sua escola</h2><ul>' + "".join(f'<li><a href="{u}"><b>{n}</b><span>{d}</span></a></li>' for n, d, u in SERVICOS) + "</ul></div></section>"
 MEIO = {
  "raio-x": ("Não sabe por onde começar?", "O raio-x grátis mostra em 10 perguntas o que mais trava a sua escola.", "/raio-x", "Fazer o raio-x"),
  "mentoria": ("Isso trava na sua escola?", "Na mentoria, a gente organiza essa parte com você, com reunião a cada 15 dias.", "/mentoria-para-escola-de-musica", "Conhecer a mentoria"),
