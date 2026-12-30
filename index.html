@@ -879,6 +879,32 @@ h2+.lead,.hero h1+.lead,.lado+h2+.lead{margin-top:18px}
 @media (max-width:860px){.hero .lado{margin-left:1px}}
 .prova b{width:auto;padding:0 15px;border-radius:999px;font-size:18px;white-space:nowrap}
 .prova{padding-right:22px}
+@media (min-width:861px){
+  .numeros .wrap{display:block}
+  .numeros h2{max-width:none;font-size:clamp(34px,4.55vw,62px)}
+  .numeros h2 em.s{display:inline;white-space:nowrap}
+  .numeros .fonte{max-width:none}
+  .numeros .num-grade{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:44px}
+  .numeros .num{padding:32px 34px}
+}
+@media (min-width:861px){
+  .serv-cab{display:block}
+  .servicos h2{max-width:none;font-size:clamp(32px,4.7vw,64px)}
+  .trk h3{font-size:clamp(30px,3.3vw,46px)}
+  .servicos .lead{max-width:none}
+  .comece{margin-top:44px;padding:32px 34px 26px}
+  .comece b{margin-bottom:18px}
+  .comece .escolha{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+  .comece .escolha button{height:100%;margin:0}
+}
+@media (min-width:861px) and (max-width:1100px){.comece .escolha{grid-template-columns:repeat(2,minmax(0,1fr))}}
+h2 em.s,.tese h2 em.s,.contato h2 em.s{font-size:.82em}
+@media (min-width:861px){.sobre h2 em.s,.mentoria h2 em.s{font-size:.74em;white-space:nowrap}}
+@media (max-width:640px){
+  .numeros h2{font-size:min(10.7vw,58px);text-wrap:wrap}
+  .numeros h2 em.s{display:block;font-size:.87em}
+}
+.num span,.numeros .fonte{text-wrap:pretty}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
@@ -953,7 +979,7 @@ h2+.lead,.hero h1+.lead,.lado+h2+.lead{margin-top:18px}
       <p class="fonte">Perfil da Mayra Freire, dona da FonoStart, escola de técnica vocal. Números do próprio Instagram, de maio a julho de 2026.</p>
     </div>
     <div class="num-grade">
-      <div class="num revela"><strong>612 mil</strong><span>pessoas alcançadas em um mês. No mês anterior, eram 104 mil</span></div>
+      <div class="num revela"><strong>612 mil</strong><span>pessoas alcançadas em um mês. No mês anterior, eram 104&nbsp;mil</span></div>
       <div class="num revela"><strong>427</strong><span>cliques no link do perfil em um mês. Dois meses antes, eram 92</span></div>
       <div class="num revela"><strong>+1.733</strong><span>novos seguidores em um mês, depois de um mês perdendo</span></div>
     </div>

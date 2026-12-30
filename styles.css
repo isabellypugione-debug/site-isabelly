@@ -964,3 +964,9 @@ h2+.lead,.hero h1+.lead,.lado+h2+.lead{margin-top:18px}
 /* destaque em italico com a mesma altura visual das letras do titulo */
 h2 em.s,.tese h2 em.s,.contato h2 em.s{font-size:.82em}
 @media (min-width:861px){.sobre h2 em.s,.mentoria h2 em.s{font-size:.74em;white-space:nowrap}}
+/* celular: "Quando o Instagram" na primeira linha */
+@media (max-width:640px){
+  .numeros h2{font-size:min(10.7vw,58px);text-wrap:wrap}
+  .numeros h2 em.s{display:block;font-size:.87em}
+}
+.num span,.numeros .fonte{text-wrap:pretty}
