@@ -949,3 +949,15 @@ h2+.lead,.hero h1+.lead,.lado+h2+.lead{margin-top:18px}
   .numeros .num-grade{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:44px}
   .numeros .num{padding:32px 34px}
 }
+/* servicos: texto em cima, "qual e o seu momento" embaixo */
+@media (min-width:861px){
+  .serv-cab{display:block}
+  .servicos h2{max-width:none;font-size:clamp(32px,4.7vw,64px)}
+  .trk h3{font-size:clamp(30px,3.3vw,46px)}
+  .servicos .lead{max-width:none}
+  .comece{margin-top:44px;padding:32px 34px 26px}
+  .comece b{margin-bottom:18px}
+  .comece .escolha{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+  .comece .escolha button{height:100%;margin:0}
+}
+@media (min-width:861px) and (max-width:1100px){.comece .escolha{grid-template-columns:repeat(2,minmax(0,1fr))}}
