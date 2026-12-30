@@ -793,6 +793,14 @@ h2+.lead,.hero h1+.lead,.lado+h2+.lead{margin-top:18px}
 .hero h1{line-height:.65}
 .pe-foto .r-claquete{width:min(100%,620px)}
 @media (max-width:860px){.contato .pe-foto{width:100vw;margin-inline:calc(50% - 50vw)}.pe-foto .r-claquete{width:min(100vw,460px)}}
+.hero h1 em.s{color:var(--off);-webkit-text-stroke:.085em var(--preto);paint-order:stroke fill;stroke-linejoin:round;font-weight:700;letter-spacing:.015em;white-space:nowrap}
+@media (min-width:861px){
+  .hero .wrap{min-height:clamp(520px,calc(100vh - 76px),800px);padding-top:clamp(24px,4vh,56px);grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(20px,3vw,48px)}
+  .hero-txt{align-self:center;padding-bottom:clamp(24px,4vh,56px);gap:clamp(14px,2.4vh,24px)}
+  .hero h1{font-size:min(9.3vw,128px,19vh);margin-top:4px}
+  .hero h1+.lead{margin-top:clamp(6px,1.4vh,16px)}
+  .hero-palco{max-width:min(500px,calc((min(100vh,876px) - 100px)*.655))}
+}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
