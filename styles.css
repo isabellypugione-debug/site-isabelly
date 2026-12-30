@@ -970,3 +970,6 @@ h2 em.s,.tese h2 em.s,.contato h2 em.s{font-size:.82em}
   .numeros h2 em.s{display:block;font-size:.87em}
 }
 .num span,.numeros .fonte{text-wrap:pretty}
+/* selo do preco: centralizado e com as linhas juntas */
+.capa .preco-selo{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;text-align:center;line-height:.62;padding:.15em 0 0;margin:0}
+.capa .preco-selo small{display:block;margin:.35em 0 0;font-size:max(10px,.26em);line-height:1.1}
