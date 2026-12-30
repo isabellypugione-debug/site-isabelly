@@ -8,7 +8,7 @@
 @font-face{font-family:Baskervville;src:url(fonts/baskervville-italico.woff2) format("woff2");font-weight:400 700;font-style:italic;font-display:swap}
 
 :root{
-  --off:#FFF7EA; --papel:#D9B8FF; --terra:#FF7A1A; --terra-esc:#6B3A22; --marrom:#6B3A22; --roxo:#3B145F;
+  --off:#FFF7EA; --papel:#D9B8FF; --terra:#D26125; --terra-esc:#6B3A22; --marrom:#6B3A22; --roxo:#3B145F;
   --ambar:#FFE08A; --oliva:#6B3A22; --preto:#141414; --tinta:#141414; --suave:#4A3D36;
   --display:Epilogue,Poppins,system-ui,sans-serif;
   --serif:Baskervville,Baskerville,Georgia,serif;
@@ -69,7 +69,7 @@ em.s{font-family:var(--serif);font-style:italic;font-weight:600}
 
 /* ---------- hero ---------- */
 .hero{position:relative;background:var(--terra) url(img/ondas/laranja.svg) 50% 0/var(--tam);color:var(--off);overflow:hidden}
-.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--terra) 32%,rgba(255,122,26,.3) 72%)}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--terra) 32%,rgba(210,97,37,.3) 72%)}
 .hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:24px;align-items:end;min-height:min(86vh,820px);padding-top:clamp(40px,6vw,72px)}
 .hero-txt{display:grid;gap:24px;justify-items:start;padding-bottom:clamp(48px,7vw,96px)}
 .hero .lado{color:var(--off)}
@@ -95,7 +95,7 @@ em.s{font-family:var(--serif);font-style:italic;font-weight:600}
 .selo b small{display:block;font:500 7.5cqw var(--texto);margin-top:3px}
 @keyframes gira{to{rotate:360deg}}
 @media (max-width:860px){
-  .hero::before{background:linear-gradient(0deg,var(--terra) 45%,rgba(255,122,26,.45))}
+  .hero::before{background:linear-gradient(0deg,var(--terra) 45%,rgba(210,97,37,.45))}
   .hero .wrap{grid-template-columns:1fr;min-height:0}
   .hero-palco{order:-1;max-width:320px}
   .hero-txt{padding-bottom:56px}
@@ -210,7 +210,7 @@ em.s{font-family:var(--serif);font-style:italic;font-weight:600}
 .single .vinil{position:absolute;top:4%;left:30%;width:92%;aspect-ratio:1;border-radius:50%;
   background:radial-gradient(circle,var(--off) 0 3%,var(--terra) 3.2% 15%,var(--preto) 15.4% 17%,transparent 17.2%),repeating-radial-gradient(circle,#161616 0 2px,#262626 2.5px 4px);animation:gira 20s linear infinite}
 .capa{position:relative;aspect-ratio:1;border-radius:10px;overflow:hidden;background:var(--terra) url(img/ondas/laranja.svg) 50% 0/var(--tam);border:2px solid var(--preto);box-shadow:8px 8px 0 var(--preto)}
-.capa::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,122,26,.92) 22%,rgba(255,122,26,.05) 62%)}
+.capa::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(210,97,37,.92) 22%,rgba(210,97,37,.05) 62%)}
 .capa .tit{position:absolute;left:7%;top:6%;right:7%;font-family:var(--display);color:var(--off);font-size:clamp(28px,3.6vw,46px);line-height:.92;z-index:1}
 .capa .tit small{display:block;font:600 12.5px var(--texto);color:var(--preto);margin-bottom:10px;letter-spacing:.04em}
 .capa img{position:absolute;bottom:0;left:40%;translate:-50% 0;height:60%;width:auto;max-width:none;z-index:1}
@@ -321,7 +321,7 @@ em.s{font-family:var(--serif);font-style:italic;font-weight:600}
 
 /* ---------- contato ---------- */
 .contato{background:var(--terra) url(img/ondas/laranja.svg) 50% 0/var(--tam);color:var(--off);position:relative;overflow:hidden;padding-bottom:0}
-.contato::before{content:"";position:absolute;inset:0;background:rgba(255,122,26,.8)}
+.contato::before{content:"";position:absolute;inset:0;background:rgba(210,97,37,.8)}
 .contato .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:32px;align-items:end}
 .contato-txt{padding-bottom:clamp(80px,11vw,140px)}
 .contato h2{font-size:clamp(42px,6vw,84px);line-height:.95}
@@ -854,9 +854,9 @@ h2+.lead,.hero h1+.lead,.lado+h2+.lead{margin-top:18px}
 .hero h1 em.s,.hero .lado{color:var(--ambar)}
 .hero .prova{color:var(--off);background:rgba(255,247,234,.13)}
 .hero .b-preto{background:var(--terra);color:var(--preto)}
-.hero .disco{background:repeating-radial-gradient(circle,#1b1b1b 0,#303030 2px,#1b1b1b 4px);box-shadow:0 0 70px 4px rgba(255,122,26,.3)}
+.hero .disco{background:repeating-radial-gradient(circle,#1b1b1b 0,#303030 2px,#1b1b1b 4px);box-shadow:0 0 70px 4px rgba(210,97,37,.3)}
 .hero .disco::after{background:conic-gradient(from 20deg,transparent 0 14%,rgba(255,240,220,.2) 21%,transparent 29% 64%,rgba(255,240,220,.16) 71%,transparent 79%)}
-.hero .hero-palco img{filter:drop-shadow(0 0 1px rgba(255,150,70,.75)) drop-shadow(0 0 14px rgba(255,122,26,.28))}
+.hero .hero-palco img{filter:drop-shadow(0 0 1px rgba(226,128,72,.75)) drop-shadow(0 0 14px rgba(210,97,37,.28))}
 .faixa{background:var(--terra);color:var(--preto)}
 .faixa span::after{color:var(--preto)}
 /* fotos com sombra no chao: a base da imagem ja traz o piso */
@@ -885,7 +885,7 @@ h2+.lead,.hero h1+.lead,.lado+h2+.lead{margin-top:18px}
 .hero .b-preto{background:var(--ambar);color:var(--preto)}
 .hero .prova{background:var(--off);color:var(--preto)}
 .hero .disco{background:repeating-radial-gradient(circle,#1b1b1b 0,#303030 2px,#1b1b1b 4px);box-shadow:0 24px 60px -10px rgba(0,0,0,.7)}
-.hero .hero-palco img{filter:drop-shadow(0 0 1px rgba(255,190,140,.7)) drop-shadow(0 0 16px rgba(210,97,37,.45))}
+.hero .hero-palco img{filter:drop-shadow(0 0 1px rgba(240,170,125,.7)) drop-shadow(0 0 16px rgba(210,97,37,.45))}
 .faixa{background:var(--ambar);color:var(--preto)}
 .faixa span::after{color:#D26125}
 /* teste: capa lisa em #6B3A22, sem textura */
@@ -900,7 +900,7 @@ h2+.lead,.hero h1+.lead,.lado+h2+.lead{margin-top:18px}
 .faixa span::after{color:var(--terra)}
 /* teste: capa lisa em #141414 */
 .hero{background:#141414}
-.hero .disco{background:repeating-radial-gradient(circle,#1f1f1f 0,#363636 2px,#1f1f1f 4px);box-shadow:0 0 80px 6px rgba(255,122,26,.26)}
-.hero .hero-palco img{filter:drop-shadow(0 0 1px rgba(255,190,140,.75)) drop-shadow(0 0 16px rgba(255,122,26,.32))}
+.hero .disco{background:repeating-radial-gradient(circle,#1f1f1f 0,#363636 2px,#1f1f1f 4px);box-shadow:0 0 80px 6px rgba(210,97,37,.26)}
+.hero .hero-palco img{filter:drop-shadow(0 0 1px rgba(240,170,125,.75)) drop-shadow(0 0 16px rgba(210,97,37,.32))}
 .faixa{background:var(--terra);color:var(--preto)}
 .faixa span::after{color:var(--preto)}

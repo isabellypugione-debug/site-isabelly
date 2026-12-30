@@ -320,7 +320,7 @@
       </div>
       <div class="case-video">
         <figure class="celular">
-          <video controls playsinline preload="none" poster="img/leticia-capa-v2.webp" width="360" height="640"><source src="video/leticia-depoimento.mp4" type="video/mp4"></video>
+          <video controls playsinline preload="none" poster="img/leticia-capa-v3.webp" width="360" height="640"><source src="video/leticia-depoimento.mp4" type="video/mp4"></video>
           <figcaption>A Letícia vendo os novos posts · ative o som</figcaption>
         </figure>
         <p class="case-resumo">A reação da Letícia ao ver o perfil novo pela primeira vez.</p>
