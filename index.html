@@ -27,7 +27,7 @@
 <link rel="preload" href="fonts/epilogue-900.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/poppins-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/cormorant-600i.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="img/ondas/laranja.svg">
+<link rel="preload" as="image" href="img/ondas/noite.svg">
 <link rel="preload" as="image" href="img/hero-recorte-560.webp" imagesrcset="img/hero-recorte-560.webp 560w, img/hero-recorte.webp 1100w" imagesizes="(max-width:860px) 320px, 520px" fetchpriority="high">
 <style>
 @font-face{font-family:Epilogue;src:url(fonts/epilogue-900.woff2) format("woff2");size-adjust:74%;font-display:swap}
@@ -793,6 +793,13 @@ h2+.lead,.hero h1+.lead,.lado+h2+.lead{margin-top:18px}
 .hero h1{line-height:.65}
 .pe-foto .r-claquete{width:min(100%,620px)}
 @media (max-width:860px){.contato .pe-foto{width:100vw;margin-inline:calc(50% - 50vw)}.pe-foto .r-claquete{width:min(100vw,460px)}}
+.hero{background:var(--preto) url(img/ondas/noite.svg) 50% 0/var(--tam)}
+.hero,.hero h1,.hero .lead,.hero .lead b,.hero .link{color:var(--off)}
+.hero h1 em.s,.hero .lado{color:var(--ambar)}
+.hero .prova{color:var(--off);background:rgba(255,247,234,.12)}
+.hero .disco{background:radial-gradient(circle,var(--preto) 0 2.2%,var(--off) 2.4% 13%,transparent 13.3%),repeating-radial-gradient(circle,#FF7A1A 0 3px,#EC6A0C 3px 5px);box-shadow:none}
+.faixa{background:var(--terra);color:var(--preto)}
+.faixa span::after{color:var(--marrom)}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
@@ -840,7 +847,7 @@ h2+.lead,.hero h1+.lead,.lado+h2+.lead{margin-top:18px}
       <h1>Estratégia para quem <em class="s">vive de música.</em></h1>
       <p class="lead">Sou <b>Isabelly Pugione</b>. Ajudo escolas de música e professores a serem escolhidos pela qualidade da aula, e não pelo menor preço.</p>
       <div class="acoes">
-        <a class="btn b-preto" href="#servicos">Quero mais alunos</a>
+        <a class="btn b-terra" href="#servicos">Quero mais alunos</a>
         <a class="link" href="#kit">Prefiro começar sozinho →</a>
       </div>
       <a class="prova" href="#resultados"><b>5,9x</b><span>mais alcance em um mês na FonoStart,<br>escola de técnica vocal</span></a>
