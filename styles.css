@@ -1042,12 +1042,20 @@ html:has(.men-dlg[open]){overflow:hidden}
 }
 /* kit antes da apresentacao: espaco para a onda da secao seguinte */
 .kit.secao{padding-bottom:calc(var(--oh) + clamp(48px,5vw,76px))}
-/* contato: foto em cima, texto embaixo, como na capa */
+/* contato: foto em cima, texto embaixo, com degrade marrom na base da foto */
 .contato.secao{padding-top:calc(var(--oh) + clamp(20px,3vw,44px));padding-bottom:clamp(72px,8vw,120px)}
 .contato .wrap{gap:0}
-.contato .pe-foto{order:-1;align-self:start}
-.contato .pe-foto .r-claquete{width:min(100vw,560px);-webkit-mask-image:linear-gradient(#000 72%,transparent 95%);mask-image:linear-gradient(#000 72%,transparent 95%)}
-.contato .contato-txt{position:relative;z-index:1;margin-top:-84px}
-@media (max-width:860px){.contato .pe-foto .r-claquete{width:min(96vw,440px)}.contato .contato-txt{margin-top:-64px}}
+.contato .pe-foto{order:-1;align-self:start;position:relative}
+.contato .pe-foto .r-claquete{width:min(100vw,560px)}
+.contato .pe-foto::after{content:"";position:absolute;z-index:1;left:50%;translate:-50% 0;width:100vw;top:62%;height:min(560px,150vw);pointer-events:none;
+  background:linear-gradient(rgba(75,42,27,0),#4B2A1B 23%,#4B2A1B 52%,rgba(75,42,27,0))}
+.contato .contato-txt{position:relative;z-index:2;margin-top:-104px}
+@media (min-width:861px){.contato .pe-foto::after{-webkit-mask-image:linear-gradient(90deg,transparent,#000 32% 68%,transparent);mask-image:linear-gradient(90deg,transparent,#000 32% 68%,transparent)}}
+@media (max-width:860px){.contato .pe-foto .r-claquete{width:min(96vw,440px)}.contato .contato-txt{margin-top:-74px}}
 .contato .lead,.contato .alt{text-wrap:balance}
 @media (max-width:640px){.contato h2{font-size:min(14.2vw,72px)}.contato h2 em.s{white-space:nowrap}}
+
+/* cases: mesmo respiro dos outros titulos */
+.res-cab{gap:0}
+.res-cab .lado{margin-bottom:7px}
+.resultados h2 em.s,.sobre h2 em.s,.tese h2 em.s{margin-top:.02em}
