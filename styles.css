@@ -996,3 +996,7 @@ h2 em.s,.tese h2 em.s,.contato h2 em.s{font-size:.82em}
 .zap-foto span svg{width:19px;height:19px;fill:currentColor}
 /* capa: sem contorno na foto, luz so no disco */
 .hero .hero-palco img{filter:none}
+/* capa no computador: foto e disco maiores */
+@media (min-width:861px){
+  .hero .hero-palco{--pw:min(620px,42vw,calc((min(100vh,876px) - 100px)*.85));width:var(--pw);max-width:none;justify-self:start;margin-bottom:calc(var(--pw)*-.26)}
+}

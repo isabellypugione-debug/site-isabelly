@@ -926,6 +926,10 @@ h2 em.s,.tese h2 em.s,.contato h2 em.s{font-size:.82em}
 .zap-foto img{width:64px;height:64px;border-radius:50%;display:block}
 .zap-foto span{position:absolute;left:-3px;bottom:-3px;width:27px;height:27px;border-radius:50%;background:#fff;display:grid;place-items:center;color:var(--terra)}
 .zap-foto span svg{width:19px;height:19px;fill:currentColor}
+.hero .hero-palco img{filter:none}
+@media (min-width:861px){
+  .hero .hero-palco{--pw:min(620px,42vw,calc((min(100vh,876px) - 100px)*.85));width:var(--pw);max-width:none;justify-self:start;margin-bottom:calc(var(--pw)*-.26)}
+}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
@@ -980,7 +984,7 @@ h2 em.s,.tese h2 em.s,.contato h2 em.s{font-size:.82em}
     </div>
     <div class="hero-palco">
       <div class="disco" aria-hidden="true"></div>
-      <img src="img/hero-recorte-560.webp" srcset="img/hero-recorte-560.webp 560w, img/hero-recorte.webp 1100w" sizes="(max-width:860px) 320px, 520px" alt="Isabelly Pugione de blazer preto e cinto vinho, na frente de um disco de vinil" width="1100" height="1647" fetchpriority="high">
+      <img src="img/hero-recorte-560.webp" srcset="img/hero-recorte-560.webp 560w, img/hero-recorte.webp 1100w" sizes="(max-width:860px) 320px, 620px" alt="Isabelly Pugione de blazer preto e cinto vinho, na frente de um disco de vinil" width="1100" height="1647" fetchpriority="high">
     </div>
   </div>
 </section>
