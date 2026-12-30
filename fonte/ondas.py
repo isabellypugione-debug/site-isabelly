@@ -26,4 +26,4 @@ def onda(nome,cor,seed,k,fx,fy,amp,lim,T=1000,pasta=None):
     q=pasta or D;os.makedirs(q,exist_ok=True);open(os.path.join(q,nome+'.svg'),'w').write(s);print(nome,len(s))
 if __name__=='__main__':
     F={'a': (3, 2, 1, 1, 2.6, 0), 'b': (11, 2, 1, 1, 3.6, 0), 'c': (21, 2, 2, 1, 2.8, 0.1), 'd': (53, 2, 1, -1, 3.8, 0), 'e': (52, 2, 1, 1, 3.2, 0)}
-    for n,cor,k in [('laranja', '#FF9A45', 'c'), ('cta', '#D9B8FF', 'a'), ('cafe', '#7E4A2D', 'b'), ('noite', '#38211A', 'd'), ('fecho', '#4B2A1B', 'd'), ('creme', '#FFECC2', 'e'), ('roxo', '#4F2578', 'a')]:onda(n,cor,*F[k])
+    for n,cor,k in [('laranja', '#FF9A45', 'c'), ('ambar', '#E67F0A', 'c'), ('cta', '#D9B8FF', 'a'), ('cafe', '#7E4A2D', 'b'), ('noite', '#38211A', 'd'), ('fecho', '#4B2A1B', 'd'), ('creme', '#FFECC2', 'e'), ('roxo', '#4F2578', 'a')]:onda(n,cor,*F[k])
