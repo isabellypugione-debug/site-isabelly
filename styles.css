@@ -868,3 +868,13 @@ h2+.lead,.hero h1+.lead,.lado+h2+.lead{margin-top:18px}
 .marca img{height:29px}.rodape img{height:32px}
 @media (max-width:420px){.marca img{height:22px}}
 @media (max-width:375px){.marca img{height:20px}}
+/* teste: capa branca com ondas terracota */
+.hero{background:#fff url(img/ondas/terracota.svg) 50% 0/var(--tam)}
+.hero,.hero h1,.hero h1 em.s,.hero .lead,.hero .lead b,.hero .link,.hero .lado{color:var(--preto)}
+.hero .lead{font-weight:500}.hero .lead b{font-weight:700}
+.hero .b-preto{background:var(--preto);color:var(--off)}
+.hero .prova{background:var(--preto);color:var(--off)}
+.hero .disco{background:repeating-radial-gradient(circle,#161616 0 2px,#262626 2.5px 4px);box-shadow:0 30px 60px -20px rgba(0,0,0,.55)}
+.hero .hero-palco img{filter:drop-shadow(0 18px 26px rgba(0,0,0,.3))}
+.faixa{background:var(--preto);color:var(--ambar)}
+.faixa span::after{color:#D26125}
