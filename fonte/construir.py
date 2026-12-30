@@ -135,7 +135,7 @@ RECORTE = {"como-atrair-alunos-para-escola-de-musica": "gimbal", "como-evitar-qu
 def abertura(t):
     n = t.get("recorte") or RECORTE.get(t["slug"])
     if not n: return foto(t, "(max-width:760px) 92vw, 340px", True)
-    return f'<img class="recorte r-{n}" src="/img/recorte/{n}-m.webp" srcset="/img/recorte/{n}-m.webp {700 if n == "notebook" else 500}w, /img/recorte/{n}.webp {1400 if n == "notebook" else 1000}w" sizes="(max-width:760px) 84vw, 420px" alt="{esc(t["foto"][0])}" fetchpriority="high">'
+    return f'<img class="recorte r-{n}" src="/img/recorte/{n}-m.webp" srcset="/img/recorte/{n}-m.webp {750 if n == "notebook" else 500}w, /img/recorte/{n}.webp {1500 if n == "notebook" else 1000}w" sizes="(max-width:760px) 84vw, 420px" alt="{esc(t["foto"][0])}" fetchpriority="high">'
 def meio(m):
     t, d, u, b = MEIO[m.group(1)]
     return f'<aside class="meio"><div><b>{t}</b><span>{d}</span></div><a class="btn b-ambar" href="{u}">{b}</a></aside>'
