@@ -27,9 +27,27 @@
     upd();
   }
 
+  // Mentoria: abre por cima da página; o "voltar" do celular fecha
+  const men = document.getElementById('mentoria'); let noHistorico = false;
+  const abreMentoria = () => {
+    if (!men || !men.showModal) { location.href = '/mentoria-para-escola-de-musica'; return; }
+    if (men.open) return;
+    men.showModal(); men.scrollTop = 0;
+    try { history.pushState({ mentoria: 1 }, '', '#mentoria'); noHistorico = true; } catch (e) { noHistorico = false; }
+  };
+  if (men && men.showModal) {
+    document.querySelectorAll('[data-mentoria]').forEach((b) => b.addEventListener('click', (e) => { e.preventDefault(); abreMentoria(); }));
+    men.querySelector('[data-fecha]').addEventListener('click', () => men.close());
+    men.addEventListener('click', (e) => { if (e.target === men) men.close(); });
+    men.addEventListener('close', () => { if (noHistorico) { noHistorico = false; history.back(); } });
+    addEventListener('popstate', () => { if (men.open) { noHistorico = false; men.close(); } });
+    if (location.hash === '#mentoria') men.showModal();
+  }
+
   // Escolha do momento: abre o serviço certo ou leva ao kit
   document.querySelectorAll('.escolha button').forEach((b) => {
     b.addEventListener('click', () => {
+      if (b.dataset.vai === 'mentoria') { abreMentoria(); return; }
       if (b.dataset.vai) { document.getElementById(b.dataset.vai)?.scrollIntoView({ behavior: 'smooth' }); return; }
       const d = document.getElementById(b.dataset.abre);
       if (!d) return;

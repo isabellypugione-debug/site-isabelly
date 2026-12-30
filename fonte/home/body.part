@@ -160,7 +160,7 @@
         <summary><span class="n">05</span><span><h3>Mentoria para escolas</h3><span class="sub">A escola inteira organizada, do marketing ao pedagógico.</span></span><span class="dur">3 meses · atendimento individual</span><span class="mais" aria-hidden="true">+</span></summary>
         <div class="trk-corpo">
           <ul><li>Diagnóstico e auditoria do processo</li><li>Marketing, comercial e serviços</li><li>Pedagógico, rotina e números</li><li>Reunião a cada 15 dias por 3 meses</li></ul>
-          <a class="btn b-ambar" href="#mentoria">Ver a mentoria</a>
+          <a class="btn b-ambar" href="/mentoria-para-escola-de-musica" data-mentoria aria-haspopup="dialog">Ver a mentoria</a>
         </div>
       </details>
     </div>
@@ -168,10 +168,11 @@
 <svg class="onda" style="--c:var(--off)" aria-hidden="true"><use href="#i-onda"/></svg>
 </section>
 
-<!-- MENTORIA -->
-<section class="mentoria secao" id="mentoria" aria-labelledby="t-mentoria">
-  <div class="wrap">
-    <div class="men-cab revela">
+<!-- MENTORIA · abre por cima da página ao clicar em "Ver a mentoria" -->
+<dialog class="men-dlg" id="mentoria" aria-labelledby="t-mentoria">
+  <div class="men-barra"><button type="button" class="men-fecha" data-fecha><span>Fechar</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div class="mentoria">
+    <div class="men-cab">
       <div>
         <span class="lado">Álbum completo · mentoria para escolas</span>
         <h2 id="t-mentoria">A escola inteira no mesmo tom, <em class="s">não só o Instagram.</em></h2>
@@ -179,13 +180,13 @@
       <p class="lead">Post bom traz gente até a porta. Se o atendimento demora, o plano confunde ou a aula não segura o aluno, a matrícula se perde depois. Na mentoria, estruturamos com você todas as partes da escola.</p>
     </div>
     <ul class="frentes">
-      <li class="revela"><h3>Marketing</h3><p>Para quem a escola fala, o que ela publica e por onde o aluno novo chega.</p></li>
-      <li class="revela"><h3>Comercial</h3><p>Do primeiro “oi” no WhatsApp à aula experimental e à matrícula, com roteiro e retorno para quem sumiu.</p></li>
-      <li class="revela"><h3>Serviços</h3><p>Quais aulas, planos e turmas oferecer, com regras claras e preço que fecha a conta.</p></li>
-      <li class="revela"><h3>Pedagógico</h3><p>O caminho do aluno dentro da escola, para ele perceber que evolui e querer continuar.</p></li>
-      <li class="revela"><h3>Rotina e números</h3><p>Quem faz o quê e o que acompanhar todo mês, para decidir olhando dados.</p></li>
+      <li><h3>Marketing</h3><p>Para quem a escola fala, o que ela publica e por onde o aluno novo chega.</p></li>
+      <li><h3>Comercial</h3><p>Do primeiro “oi” no WhatsApp à aula experimental e à matrícula, com roteiro e retorno para quem sumiu.</p></li>
+      <li><h3>Serviços</h3><p>Quais aulas, planos e turmas oferecer, com regras claras e preço que fecha a conta.</p></li>
+      <li><h3>Pedagógico</h3><p>O caminho do aluno dentro da escola, para ele perceber que evolui e querer continuar.</p></li>
+      <li><h3>Rotina e números</h3><p>Quem faz o quê e o que acompanhar todo mês, para decidir olhando dados.</p></li>
     </ul>
-    <div class="recebe revela">
+    <div class="recebe">
       <div class="recebe-cab">
         <h3>O que a sua escola recebe</h3>
         <p>O atendimento é individual, escola por escola, com reunião a cada 15 dias durante 3 meses.</p>
@@ -200,25 +201,12 @@
       </ul>
       <p class="bonus"><b>Desconto para quem é da mentoria:</b> condição especial em site, tráfego pago e social media.</p>
     </div>
-    <div class="conduz revela">
-      <div>
-        <h3>Nathan Rodrigues</h3>
-        <p class="papel">Processos, comercial e números</p>
-        <p>Músico e engenheiro de produção. Foi professor em uma escola de música por 7 anos. Hoje mede dados e otimiza os times comercial e de tráfego de uma das maiores faculdades de pós-graduação do Brasil.</p>
-      </div>
-      <div>
-        <h3>Isabelly Pugione</h3>
-        <p class="papel">Posicionamento, conteúdo e marca</p>
-        <p>Estrategista de marketing para escolas de música e aluna de canto há mais de três anos. Traz o olhar de quem escolhe onde estudar.</p>
-      </div>
-      <div class="men-acao">
-        <p>Conta como a sua escola está hoje. A gente te diz se a mentoria faz sentido agora.</p>
-        <a class="btn b-terra" href="{{wa:Oi, Isabelly! Quero conversar sobre a mentoria para a minha escola.}}" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Falar sobre a mentoria</a>
-      </div>
+    <div class="men-fim">
+      <p>Conta como a sua escola está hoje. A gente te diz se a mentoria faz sentido agora.</p>
+      <a class="btn b-terra" href="{{wa:Oi, Isabelly! Quero conversar sobre a mentoria para a minha escola.}}" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Falar sobre a mentoria</a>
     </div>
   </div>
-<svg class="onda" style="--c:var(--off)" aria-hidden="true"><use href="#i-onda"/></svg>
-</section>
+</dialog>
 
 <!-- KIT · o single -->
 <section class="kit secao" id="kit" aria-labelledby="t-kit">
