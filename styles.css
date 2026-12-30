@@ -1040,3 +1040,6 @@ html:has(.men-dlg[open]){overflow:hidden}
   .tese .pe-foto{--fw:min(41vw,585px);width:var(--fw);justify-self:center;margin-inline:-120px;margin-bottom:calc(var(--fw)*-.13)}
   .tese .pe-foto .r-perfil{width:100%}
 }
+/* kit logo antes das perguntas: mesmo fundo, menos vazio entre os dois */
+.kit.secao{padding-bottom:var(--oh)}
+.kit+.faq.secao{padding-top:calc(var(--oh) + 24px)}
