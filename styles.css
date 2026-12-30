@@ -1,8 +1,7 @@
 /* Isabelly Pugione · site v2 · títulos em League Gothic (OFL) · conceito "disco": Lado A (problema e método), tracklist (serviços), single (kit), bis (dúvidas). */
 
-/* TESTE DE IDENTIDADE. Titulos: Roamilla (Umitype; exige licenca comercial, arquivo fora do repositorio). Destaques: Baskervville (OFL). Textos: Poppins (OFL). */
-@font-face{font-family:Roamilla;src:url(fonts/roamilla.woff2) format("woff2");font-display:swap}
-@font-face{font-family:Titulo;src:url(fonts/teste-titulo.woff2) format("woff2");font-display:swap}
+/* TESTE DE IDENTIDADE. Titulos: Epilogue Black (OFL). Destaques: Baskervville (OFL). Textos: Poppins (OFL). */
+@font-face{font-family:Epilogue;src:url(fonts/epilogue-900.woff2) format("woff2");size-adjust:74%;font-display:swap}
 @font-face{font-family:Poppins;src:url(fonts/poppins-400.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:Poppins;src:url(fonts/poppins-500.woff2) format("woff2");font-weight:500;font-display:swap}
 @font-face{font-family:Poppins;src:url(fonts/poppins-600.woff2) format("woff2");font-weight:600;font-display:swap}
@@ -11,7 +10,7 @@
 :root{
   --off:#FFF7EA; --papel:#D9B8FF; --terra:#FF7A1A; --terra-esc:#6B3A22; --marrom:#6B3A22; --roxo:#3B145F;
   --ambar:#FFE08A; --oliva:#6B3A22; --preto:#141414; --tinta:#141414; --suave:#4A3D36;
-  --display:Roamilla,Titulo,Georgia,serif;
+  --display:Epilogue,Poppins,system-ui,sans-serif;
   --serif:Baskervville,Baskerville,Georgia,serif;
   --texto:Poppins,system-ui,-apple-system,"Segoe UI",sans-serif;
   --larg:1240px;
@@ -624,3 +623,14 @@ h2 em.s{color:var(--preto)}
 .depo-card.vazio cite,.depo-card.vazio cite b{color:#F1E2CF}
 .prova{color:var(--preto);background:rgba(255,247,234,.4)}
 .conduz>:last-child{background:var(--papel)}
+/* Epilogue: letra larga e pesada; size-adjust reduz tudo de uma vez */
+h1,h2,h3,.num strong,.preco,.capa .tit,.metricas strong,.comece b,.meio b,.trk .n,.faixa span,.capa .preco-selo,.selo b,#rx legend{letter-spacing:-.03em}
+h1,h2,h3,.capa .tit,#rx legend{line-height:.84}
+.hero h1,.contato h2{line-height:.8}
+h1 em.s,h2 em.s{letter-spacing:0;margin-top:.12em}
+.sobre h2 em.s,.resultados h2 em.s{display:block}
+h3,.comece b,.faixa span,#rx legend,.meio b{letter-spacing:-.015em}
+.metricas strong,.prova b,.trk .n{letter-spacing:0}
+.metricas strong{font-size:clamp(23px,2vw,28px)}
+.selo b{font-size:19cqw}
+#rx legend *{letter-spacing:0}
