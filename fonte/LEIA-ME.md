@@ -18,7 +18,7 @@ A página inicial fica em `fonte/home/`. Não edite o `index.html` direto: ele �
 - Boas-vindas a links para outros textos do site. O construtor avisa se algum link estiver quebrado.
 
 # Pauta
-- [ ] Como fazer uma aula experimental que vira matrícula
+- [x] Como fazer uma aula experimental que vira matrícula
 - [ ] Perfil da Empresa no Google para escola de música: passo a passo
 - [ ] O que postar no Instagram da escola de música (30 ideias)
 - [ ] Contrato e regras de falta e reposição: o que combinar com o aluno
