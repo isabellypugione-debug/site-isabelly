@@ -859,3 +859,7 @@ h2+.lead,.hero h1+.lead,.lado+h2+.lead{margin-top:18px}
 .hero .hero-palco img{filter:drop-shadow(0 0 1px rgba(255,150,70,.75)) drop-shadow(0 0 14px rgba(255,122,26,.28))}
 .faixa{background:var(--terra);color:var(--preto)}
 .faixa span::after{color:var(--preto)}
+/* fotos com sombra no chao: a base da imagem ja traz o piso */
+.metodo .pe-foto{padding-bottom:calc(var(--oh)*.3)}
+.texto .cab.com-foto>.wrap>img.r-chao,.texto .cab.com-foto>.wrap>img.r-notebook{margin-bottom:0}
+@media (max-width:860px){.metodo .pe-foto{padding-bottom:calc(var(--oh)*.35)}}
