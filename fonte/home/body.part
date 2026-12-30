@@ -37,7 +37,7 @@
     </div>
     <div class="hero-palco">
       <div class="disco" aria-hidden="true"></div>
-      <img src="img/hero-recorte-560.webp" srcset="img/hero-recorte-560.webp 560w, img/hero-recorte.webp 1100w" sizes="(max-width:860px) 320px, 620px" alt="Isabelly Pugione de blazer preto e cinto vinho, na frente de um disco de vinil" width="1100" height="1647" fetchpriority="high">
+      <img src="img/hero-recorte-560.webp" srcset="img/hero-recorte-560.webp 560w, img/hero-recorte.webp 1100w" sizes="(max-width:860px) min(100vw, 440px), 620px" alt="Isabelly Pugione de blazer preto e cinto vinho, na frente de um disco de vinil" width="1100" height="1647" fetchpriority="high">
     </div>
   </div>
 </section>
