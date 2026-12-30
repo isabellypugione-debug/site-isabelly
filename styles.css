@@ -973,3 +973,24 @@ h2 em.s,.tese h2 em.s,.contato h2 em.s{font-size:.82em}
 /* selo do preco: centralizado e com as linhas juntas */
 .capa .preco-selo{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;text-align:center;line-height:.62;padding:.15em 0 0;margin:0}
 .capa .preco-selo small{display:block;margin:.35em 0 0;font-size:max(10px,.26em);line-height:1.1}
+
+/* depoimento em audio, no jeito de mensagem de voz */
+.depo-audio{border:0;gap:20px;padding:22px 22px 26px}
+.zap{display:grid;grid-template-columns:44px minmax(0,1fr) 64px;gap:10px;align-items:center;background:#fff;border-radius:4px 18px 18px 18px;padding:12px 14px 12px 8px}
+.zap-play{width:44px;height:44px;display:grid;place-items:center;border:0;border-radius:50%;background:none;color:var(--preto);cursor:pointer;padding:0}
+.zap-play svg{width:28px;height:28px;fill:currentColor}
+.zap-play .i-pausa,.zap.toca .i-toca{display:none}.zap.toca .i-pausa{display:inline}
+.zap-meio{position:relative;padding-top:4px}
+.zap-onda{position:relative;height:38px}
+.zap-onda svg{position:absolute;inset:0;width:100%;height:100%;fill:#C9C1B6}
+.zap-onda .tocado{fill:var(--terra);clip-path:inset(0 calc(100% - var(--p,0%)) 0 0)}
+.zap-onda i{position:absolute;top:50%;left:var(--p,0%);width:14px;height:14px;border-radius:50%;background:var(--terra);translate:-50% -50%}
+.zap-onda input{position:absolute;inset:-4px 0;width:100%;height:calc(100% + 8px);margin:0;opacity:0;cursor:pointer}
+.zap-play:focus-visible{outline:3px solid var(--terra);outline-offset:-2px}
+.zap-onda:has(input:focus-visible){outline:3px solid var(--terra);outline-offset:3px;border-radius:12px}
+.depo-audio blockquote{font-size:21px;text-wrap:pretty}
+.zap-tempo{display:block;font-size:13px;line-height:1;color:#6B625A;margin-top:5px;font-variant-numeric:tabular-nums}
+.zap-foto{position:relative;width:64px;height:64px}
+.zap-foto img{width:64px;height:64px;border-radius:50%;display:block}
+.zap-foto span{position:absolute;left:-3px;bottom:-3px;width:27px;height:27px;border-radius:50%;background:#fff;display:grid;place-items:center;color:var(--terra)}
+.zap-foto span svg{width:19px;height:19px;fill:currentColor}

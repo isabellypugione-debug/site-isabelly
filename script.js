@@ -80,6 +80,29 @@
     mostra();
   });
 
+  // Depoimento em áudio, com botão, onda e tempo
+  document.querySelectorAll('[data-audio]').forEach((z) => {
+    const a = z.querySelector('audio'); const b = z.querySelector('.zap-play'); const r = z.querySelector('input'); const t = z.querySelector('.zap-tempo');
+    const total = Number(r.max); const nome = b.getAttribute('aria-label');
+    const fmt = (s) => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
+    const pinta = () => {
+      const c = Number(r.value); z.style.setProperty('--p', (c / total) * 100 + '%');
+      t.textContent = fmt(c > 0 ? c : total); r.setAttribute('aria-valuetext', fmt(c));
+    };
+    let quadro = 0;
+    const anda = () => { r.value = a.currentTime; pinta(); if (!a.paused) quadro = requestAnimationFrame(anda); };
+    b.addEventListener('click', () => { if (a.paused) a.play().catch(() => {}); else a.pause(); });
+    r.addEventListener('input', () => { a.currentTime = Number(r.value); pinta(); });
+    a.addEventListener('play', () => {
+      document.querySelectorAll('audio, video').forEach((o) => { if (o !== a) o.pause(); });
+      z.classList.add('toca'); b.setAttribute('aria-label', 'Pausar o áudio'); cancelAnimationFrame(quadro); anda();
+    });
+    a.addEventListener('pause', () => { z.classList.remove('toca'); b.setAttribute('aria-label', nome); });
+    a.addEventListener('ended', () => { a.currentTime = 0; r.value = 0; pinta(); });
+    document.querySelectorAll('video').forEach((v) => v.addEventListener('play', () => a.pause()));
+    pinta();
+  });
+
   // Kit: quando o link da Kiwify existir, coloque em data-checkout do botão #btn-kit
   const kit = document.getElementById('btn-kit');
   if (kit && kit.dataset.checkout) {
