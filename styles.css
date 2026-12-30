@@ -921,3 +921,14 @@ h2+.lead,.hero h1+.lead,.lado+h2+.lead{margin-top:18px}
   .car-abas::-webkit-scrollbar{display:none}
   .car-abas button{flex:none}
 }
+
+/* post avulso antes dos carrosseis */
+.com-avulso{display:grid;grid-template-columns:230px minmax(0,1fr);gap:30px;align-items:end}
+.avulso{margin:0}
+.avulso img{display:block;width:100%;height:auto;border-radius:12px}
+.avulso figcaption{font-size:14.5px;line-height:1.4;margin-top:12px;min-height:50px}
+@media (max-width:900px){
+  .com-avulso{grid-template-columns:minmax(0,1fr);gap:26px}
+  .avulso{width:min(230px,66vw)}
+  .avulso figcaption{min-height:0}
+}

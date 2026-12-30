@@ -265,8 +265,8 @@
       <div>
         <div class="case-cab">
           <span class="quando">Maio a julho de 2026</span>
-          <h3>FonoStart</h3>
-          <span class="quem">Escola de técnica vocal para cantores · Mayra Freire</span>
+          <h3>Mayra Freire&nbsp;- FonoStart</h3>
+          <span class="quem">Escola de técnica vocal para cantores · os dois perfis administrados por mim</span>
         </div>
         <p class="case-resumo">Em dois meses, o perfil passou a chegar a <b>quase seis vezes mais pessoas</b>, e os cliques para falar com a escola <b>mais que quadruplicaram</b>.</p>
         <div class="etapas">
@@ -291,16 +291,46 @@
           <p>De 190 mil para 1,36 milhão de visualizações por mês em dois meses.</p>
         </div>
       </div>
-      <div class="posts-wrap">
-        <div class="posts" id="posts-fono" tabindex="0" aria-label="Posts criados para a FonoStart">
-          <img src="img/port/fonostart-1-320.webp" srcset="img/port/fonostart-1-320.webp 320w, img/port/fonostart-1.webp 640w" sizes="210px" alt="Carrossel da FonoStart sobre diagnóstico vocal" width="640" height="800" loading="lazy" decoding="async">
-          <img src="img/port/fonostart-2-320.webp" srcset="img/port/fonostart-2-320.webp 320w, img/port/fonostart-2.webp 640w" sizes="210px" alt="Post da FonoStart mostrando o perfil da escola" width="640" height="800" loading="lazy" decoding="async">
-          <img src="img/port/fonostart-3-320.webp" srcset="img/port/fonostart-3-320.webp 320w, img/port/fonostart-3.webp 640w" sizes="210px" alt="Post contando como a FonoStart nasceu" width="640" height="800" loading="lazy" decoding="async">
-          <img src="img/port/fonostart-4-320.webp" srcset="img/port/fonostart-4-320.webp 320w, img/port/fonostart-4.webp 640w" sizes="210px" alt="Post sobre a FonoStart atendendo alunos em outros países" width="640" height="800" loading="lazy" decoding="async">
-          <img src="img/port/fonostart-5-320.webp" srcset="img/port/fonostart-5-320.webp 320w, img/port/fonostart-5.webp 640w" sizes="210px" alt="Post da FonoStart sobre exercício de agudo" width="640" height="800" loading="lazy" decoding="async">
-          <img src="img/port/fonostart-6-320.webp" srcset="img/port/fonostart-6-320.webp 320w, img/port/fonostart-6.webp 640w" sizes="210px" alt="Post da FonoStart sobre entender a causa no treino vocal" width="640" height="800" loading="lazy" decoding="async">
+      <div class="posts-wrap com-avulso">
+        <figure class="avulso">
+          <img src="img/port/mayra/post-320.webp" srcset="img/port/mayra/post-320.webp 320w, img/port/mayra/post.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="Mayra Freire apresentando o perfil da FonoStart no Instagram" width="640" height="800" loading="lazy" decoding="async">
+          <figcaption>Post de apresentação do perfil</figcaption>
+        </figure>
+        <div class="carrosseis">
+          <p class="tit4">Escolha um carrossel e passe as artes na ordem</p>
+          <div class="car-abas">
+            <button type="button" aria-pressed="true" data-carrossel="mayra-1">Diagnóstico vocal</button>
+            <button type="button" aria-pressed="false" data-carrossel="mayra-2">A história da FonoStart</button>
+            <button type="button" aria-pressed="false" data-carrossel="mayra-3">Aperta no agudo</button>
+          </div>
+          <div class="posts seq" id="mayra-1" tabindex="0" role="group" aria-label="Carrossel Diagnóstico vocal, 8 artes na ordem">
+            <img src="img/port/mayra/1-1-320.webp" srcset="img/port/mayra/1-1-320.webp 320w, img/port/mayra/1-1.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="Sua voz não precisa de mais um exercício aleatório. Capa com a Mayra Freire" width="640" height="800" loading="lazy" decoding="async">
+            <img src="img/port/mayra/1-2-320.webp" srcset="img/port/mayra/1-2-320.webp 320w, img/port/mayra/1-2.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="Um exercício pode ser ótimo e ainda assim não ser ideal para a sua voz" width="640" height="800" loading="lazy" decoding="async">
+            <img src="img/port/mayra/1-3-320.webp" srcset="img/port/mayra/1-3-320.webp 320w, img/port/mayra/1-3.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="A mesma dificuldade pode ter várias causas" width="640" height="800" loading="lazy" decoding="async">
+            <img src="img/port/mayra/1-4-320.webp" srcset="img/port/mayra/1-4-320.webp 320w, img/port/mayra/1-4.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="O diagnóstico mostra seu ponto de partida" width="640" height="800" loading="lazy" decoding="async">
+            <img src="img/port/mayra/1-5-320.webp" srcset="img/port/mayra/1-5-320.webp 320w, img/port/mayra/1-5.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="Sua voz é avaliada como um todo" width="640" height="800" loading="lazy" decoding="async">
+            <img src="img/port/mayra/1-6-320.webp" srcset="img/port/mayra/1-6-320.webp 320w, img/port/mayra/1-6.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="Quando você entende a causa, o treino muda" width="640" height="800" loading="lazy" decoding="async">
+            <img src="img/port/mayra/1-7-320.webp" srcset="img/port/mayra/1-7-320.webp 320w, img/port/mayra/1-7.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="Você não precisa esperar a voz piorar" width="640" height="800" loading="lazy" decoding="async">
+            <img src="img/port/mayra/1-8-320.webp" srcset="img/port/mayra/1-8-320.webp 320w, img/port/mayra/1-8.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="Chega de adivinhar o que sua voz precisa" width="640" height="800" loading="lazy" decoding="async">
+          </div>
+          <div class="posts seq" id="mayra-2" tabindex="0" role="group" aria-label="Carrossel A história da FonoStart, 6 artes na ordem" hidden>
+            <img src="img/port/mayra/2-1-320.webp" srcset="img/port/mayra/2-1-320.webp 320w, img/port/mayra/2-1.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="Alguns atendimentos em clínicas não pagavam nem o transporte. Capa com a Mayra de jaleco" width="640" height="800" loading="lazy" decoding="async">
+            <img src="img/port/mayra/2-2-320.webp" srcset="img/port/mayra/2-2-320.webp 320w, img/port/mayra/2-2.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="Então o mundo parou e nós decidimos começar" width="640" height="800" loading="lazy" decoding="async">
+            <img src="img/port/mayra/2-3-320.webp" srcset="img/port/mayra/2-3-320.webp 320w, img/port/mayra/2-3.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="A FonoStart nasceu" width="640" height="800" loading="lazy" decoding="async">
+            <img src="img/port/mayra/2-4-320.webp" srcset="img/port/mayra/2-4-320.webp 320w, img/port/mayra/2-4.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="A casa ficou pequena" width="640" height="800" loading="lazy" decoding="async">
+            <img src="img/port/mayra/2-5-320.webp" srcset="img/port/mayra/2-5-320.webp 320w, img/port/mayra/2-5.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="Nossa família cresceu" width="640" height="800" loading="lazy" decoding="async">
+            <img src="img/port/mayra/2-6-320.webp" srcset="img/port/mayra/2-6-320.webp 320w, img/port/mayra/2-6.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="O sonho atravessou fronteiras" width="640" height="800" loading="lazy" decoding="async">
+          </div>
+          <div class="posts seq" id="mayra-3" tabindex="0" role="group" aria-label="Carrossel Aperta no agudo, 6 artes na ordem" hidden>
+            <img src="img/port/mayra/3-1-320.webp" srcset="img/port/mayra/3-1-320.webp 320w, img/port/mayra/3-1.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="Seu aluno aperta no agudo. Capa com homem usando máscara de treino vocal" width="640" height="800" loading="lazy" decoding="async">
+            <img src="img/port/mayra/3-2-320.webp" srcset="img/port/mayra/3-2-320.webp 320w, img/port/mayra/3-2.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="Eu também fazia isso" width="640" height="800" loading="lazy" decoding="async">
+            <img src="img/port/mayra/3-3-320.webp" srcset="img/port/mayra/3-3-320.webp 320w, img/port/mayra/3-3.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="Até que eu entendi uma coisa: o aperto é o sinal, nem sempre a causa" width="640" height="800" loading="lazy" decoding="async">
+            <img src="img/port/mayra/3-4-320.webp" srcset="img/port/mayra/3-4-320.webp 320w, img/port/mayra/3-4.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="Repara no seu aluno antes da nota difícil" width="640" height="800" loading="lazy" decoding="async">
+            <img src="img/port/mayra/3-5-320.webp" srcset="img/port/mayra/3-5-320.webp 320w, img/port/mayra/3-5.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="Por isso eu avalio sempre na mesma ordem: respiração, reprodução e ressonância" width="640" height="800" loading="lazy" decoding="async">
+            <img src="img/port/mayra/3-6-320.webp" srcset="img/port/mayra/3-6-320.webp 320w, img/port/mayra/3-6.webp 640w" sizes="(max-width:640px) 66vw, 230px" alt="No sábado eu mostro esse raciocínio ao vivo, numa voz real" width="640" height="800" loading="lazy" decoding="async">
+          </div>
+          <div class="posts-nav"><p><b class="car-conta" aria-live="polite">Arte 1 de 8</b> · Posts criados para a Mayra Freire e a FonoStart.</p><div><button type="button" data-passo="-1" aria-label="Arte anterior">←</button><button type="button" data-passo="1" aria-label="Próxima arte">→</button></div></div>
         </div>
-        <div class="posts-nav"><p>Alguns dos posts criados para a FonoStart.</p><div><button type="button" data-alvo="posts-fono" data-dir="-1" aria-label="Posts anteriores">←</button><button type="button" data-alvo="posts-fono" data-dir="1" aria-label="Próximos posts">→</button></div></div>
       </div>
     </article>
 
