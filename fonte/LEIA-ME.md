@@ -21,7 +21,7 @@ A página inicial fica em `fonte/home/`. Não edite o `index.html` direto: ele �
 - [ ] Como fazer uma aula experimental que vira matrícula
 - [ ] Perfil da Empresa no Google para escola de música: passo a passo
 - [ ] O que postar no Instagram da escola de música (30 ideias)
-- [ ] Contrato e regras de falta e reposição: o que combinar com o aluno
+- [x] Contrato e regras de falta e reposição: o que combinar com o aluno
 - [ ] Como organizar um recital pequeno
 - [ ] Como conseguir alunos sendo professor particular
 - [ ] Aula em turma ou individual: qual compensa
