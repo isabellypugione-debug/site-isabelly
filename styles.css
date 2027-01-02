@@ -1099,3 +1099,6 @@ html:has(.men-dlg[open]){overflow:hidden}
 /* audio sem foto: bolinha laranja com microfone */
 .zap-foto.sem-foto span{inset:0;width:64px;height:64px;background:var(--terra);color:#fff}
 .zap-foto.sem-foto span svg{width:32px;height:32px}
+
+/* quatro depoimentos: dois por linha */
+@media (min-width:861px){.depo-grade{grid-template-columns:repeat(2,minmax(0,1fr))}.depo-audio{padding:26px 28px 30px}}
