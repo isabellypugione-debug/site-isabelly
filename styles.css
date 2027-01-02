@@ -1102,3 +1102,33 @@ html:has(.men-dlg[open]){overflow:hidden}
 
 /* quatro depoimentos: dois por linha */
 @media (min-width:861px){.depo-grade{grid-template-columns:repeat(2,minmax(0,1fr))}.depo-audio{padding:26px 28px 30px}}
+
+/* apresentacao: Isabelly e Nathan, um ao lado do outro */
+.pessoas{display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.pessoas::-webkit-scrollbar{display:none}
+.pessoas:focus-visible{outline:3px solid var(--ambar);outline-offset:-6px}
+.pessoa{position:relative;flex:0 0 100%;min-width:0;scroll-snap-align:start;scroll-snap-stop:always;display:grid;align-items:stretch}
+.pessoa>.wrap{height:100%}
+.pes-seta{position:absolute;z-index:4;display:grid;place-items:center;width:56px;height:56px;border:0;border-radius:50%;background:var(--terra);color:var(--preto);cursor:pointer;box-shadow:0 6px 22px rgba(0,0,0,.35);transition:scale .2s}
+.pes-seta[hidden]{display:none}
+.pes-seta:hover{scale:1.08}
+.pes-seta svg,.pes-link svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.pes-seta{top:56%}.pes-seta.ant{left:18px}.pes-seta.prox{right:18px}
+.pes-link{display:inline-flex;align-items:center;gap:10px;min-height:50px;margin-top:26px;padding:10px 24px;border:0;border-radius:999px;background:var(--ambar);color:var(--preto);font:600 17px/1.2 var(--texto);cursor:pointer}
+.pes-seta:focus-visible,.pes-link:focus-visible{outline:3px solid var(--off);outline-offset:3px}
+.foto-nathan img{display:block;width:100%;height:auto}
+@media (min-width:861px){
+  .foto-nathan{position:absolute;right:0;bottom:0;width:min(49vw,720px)}
+  .pessoa:nth-child(2) .wrap{align-items:end}
+}
+@media (max-width:1290px){.pes-seta{top:auto;bottom:190px}.pes-seta.ant{left:12px}.pes-seta.prox{right:12px}}
+@media (max-width:860px){
+  .pes-seta{width:50px;height:50px;bottom:150px}
+  .pessoa>.wrap{grid-template-rows:auto 1fr}
+  .pessoa .pe-foto{align-self:end}
+  .foto-nathan{width:calc(100% + 44px);margin-inline:-22px}
+}
+.sobre .citacao{text-wrap:balance}
+@media (min-width:861px) and (max-width:1290px){.pes-seta.ant{display:none}}
+@media (max-width:640px){.pessoa:nth-child(2) h2 em.s{font-size:min(.76em,10.4vw);white-space:nowrap}}
+@media (min-width:861px){.pessoas{margin-top:-120px}.pessoa{padding-top:120px}.pes-seta.ant{left:10px}}

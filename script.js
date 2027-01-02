@@ -98,6 +98,23 @@
     mostra();
   });
 
+  // Apresentação: Isabelly e Nathan, com setas ou arrastando
+  document.querySelectorAll('.pessoas').forEach((f) => {
+    const sec = f.closest('section'); const ant = sec.querySelector('.pes-seta.ant'); const prox = sec.querySelector('.pes-seta.prox');
+    const estado = () => { const i = Math.round(f.scrollLeft / f.clientWidth); ant.hidden = i === 0; prox.hidden = i === f.children.length - 1; };
+    sec.querySelectorAll('[data-pes]').forEach((b) => b.addEventListener('click', () => {
+      f.scrollTo({ left: f.scrollLeft + Number(b.dataset.pes) * f.clientWidth, behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' });
+      if (b.classList.contains('pes-link') && innerWidth < 861) sec.scrollIntoView({ behavior: 'smooth' });
+    }));
+    f.addEventListener('scroll', estado, { passive: true });
+    let larg = f.clientWidth;
+    addEventListener('resize', () => {
+      if (f.clientWidth === larg) return;
+      f.scrollLeft = Math.round(f.scrollLeft / larg) * f.clientWidth; larg = f.clientWidth; estado();
+    }, { passive: true });
+    estado();
+  });
+
   // Cases: um por vez, com setas
   document.querySelectorAll('[data-cases]').forEach((c) => {
     const L = [...c.querySelectorAll('.case')]; const abas = [...c.querySelectorAll('[data-case]')]; const nomes = abas.map((b) => b.textContent);
