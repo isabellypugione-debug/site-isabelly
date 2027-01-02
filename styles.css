@@ -1095,3 +1095,7 @@ html:has(.men-dlg[open]){overflow:hidden}
 }
 .cases-fim.volta svg{order:-1;rotate:180deg}
 @media (max-width:640px){.cases.pronto .cases-fim{font-size:15.5px;padding-inline:16px;gap:8px;white-space:nowrap}}
+
+/* audio sem foto: bolinha laranja com microfone */
+.zap-foto.sem-foto span{inset:0;width:64px;height:64px;background:var(--terra);color:#fff}
+.zap-foto.sem-foto span svg{width:32px;height:32px}
