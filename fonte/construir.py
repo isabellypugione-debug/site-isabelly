@@ -131,11 +131,12 @@ def arte(h, t):
 def foto(t, tam, pre=False):
     a, pos = t["foto"]; s_ = t["slug"]
     return f'<img src="/img/textos/{s_}-480.webp" srcset="/img/textos/{s_}-480.webp 480w, /img/textos/{s_}.webp 800w" sizes="{tam}" alt="{esc(a)}" width="800" height="1000" style="object-position:{pos}"' + (' fetchpriority="high">' if pre else ' loading="lazy" decoding="async">')
-RECORTE = {"contrato-de-aula-de-musica": "gravata", "como-atrair-alunos-para-escola-de-musica": "gimbal", "como-evitar-que-alunos-de-musica-desistam": "chao", "mei-para-professor-de-musica-2027": "blazer-v2", "quanto-cobrar-por-aula-de-musica": "notebook", "roteiro-de-whatsapp-para-escola-de-musica": "celular"}
+RECORTE = {"contrato-de-aula-de-musica": "gravata", "como-atrair-alunos-para-escola-de-musica": "gimbal", "como-evitar-que-alunos-de-musica-desistam": "agachada", "mei-para-professor-de-musica-2027": "blazer-v2", "quanto-cobrar-por-aula-de-musica": "notebook", "roteiro-de-whatsapp-para-escola-de-musica": "celular"}
+ALT = {"agachada": "Isabelly Pugione agachada, de camisa branca, gravata vinho e tênis, sorrindo", "gravata": "Isabelly Pugione de blazer, segurando a ponta da gravata", "notebook": "Isabelly Pugione deitada no estúdio, com notebook e livros"}
 def abertura(t):
     n = t.get("recorte") or RECORTE.get(t["slug"])
     if not n: return foto(t, "(max-width:760px) 92vw, 340px", True)
-    return f'<img class="recorte r-{n}" src="/img/recorte/{n}-m.webp" srcset="/img/recorte/{n}-m.webp {750 if n == "notebook" else 500}w, /img/recorte/{n}.webp {1500 if n == "notebook" else 1000}w" sizes="(max-width:760px) 84vw, 420px" alt="{esc(t["foto"][0])}" fetchpriority="high">'
+    return f'<img class="recorte r-{n}" src="/img/recorte/{n}-m.webp" srcset="/img/recorte/{n}-m.webp {750 if n == "notebook" else 500}w, /img/recorte/{n}.webp { {"notebook": 1500, "agachada": 884}.get(n, 1000) }w" sizes="(max-width:760px) 84vw, 420px" alt="{esc(ALT.get(n) or t["foto"][0])}" fetchpriority="high">'
 def meio(m):
     t, d, u, b = MEIO[m.group(1)]
     return f'<aside class="meio"><div><b>{t}</b><span>{d}</span></div><a class="btn b-ambar" href="{u}">{b}</a></aside>'
