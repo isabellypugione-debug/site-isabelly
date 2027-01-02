@@ -115,6 +115,18 @@
     estado();
   });
 
+  // Depoimentos: lado a lado, com setas ou arrastando
+  document.querySelectorAll('.depo-grade').forEach((f) => {
+    const [ant, prox] = f.parentElement.querySelectorAll('[data-depo]');
+    const estado = () => { ant.disabled = f.scrollLeft < 8; prox.disabled = f.scrollLeft > f.scrollWidth - f.clientWidth - 8; };
+    [ant, prox].forEach((b) => b.addEventListener('click', () => {
+      const passo = f.children[1].offsetLeft - f.children[0].offsetLeft;
+      f.scrollTo({ left: (Math.round(f.scrollLeft / passo) + Number(b.dataset.depo)) * passo, behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' });
+    }));
+    const alinha = () => { f.style.scrollPaddingInline = getComputedStyle(f).paddingLeft; estado(); };
+    f.addEventListener('scroll', estado, { passive: true }); addEventListener('resize', alinha, { passive: true }); alinha();
+  });
+
   // Cases: um por vez, com setas
   document.querySelectorAll('[data-cases]').forEach((c) => {
     const L = [...c.querySelectorAll('.case')]; const abas = [...c.querySelectorAll('[data-case]')]; const nomes = abas.map((b) => b.textContent);

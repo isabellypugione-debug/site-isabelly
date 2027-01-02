@@ -1132,3 +1132,21 @@ html:has(.men-dlg[open]){overflow:hidden}
 @media (min-width:861px) and (max-width:1290px){.pes-seta.ant{display:none}}
 @media (max-width:640px){.pessoa:nth-child(2) h2 em.s{font-size:min(.76em,10.4vw);white-space:nowrap}}
 @media (min-width:861px){.pessoas{margin-top:-120px}.pessoa{padding-top:120px}.pes-seta.ant{left:10px}}
+
+/* depoimentos lado a lado, rolando para o lado */
+.depo{overflow:hidden;overflow:clip}
+.depo .wrap{position:relative}
+.depo-grade{display:flex;gap:22px;margin-inline:calc(50% - 50vw);padding-inline:calc(50vw - 50%);scroll-padding-inline:22px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.depo-grade::-webkit-scrollbar{display:none}
+.depo-grade .depo-card{flex:0 0 calc((100% - 22px)/2);min-width:0;scroll-snap-align:start;display:flex;flex-direction:column}
+.depo-grade .depo-card cite{margin-top:auto}
+.depo-grade:focus-visible{outline:3px solid var(--ambar);outline-offset:4px}
+.depo-setas{display:flex;gap:12px}
+.depo-setas button{display:grid;place-items:center;width:56px;height:56px;border:0;border-radius:50%;background:var(--terra);color:var(--preto);cursor:pointer;transition:scale .2s,opacity .2s}
+.depo-setas button:disabled{opacity:.35;cursor:default}
+.depo-setas button:not(:disabled):hover{scale:1.08}
+.depo-setas button:focus-visible{outline:3px solid var(--off);outline-offset:3px}
+.depo-setas svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+@media (min-width:861px){.depo h2{padding-right:150px}.depo-setas{position:absolute;top:4px;right:18px}}
+@media (min-width:861px) and (max-width:1290px){.depo-grade .depo-card{flex-basis:46%}}
+@media (max-width:860px){.depo-grade{gap:14px}.depo-grade .depo-card{flex-basis:90%}.depo-setas{justify-content:center;margin-top:24px}}
