@@ -1062,6 +1062,17 @@ html:has(.men-dlg[open]){overflow:hidden}
 @media (min-width:861px){.depo h2{padding-right:150px}.depo-setas{position:absolute;top:4px;right:18px}}
 @media (min-width:861px) and (max-width:1290px){.depo-grade .depo-card{flex-basis:46%}}
 @media (max-width:860px){.depo-grade{gap:14px}.depo-grade .depo-card{flex-basis:90%}.depo-setas{justify-content:center;margin-top:24px}}
+@media (min-width:861px){
+  .texto .cab.com-foto .wrap{max-width:var(--larg);grid-template-columns:minmax(0,1fr) minmax(0,min(33%,420px));gap:clamp(20px,2.6vw,40px)}
+  .texto .cab.com-foto h1{font-size:min(5vw,68px);line-height:.86}
+  .texto .cab.com-foto .lead{max-width:38em}
+}
+@media (min-width:861px){
+  .texto .cab.com-foto .wrap>div{align-self:center}
+  .texto .cab.com-foto .lead{text-wrap:balance}
+  .texto .cab.com-foto:has(.r-notebook) .wrap{grid-template-columns:minmax(0,1fr) minmax(0,min(45%,560px))}
+  .texto .cab.com-foto:has(.r-notebook) h1{font-size:min(5.5vw,76px)}
+}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
