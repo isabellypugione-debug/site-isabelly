@@ -18,6 +18,15 @@
     els.forEach((el) => el.classList.add('vis'));
   }
 
+  // Menu do celular: fecha ao escolher, ao tocar fora e com Esc
+  const mc = document.querySelector('.menu-cel');
+  if (mc) {
+    mc.addEventListener('toggle', () => mc.querySelector('summary').setAttribute('aria-label', mc.open ? 'Fechar o menu' : 'Abrir o menu'));
+    mc.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => { mc.open = false; }));
+    document.addEventListener('click', (e) => { if (mc.open && !mc.contains(e.target)) mc.open = false; });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && mc.open) { mc.open = false; mc.querySelector('summary').focus(); } });
+  }
+
   // Barra de progresso da leitura
   const prog = document.getElementById('progresso');
   if (prog) {
@@ -176,6 +185,8 @@
   if (kit && kit.dataset.checkout) {
     kit.href = kit.dataset.checkout;
     const t = kit.querySelector('span'); if (t) t.textContent = 'Quero o kit'; else kit.textContent = 'Quero o kit';
+    const b2 = document.getElementById('barra-2');
+    if (b2) { b2.href = '#kit'; b2.textContent = 'Kit · R$ 47'; }
     const nota = document.getElementById('kit-nota');
     if (nota) nota.textContent = 'Acesso na hora pela Kiwify · Pix ou cartão · 7 dias de garantia.';
   }

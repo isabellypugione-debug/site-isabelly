@@ -52,6 +52,7 @@
     res.hidden = false;
     res.innerHTML = `<p class="rx-nota"><b>${total}</b> de 20</p><h2>${frase}</h2>
       <div class="rx-areas">${notas.map((x) => `<div${x === pior && !cheio ? ' class="pior"' : ''}><span>${AREAS[x.k].nome}</span><i><em style="width:${x.n * 25}%"></em></i><b>${x.n} de 4</b></div>`).join('')}</div>
+      <p class="rx-ja"><a class="btn b-terra" data-rxwa target="_blank" rel="noopener" href="#">Enviar no WhatsApp</a></p>
       ${cheio ? '<p>Você marcou o máximo em tudo. Se ainda assim sobra vaga, vale uma conversa para olhar com mais calma.</p>' : `<h3>Comece por: ${a.nome}</h3><ol>${a.fazer.map((f) => `<li>${f}</li>`).join('')}</ol>
       <p>Para ir mais fundo: <a href="${a.ler[0]}">${a.ler[1]}</a>. Se quiser ajuda, o serviço para esse ponto é <a href="${a.link}">${a.servico}</a>.</p>`}
       <div class="rx-envia"><h3>Quer que eu olhe o seu resultado?</h3><p>Me manda pelo WhatsApp e eu te digo por onde faz sentido começar. Os campos são opcionais.</p>
@@ -60,7 +61,8 @@
       <button type="button" class="rx-volta" id="rx-refaz">Refazer o raio-x</button></div>`;
     res.querySelectorAll('a[href^="/"]').forEach((l) => { if (window.LINKS) l.setAttribute('href', window.LINKS(l.getAttribute('href'))); });
     const wa = document.getElementById('rx-wa');
-    const liga = () => { wa.href = 'https://wa.me/5531972480675?text=' + encodeURIComponent(msg()); };
+    const ja = res.querySelector('[data-rxwa]');
+    const liga = () => { wa.href = 'https://wa.me/5531972480675?text=' + encodeURIComponent(msg()); ja.href = wa.href; };
     liga();
     res.querySelectorAll('input').forEach((x) => x.addEventListener('input', liga));
     document.getElementById('rx-refaz').addEventListener('click', () => { resp.length = 0; i = 0; res.hidden = true; form.hidden = false; pergunta(true); form.scrollIntoView({ block: 'center' }); });

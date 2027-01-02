@@ -60,7 +60,7 @@ def moldura(url, title, desc, tipo, ld, miolo, msg, js=(), capa="/img/compartilh
 <body>
 {ICONES}<header class="topo"><div class="wrap"><a class="marca" href="/" aria-label="Isabelly Pugione, início"><img src="/img/logo.svg" alt="Isabelly Pugione" width="824" height="102"></a>
 <nav class="menu" aria-label="Menu principal"><a href="/#servicos">Serviços</a><a href="/#resultados">Resultados</a><a href="/conteudos/">Conteúdos</a><a href="/raio-x">Raio-x grátis</a><a href="/#kit">Kit</a></nav>
-<a class="btn b-ambar" href="{wa(msg)}" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Conversar</a></div><div class="tocando" aria-hidden="true"><i id="progresso"></i></div></header>
+<a class="btn b-ambar" aria-label="Conversar no WhatsApp" href="{wa(msg)}" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg><span>Conversar</span></a><details class="menu-cel"><summary aria-label="Abrir o menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><nav aria-label="Menu do celular"><a href="/#servicos">Serviços</a><a href="/#resultados">Resultados</a><a href="/raio-x">Raio-x grátis</a><a href="/conteudos/">Conteúdos</a><a href="/#sobre">Sobre</a><a href="/#kit">Kit</a></nav></details></div><div class="tocando" aria-hidden="true"><i id="progresso"></i></div></header>
 <main class="texto">
 {miolo}
 </main>

@@ -12,10 +12,12 @@
       <a href="#resultados">Resultados</a>
       <a href="#metodo">Método</a>
       <a href="#sobre">Sobre</a>
+      <a href="/raio-x">Raio-x grátis</a>
       <a href="/conteudos/">Conteúdos</a>
       <a href="#kit">Kit</a>
     </nav>
-    <a class="btn b-ambar" href="{{wa:Oi, Isabelly! Vim pelo site e quero conversar sobre a minha escola.}}" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Conversar</a>
+    <a class="btn b-ambar" aria-label="Conversar no WhatsApp" href="{{wa:Oi, Isabelly! Vim pelo site e quero conversar sobre a minha escola.}}" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg><span>Conversar</span></a>
+    <details class="menu-cel"><summary aria-label="Abrir o menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><nav aria-label="Menu do celular"><a href="#servicos">Serviços</a><a href="#resultados">Resultados</a><a href="#metodo">Método</a><a href="#sobre">Sobre</a><a href="/raio-x">Raio-x grátis</a><a href="/conteudos/">Conteúdos</a><a href="#kit">Kit</a></nav></details>
   </div>
   <div class="tocando" aria-hidden="true"><i id="progresso"></i></div>
 </header>
@@ -30,9 +32,10 @@
       <h1>Estratégia para quem <em class="s">vive de música.</em></h1>
       <p class="lead">Sou <b>Isabelly Pugione</b>. Faço escolas de música e professores serem escolhidos pela qualidade da aula, e não pelo menor preço.</p>
       <div class="acoes">
-        <a class="btn b-preto" href="#servicos">Quero mais alunos</a>
-        <a class="link" href="#kit">Prefiro começar sozinho →</a>
+        <a class="btn b-preto" href="/raio-x">Fazer o raio-x grátis</a>
+        <a class="link" href="#servicos">Ver os serviços →</a>
       </div>
+      <p class="hero-nota">10 perguntas para ver o que trava as suas matrículas.</p>
       <a class="prova" href="#resultados"><b>1,13 mi</b><span>de visualizações em um mês no perfil da<br>Mayra Freire, dona da FonoStart</span></a>
     </div>
     <div class="hero-palco">
@@ -124,7 +127,7 @@
     </div>
 
     <div class="tracklist">
-      <details class="trk revela" id="trk-call">
+      <details class="trk revela" id="trk-call" open>
         <summary><span class="n">01</span><span><h3>Call de Posicionamento</h3><span class="sub">Clareza antes de investir.</span></span><span class="dur">60 min</span><span class="mais" aria-hidden="true">+</span></summary>
         <div class="trk-corpo">
           <ul><li>Diagnóstico do seu perfil</li><li>O que está travando as matrículas</li><li>Plano de ação por escrito</li><li>Desconto no Palco em até 30 dias</li></ul>
@@ -464,6 +467,14 @@
 </section>
 
 <!-- KIT · o single -->
+<section class="ponte" aria-labelledby="t-ponte">
+  <div class="wrap">
+    <h2 id="t-ponte">E na sua escola, o que trava as matrículas?</h2>
+    <p class="lead">Responda 10 perguntas e veja por onde começar. É grátis, e você não precisa deixar seu contato.</p>
+    <div class="acoes"><a class="btn b-preto" href="/raio-x">Fazer o raio-x grátis</a><a class="link" href="{{wa:Oi, Isabelly! Vi os cases no site e quero conversar sobre a minha escola.}}" target="_blank" rel="noopener">Falar comigo no WhatsApp →</a></div>
+  </div>
+</section>
+
 <section class="kit secao" id="kit" aria-labelledby="t-kit">
   <div class="wrap">
     <div class="single revela" aria-hidden="true">
@@ -611,7 +622,7 @@
 
 <div class="barra-cel" id="barra-cel">
   <a class="btn b-ambar" href="{{wa:Oi, Isabelly! Vim pelo site e quero conversar sobre a minha escola.}}" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Conversar</a>
-  <a class="btn b-claro" href="#kit">Kit · R$ 47</a>
+  <a class="btn b-claro" id="barra-2" href="/raio-x">Raio-x grátis</a>
 </div>
 
 <script src="script.js" defer></script>
