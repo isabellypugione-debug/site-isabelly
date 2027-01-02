@@ -29,7 +29,7 @@ const F = __dirname, R = path.dirname(F), D = path.join(R, 'img/textos'), so = p
   if (!so) { // capa do kit, com o vinil
     const h = fs.readFileSync(path.join(F, 'home/body.part'), 'utf8').match(/<div class="single revela"[\s\S]*?\n    <\/div>/)[0].replace(/src(set)?="img/g, 'src$1="../../img').replace(/, img/g, ', ../../img').replace('revela', '').replace(/loading="lazy"/g, '');
     const p = await abre(`<link rel="stylesheet" href="../../styles.css"><style>body{background:transparent!important;width:760px;padding:30px}body::after{display:none!important}.single{width:560px!important;max-width:none!important}.capa .tit{font-size:56px!important}.capa .preco-selo{font-size:54px!important}.vinil{animation:none!important}</style>${h}`, 760, 640);
-    await p.waitForTimeout(400); fs.writeFileSync(path.join(R, 'img/kit-capa.webp'), await webp(await p.screenshot({ omitBackground: true }), 0.86)); await p.close();
+    await p.waitForTimeout(400); fs.writeFileSync(path.join(R, 'img/kit-capa-47.webp'), await webp(await p.screenshot({ omitBackground: true }), 0.86)); await p.close();
   }
   fs.rmSync(path.join(F, 'artes/_tmp.html'), { force: true }); await b.close(); console.log('imagens ok');
 })();

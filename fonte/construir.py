@@ -28,7 +28,7 @@ ICONES = re.search(r"<svg width=\"0\".*?</svg>\s*\n", corpo_home, re.S).group(0)
 textos = sorted((ler(p) for p in (F / "conteudos").glob("*.html")), key=lambda d: (d["data"], d["slug"]), reverse=True)
 paginas = [ler(p) for p in (F / "paginas").glob("*.html")]
 
-def moldura(url, title, desc, tipo, ld, miolo, msg, js=(), capa="/img/compartilhar.jpg"):
+def moldura(url, title, desc, tipo, ld, miolo, msg, js=(), capa="/img/compartilhar-v2.jpg"):
     scripts = "".join(f'<script src="/{j}" defer></script>\n' for j in ("script.js", *js))
     return f"""<!DOCTYPE html>
 <html lang="pt-BR">
@@ -50,9 +50,9 @@ def moldura(url, title, desc, tipo, ld, miolo, msg, js=(), capa="/img/compartilh
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" type="image/svg+xml" href="/img/favicon.svg">
-<link rel="apple-touch-icon" href="/img/favicon-180.png">
+<link rel="icon" href="/favicon.ico?v=2" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/img/favicon.svg?v=2">
+<link rel="apple-touch-icon" href="/img/favicon-180.png?v=2">
 <link rel="preload" href="/fonts/epilogue-900.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/styles.css?v={V}">
 <script type="application/ld+json">{json.dumps({"@context":"https://schema.org","@graph":ld}, ensure_ascii=False)}</script>
@@ -106,7 +106,7 @@ MEIO = {
  "kit": ("Quer o conteúdo pronto?", "O Kit Matrículas Abertas traz 30 dias de posts, roteiros e legendas por R$ 47.", "/#kit", "Ver o kit"),
 }
 PRODUTOS = {
- "kit": {"nome": "Kit Matrículas Abertas", "img": "/img/kit-capa.webp", "dim": (760, 640), "alt": "Capa do Kit Matrículas Abertas, em forma de disco, com o preço de R$ 47", "itens": ["Calendário com o que postar em 30 dias", "Roteiros de vídeo e legendas prontas", "Modelos no Canva para editar"], "preco": "R$ 47", "nota": "pagamento único", "url": "/#kit", "botao": "Ver tudo o que vem"},
+ "kit": {"nome": "Kit Matrículas Abertas", "img": "/img/kit-capa-47.webp", "dim": (760, 640), "alt": "Capa do Kit Matrículas Abertas, em forma de disco, com o preço de R$ 47", "itens": ["Calendário com o que postar em 30 dias", "Roteiros de vídeo e legendas prontas", "Modelos no Canva para editar"], "preco": "R$ 47", "nota": "pagamento único", "url": "/#kit", "botao": "Ver tudo o que vem"},
  "mentoria": {"nome": "Mentoria para escolas", "img": "/img/sorriso-560.webp", "dim": (560, 782), "alt": "Isabelly Pugione sorrindo", "itens": ["Diagnóstico e auditoria do processo da escola", "Roteiro de atendimento e tabela de planos", "Reunião a cada 15 dias, por 3 meses"], "preco": "", "nota": "Atendimento individual, com Isabelly e Nathan", "url": "/mentoria-para-escola-de-musica", "botao": "Ver como funciona"},
 }
 def vitrine(t):
@@ -127,11 +127,11 @@ def arte(h, t):
         if not arq_.exists(): print("aviso: foto que não existe:", m.group(1)); return ""
         return f'<figure class="foto"><img src="/img/banco/{m.group(1)}.webp" alt="{esc(m.group(2))}" width="1600" height="900" loading="lazy" decoding="async"><figcaption>{m.group(3)} Foto: Canva.</figcaption></figure>'
     h = re.sub(r"\{\{foto:(.*?)\|(.*?)\|(.*?)\}\}", ft, h)
-    return re.sub(r"\{\{arte:(\d)\|(.*?)\|(.*?)\}\}", lambda m: f'<figure class="arte"><img src="/img/textos/{t["slug"]}-{m.group(1)}.webp" alt="{esc(m.group(2))}" width="1080" height="1350" loading="lazy" decoding="async"><figcaption>{m.group(3)}</figcaption></figure>', h)
+    return re.sub(r"\{\{arte:(\d)\|(.*?)\|(.*?)\}\}", lambda m: f'<figure class="arte"><img src="/img/textos/{t["slug"]}-{m.group(1)}.webp?v=2" alt="{esc(m.group(2))}" width="1080" height="1350" loading="lazy" decoding="async"><figcaption>{m.group(3)}</figcaption></figure>', h)
 def foto(t, tam, pre=False):
     a, pos = t["foto"]; s_ = t["slug"]
     return f'<img src="/img/textos/{s_}-480.webp" srcset="/img/textos/{s_}-480.webp 480w, /img/textos/{s_}.webp 800w" sizes="{tam}" alt="{esc(a)}" width="800" height="1000" style="object-position:{pos}"' + (' fetchpriority="high">' if pre else ' loading="lazy" decoding="async">')
-RECORTE = {"como-atrair-alunos-para-escola-de-musica": "gimbal", "como-evitar-que-alunos-de-musica-desistam": "chao", "mei-para-professor-de-musica-2027": "blazer-v2", "quanto-cobrar-por-aula-de-musica": "notebook", "roteiro-de-whatsapp-para-escola-de-musica": "celular"}
+RECORTE = {"contrato-de-aula-de-musica": "gravata", "como-atrair-alunos-para-escola-de-musica": "gimbal", "como-evitar-que-alunos-de-musica-desistam": "chao", "mei-para-professor-de-musica-2027": "blazer-v2", "quanto-cobrar-por-aula-de-musica": "notebook", "roteiro-de-whatsapp-para-escola-de-musica": "celular"}
 def abertura(t):
     n = t.get("recorte") or RECORTE.get(t["slug"])
     if not n: return foto(t, "(max-width:760px) 92vw, 340px", True)

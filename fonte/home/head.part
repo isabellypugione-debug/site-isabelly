@@ -16,14 +16,14 @@
 <meta property="og:title" content="Marketing para escolas de música e professores | Isabelly Pugione">
 <meta property="og:description" content="Estratégia, conteúdo e anúncios para escolas de música e professores encherem as turmas pelo Instagram.">
 <meta property="og:url" content="https://isabellypugione.com.br/">
-<meta property="og:image" content="https://isabellypugione.com.br/img/compartilhar.jpg">
+<meta property="og:image" content="https://isabellypugione.com.br/img/compartilhar-v2.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" type="image/svg+xml" href="/img/favicon.svg">
-<link rel="icon" type="image/png" sizes="48x48" href="/img/favicon-48.png">
-<link rel="apple-touch-icon" href="/img/favicon-180.png">
+<link rel="icon" href="/favicon.ico?v=2" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/img/favicon.svg?v=2">
+<link rel="icon" type="image/png" sizes="48x48" href="/img/favicon-48.png?v=2">
+<link rel="apple-touch-icon" href="/img/favicon-180.png?v=2">
 <link rel="preload" href="fonts/epilogue-900.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/poppins-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/cormorant-600i.woff2" as="font" type="font/woff2" crossorigin>
@@ -32,7 +32,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"Person","@id":"https://isabellypugione.com.br/#isabelly","name":"Isabelly Pugione","jobTitle":"Estrategista de marketing para escolas de música","url":"https://isabellypugione.com.br/","image":"https://isabellypugione.com.br/img/hero-recorte.webp","sameAs":["https://www.instagram.com/isabelly_pugione/"],"knowsAbout":["Marketing para escolas de música","Instagram para professores de música","Captação de alunos","Tráfego pago","Produção de vídeo"]},
-{"@type":"ProfessionalService","@id":"https://isabellypugione.com.br/#servico","name":"Isabelly Pugione · Marketing para escolas de música","description":"Estratégia, conteúdo, vídeo e anúncios para escolas de música e professores atraírem alunos.","url":"https://isabellypugione.com.br/","image":"https://isabellypugione.com.br/img/compartilhar.jpg","telephone":"+55 31 97248-0675","address":{"@type":"PostalAddress","addressRegion":"MG","addressCountry":"BR"},"areaServed":{"@type":"Country","name":"Brasil"},"founder":{"@id":"https://isabellypugione.com.br/#isabelly"},
+{"@type":"ProfessionalService","@id":"https://isabellypugione.com.br/#servico","name":"Isabelly Pugione · Marketing para escolas de música","description":"Estratégia, conteúdo, vídeo e anúncios para escolas de música e professores atraírem alunos.","url":"https://isabellypugione.com.br/","image":"https://isabellypugione.com.br/img/compartilhar-v2.jpg","telephone":"+55 31 97248-0675","address":{"@type":"PostalAddress","addressRegion":"MG","addressCountry":"BR"},"areaServed":{"@type":"Country","name":"Brasil"},"founder":{"@id":"https://isabellypugione.com.br/#isabelly"},
 "hasOfferCatalog":{"@type":"OfferCatalog","name":"Serviços","itemListElement":[
 {"@type":"Offer","itemOffered":{"@type":"Service","name":"Call de Posicionamento","description":"Diagnóstico do perfil e plano de ação escrito em 60 minutos."}},
 {"@type":"Offer","itemOffered":{"@type":"Service","name":"Palco Start","description":"Implementação de perfil do Instagram para escolas de música em 15 dias úteis."}},
