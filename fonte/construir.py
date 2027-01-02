@@ -131,7 +131,7 @@ def arte(h, t):
 def foto(t, tam, pre=False):
     a, pos = t["foto"]; s_ = t["slug"]
     return f'<img src="/img/textos/{s_}-480.webp" srcset="/img/textos/{s_}-480.webp 480w, /img/textos/{s_}.webp 800w" sizes="{tam}" alt="{esc(a)}" width="800" height="1000" style="object-position:{pos}"' + (' fetchpriority="high">' if pre else ' loading="lazy" decoding="async">')
-RECORTE = {"como-atrair-alunos-para-escola-de-musica": "gimbal", "como-evitar-que-alunos-de-musica-desistam": "chao", "mei-para-professor-de-musica-2027": "blazer", "quanto-cobrar-por-aula-de-musica": "notebook", "roteiro-de-whatsapp-para-escola-de-musica": "celular"}
+RECORTE = {"como-atrair-alunos-para-escola-de-musica": "gimbal", "como-evitar-que-alunos-de-musica-desistam": "chao", "mei-para-professor-de-musica-2027": "blazer-v2", "quanto-cobrar-por-aula-de-musica": "notebook", "roteiro-de-whatsapp-para-escola-de-musica": "celular"}
 def abertura(t):
     n = t.get("recorte") or RECORTE.get(t["slug"])
     if not n: return foto(t, "(max-width:760px) 92vw, 340px", True)
